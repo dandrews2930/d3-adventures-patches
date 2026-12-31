@@ -1,18 +1,152 @@
 {
-  "version": "2026-12-31 16:42 UTC",
-  "news": "Welcome to D3 Adventures.\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
-  "patcher": {
-    "version": "1.1.1.0",
-    "size": 492032,
-    "sha256": "292db6f77b7171d86191fb31631c2072560dbf0f9c4c2b1d1bce4332d4a85032"
-  },
-  "files": [
-    {
-      "path": "eqhost.txt",
-      "size": 47,
-      "sha256": "e48d4ceaa6a1c9ea5b1c34abd661d170bed120dd4e8bef53766c6ee19b04a903",
-      "once": false
-    }
-  ],
-  "delete": []
+    "version":  "2026-12-31 18:48 UTC",
+    "news":  "Welcome to D3 Adventures.\r\n\r\nNew: custom inventory, HUD, target, group, chat and buff windows. This is an early version, so please report problems.\r\n\r\nTo turn it on, log in to a character and type:\r\n/loadskin D3Adventure 1\r\n\r\nTo go back to the standard look:\r\n/loadskin Default 1\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
+    "patcher":  {
+                    "version":  "1.1.1.0",
+                    "size":  492032,
+                    "sha256":  "292db6f77b7171d86191fb31631c2072560dbf0f9c4c2b1d1bce4332d4a85032"
+                },
+    "files":  [
+                  {
+                      "path":  "D3AdventureClient.dll",
+                      "size":  307200,
+                      "sha256":  "e4dbb4e6de001758ca7dd000f0bcbb4fa7b6763a3b3900a038f6487768d4c7ec",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dinput8.dll",
+                      "size":  2938080,
+                      "sha256":  "6598cf099c473621789a2553fe3dbcd892981755144ede5a1bbeb8678ac2e844",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dinput8.ini",
+                      "size":  155,
+                      "sha256":  "1b843d4e9e7a99ac4cadd7e3bc87bd5a2aa609d38d674372d296af37c36dd828",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eqhost.txt",
+                      "size":  47,
+                      "sha256":  "e48d4ceaa6a1c9ea5b1c34abd661d170bed120dd4e8bef53766c6ee19b04a903",
+                      "once":  false
+                  },
+                  {
+                      "path":  "plugins/D3Adventure.asi",
+                      "size":  99840,
+                      "sha256":  "a62799e7c4249661f4149f2ab4fe459f4f5ec9438229710e05dc06db5cf4fd39",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Group.tga",
+                      "size":  4194322,
+                      "sha256":  "437e03936fa034d181b91f461b594d366a5df010f025050591f0c26795faf45c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Hud.tga",
+                      "size":  4194322,
+                      "sha256":  "08ad016ee4c1a29a9af2ef00bf9d238735619c2fd8bf9a12ceb7783618f9dacd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Inventory1.tga",
+                      "size":  4194322,
+                      "sha256":  "eb9d05f2691b579dde177f2bd5639214ab49c8d900451e589b1d911df3c738f2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Inventory2.tga",
+                      "size":  4194322,
+                      "sha256":  "1337a4417275f29f1f3b6a0d3d02c09dcfbf87bdc5dfd53dcbbbc08d10cb8003",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Liquid.tga",
+                      "size":  4194322,
+                      "sha256":  "345625487c356bb48a1f26db7fd0a4d14e52130cb9f0676cdbfcf452bf92a28a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Rock.tga",
+                      "size":  65554,
+                      "sha256":  "da9f2345e4939db935d31233a690a1b26d89e4130ef00d7ffb97003a1f67b98b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3A_Slate.tga",
+                      "size":  65554,
+                      "sha256":  "eebf72cdcd473bede48473391ce65e849236ccc3e16638c7ecf6cd4be42ec413",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI.xml",
+                      "size":  9437,
+                      "sha256":  "0fcf5dc9bb9d8e4d5d83297bea62bafeb2080d379af72a095502328e4ab78ef6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_BuffWindow.xml",
+                      "size":  14475,
+                      "sha256":  "595a0df2cf0cb8dd4f791c1f24c7df87e0cd4e09d55ba95e81cb61a3dcee731a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_ChatWindow.xml",
+                      "size":  2003,
+                      "sha256":  "81af60093c2838ca380426158420e180774b47ef67a57d80b8c41fb59124141f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_CompassWnd.xml",
+                      "size":  1840,
+                      "sha256":  "2c15ed9a46a020cb0082d83703d6cc15f8405963786be4afc4c5dbfe27c74b08",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_D3Theme.xml",
+                      "size":  93419,
+                      "sha256":  "0d9cdcc6e17297ccd81079f438f4111945deb36aa9ebb933b4e9ce6ca5c0c436",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_GroupWindow.xml",
+                      "size":  63209,
+                      "sha256":  "a9386aae032b659b3dd43383ab7d2b1cc44ccd9bab65898eb3665a0b693b7177",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_HotButtonWnd.xml",
+                      "size":  64373,
+                      "sha256":  "d50180021862d992432bfab23ec53734a637abc3bb0c23217d1e7273991b8313",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_Inventory.xml",
+                      "size":  200265,
+                      "sha256":  "29cf03088b4bb953c0113bb7e0ca6b1f9412c8f9129b5993800ef93ab74f9ebd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_ShortDurationBuffWindow.xml",
+                      "size":  7875,
+                      "sha256":  "344cf6fa4f322c6b756208173125ada1b176304535787445ca4ed191cffc5624",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_TargetWindow.xml",
+                      "size":  54430,
+                      "sha256":  "6ca30c0e78fda22185db01798fbcc09e6e9cec3f1f8afc6d4492d3c1c683fab2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "D3Adventure.ini",
+                      "size":  825,
+                      "sha256":  "0db303bac09e962081546c6b79a12eee1df000e33efca18b4e1cda8cda42be68",
+                      "once":  true
+                  }
+              ],
+    "delete":  [
+
+               ]
 }
