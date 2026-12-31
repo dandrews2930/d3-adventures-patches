@@ -1,0 +1,18 @@
+{
+  "version": "2026-12-31 16:42 UTC",
+  "news": "Welcome to D3 Adventures.\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
+  "patcher": {
+    "version": "1.1.1.0",
+    "size": 492032,
+    "sha256": "292db6f77b7171d86191fb31631c2072560dbf0f9c4c2b1d1bce4332d4a85032"
+  },
+  "files": [
+    {
+      "path": "eqhost.txt",
+      "size": 47,
+      "sha256": "e48d4ceaa6a1c9ea5b1c34abd661d170bed120dd4e8bef53766c6ee19b04a903",
+      "once": false
+    }
+  ],
+  "delete": []
+}

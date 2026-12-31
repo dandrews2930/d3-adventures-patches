@@ -1,0 +1,2 @@
+# Client files to remove from players, one path per line. Example:
+# maps/old_map.txt
