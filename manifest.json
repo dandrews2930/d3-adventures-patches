@@ -1,6 +1,6 @@
 {
-    "version":  "2026-12-31 23:05 UTC",
-    "news":  "Welcome to D3 Adventures.\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo turn the UI on, log in to a character and type:\n/loadskin D3Adventure 1\n\nTo go back to the standard look:\n/loadskin Default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
+    "version":  "2026-12-31 23:24 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo turn the UI on, log in to a character and type:\n/loadskin D3Adventure 1\n\nTo go back to the standard look:\n/loadskin Default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.1.1.0",
                     "size":  492032,
@@ -9,8 +9,8 @@
     "files":  [
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  467456,
-                      "sha256":  "bd5e95d5d2888db40be2df8bdbf8aff11f3698bd67349c003db3100e37d62c06",
+                      "size":  468480,
+                      "sha256":  "7c4a894c8c618b290a2bcb8206441772f1354f409e4d1bceacae0c440c23c107",
                       "once":  false
                   },
                   {
@@ -34,7 +34,7 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "a6643a44d94a0da2996b47864bcd0993549dee8d896fa40206ffa59c83ede05b",
+                      "sha256":  "25a6f9120dbfde2b5717b3de5b5f2c4da13201c7734595ffe9e6a5947a673d19",
                       "once":  false
                   },
                   {
@@ -837,8 +837,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3Heroes.ini",
-                      "size":  4496,
-                      "sha256":  "0b34a8067bf5c4cc589cdd51bdff87eaff7ef3260ae65bdd31bf6b984a0eb133",
+                      "size":  4478,
+                      "sha256":  "35634d06e41ac265612b3c1d16a193829cc49f59b8908125a7801b99b187118d",
                       "once":  false
                   },
                   {
@@ -927,8 +927,8 @@
                   },
                   {
                       "path":  "D3Adventure.ini",
-                      "size":  1680,
-                      "sha256":  "4704b9763b03b55316ac41052b3ddd98db3d7adc9cf769ee1fdb9f230387d6c2",
+                      "size":  1761,
+                      "sha256":  "65f9143cc7492407a037c3a4024a943a1f17b9d952fa71ac65e9670a37c4aebd",
                       "once":  true
                   }
               ],

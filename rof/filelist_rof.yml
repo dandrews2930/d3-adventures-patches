@@ -1,11 +1,11 @@
-version: 20261231-ui12
+version: 20261231-ui13
 deletes: []
 downloadprefix: https://raw.githubusercontent.com/dandrews2930/d3-adventures-patches/main/files/
 downloads:
 - name: D3AdventureClient.dll
-  md5: 4C6A22A81D362FF2708E5882D31FF1C1
+  md5: 12C995753DF4F484E3BDE47014DE467D
   date: "20261231"
-  size: 467456
+  size: 468480
 - name: dinput8.dll
   md5: BBCE83893C15FABEB8B3E59E7E2E4031
   date: "20261231"
@@ -19,7 +19,7 @@ downloads:
   date: "20261231"
   size: 47
 - name: plugins/D3Adventure.asi
-  md5: A50072521A4A2D4A0AD3E2FB1C774C6A
+  md5: F9C09AA5E6A8CCF837131BF54340E0F7
   date: "20261231"
   size: 99840
 - name: uifiles/D3Adventure/D3A_Group.tga
@@ -555,9 +555,9 @@ downloads:
   date: "20261231"
   size: 3457
 - name: uifiles/D3Adventure/D3Heroes.ini
-  md5: E161FE5E61B2C93A561B49210D11C769
+  md5: 84ACCAE7E1C7460135CD86F671CB5331
   date: "20261231"
-  size: 4496
+  size: 4478
 - name: uifiles/D3Adventure/D3Tips.txt
   md5: 8661E3590B47CAC262C847BE6ED7E149
   date: "20261231"

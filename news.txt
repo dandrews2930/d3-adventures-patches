@@ -1,5 +1,9 @@
 Welcome to D3 Adventures.
 
+UI update 0.13:
+- Robes now show on half elves
+- The Wizard shows a purple robe on the creation screen
+
 UI update 0.12:
 - New login, server select and zone loading screens
 - New character selection and creation screens
