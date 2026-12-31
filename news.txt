@@ -1,11 +1,13 @@
 Welcome to D3 Adventures.
 
-UI update 0.8:
-- Every class has its own icon in the group window
-- Group window art and numbers fixed
-- The group window remembers where you put it
+UI update 0.12:
+- New login, server select and zone loading screens
+- New character selection and creation screens
+- New Paragon window
+- Fixes for the group, target and buff windows
+- Windows stay where you put them
 
-This is an early version, so please report problems.
+This is an early version, so please report problems. Close EverQuest before you patch.
 
 To turn the UI on, log in to a character and type:
 /loadskin D3Adventure 1

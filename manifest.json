@@ -1,6 +1,6 @@
 {
-    "version":  "2026-12-31 19:13 UTC",
-    "news":  "Welcome to D3 Adventures.\r\n\r\nUI update 0.8:\r\n- Every class has its own icon in the group window\r\n- Group window art and numbers fixed\r\n- The group window remembers where you put it\r\n\r\nThis is an early version, so please report problems.\r\n\r\nTo turn the UI on, log in to a character and type:\r\n/loadskin D3Adventure 1\r\n\r\nTo go back to the standard look:\r\n/loadskin Default 1\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
+    "version":  "2026-12-31 23:05 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo turn the UI on, log in to a character and type:\n/loadskin D3Adventure 1\n\nTo go back to the standard look:\n/loadskin Default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.1.1.0",
                     "size":  492032,
@@ -9,8 +9,8 @@
     "files":  [
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  307712,
-                      "sha256":  "480f1854dd6bc8e100cdaed215366e532328df7c9a1699ad226c59f00f14b754",
+                      "size":  467456,
+                      "sha256":  "bd5e95d5d2888db40be2df8bdbf8aff11f3698bd67349c003db3100e37d62c06",
                       "once":  false
                   },
                   {
@@ -34,13 +34,13 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "1878bcd9aa7f8753faf3ecd49be1d903982c8215348c8b076529f43e045a8bb3",
+                      "sha256":  "a6643a44d94a0da2996b47864bcd0993549dee8d896fa40206ffa59c83ede05b",
                       "once":  false
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3A_Group.tga",
                       "size":  4194322,
-                      "sha256":  "e72e74db243d9b1afa88e7f82222c9e1e87f185f4a9f0a32686b875535f6c494",
+                      "sha256":  "dd08619f82d3e07f6d5f9a00cbd047d212967442ff0e430abe61bc754646e374",
                       "once":  false
                   },
                   {
@@ -68,6 +68,12 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/D3A_Paragon.tga",
+                      "size":  4194322,
+                      "sha256":  "575600970d7181e7d8e8502cc477733d83c5e91ca611ddc1ab39ff2126704f44",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/D3A_Rock.tga",
                       "size":  65554,
                       "sha256":  "2dab12ebe3dfc6f069c9f43e5da3df02c90cac757c4c8bc4b8ff831bd1036405",
@@ -80,15 +86,795 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/D3H_ab_arcaneorb.png",
+                      "size":  7972,
+                      "sha256":  "972ee7880af898711b16d66437603a4bc36df307820fc71861cad66018c95b6c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_battlecry.png",
+                      "size":  14569,
+                      "sha256":  "6f1f49a914a7bb13913d0b6a191a7fcc728919df376aea031ac88b64b585ce0c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_bonespear.png",
+                      "size":  7761,
+                      "sha256":  "8274951c352cb1b9e0db2f6c0839f39557e5e3873c07765835b5f84b9f1afd04",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_caltrops.png",
+                      "size":  6720,
+                      "sha256":  "29cea38503b5b44e4ec6180048bdf52908e6273e2589f1730039e41ba4a9561e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_cleave.png",
+                      "size":  15581,
+                      "sha256":  "9355f3af80f7062a646ea8b53787ab46d9c1649e6035503644359c279075a10c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_consecration.png",
+                      "size":  9456,
+                      "sha256":  "9c7a6d10c4aec230f9fc8cc32785311221d6bf837c5f4a26fa13c991ecd22bc4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_cyclone.png",
+                      "size":  9371,
+                      "sha256":  "edd1dc994acb9a599eedb5a90303303e6575e8d928229ccf7e0c39e29031f14f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_divineshield.png",
+                      "size":  7468,
+                      "sha256":  "2ceb2fd5f61e4d472ae7578ff5efa22759eee5ce4942e808a26b6f3ff803d23c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_frostnova.png",
+                      "size":  9965,
+                      "sha256":  "8493d5b80ed27220597a297416d8d7678f209cbc631d05efa24fbce2fe04637b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_holystrike.png",
+                      "size":  7295,
+                      "sha256":  "72837c01ac5bde72612e36178ac9527d3203beef86d3d1612d918ca9367c9f90",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_lifetap.png",
+                      "size":  6535,
+                      "sha256":  "c898828a3e479becfab682e887dfd9c61128b6797845d57a77c7cc921e89b122",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_mantra.png",
+                      "size":  7780,
+                      "sha256":  "3daee805f4d4de9e4bd076aef3339f10bfa0b007a968187dc2641a649b0d6c38",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_meteor.png",
+                      "size":  7142,
+                      "sha256":  "004d3adb5ef4b9a614968f7013c7687534b41bc4fe26d6bdd60ee1bcc9d81325",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_multishot.png",
+                      "size":  7537,
+                      "sha256":  "c2a871d56b735d7b00427c6854dbfd174c866916145e08062b95409a0b935f17",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_raisedead.png",
+                      "size":  8028,
+                      "sha256":  "f8132c9383342841cce6008a6de24a6b41222e51c5c5d50871a55c9aa804b7a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_shieldwall.png",
+                      "size":  15182,
+                      "sha256":  "82593966f70167f1197086c4320a9f1eef892799d786e3262957da7d708baca9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_spiritwolf.png",
+                      "size":  7925,
+                      "sha256":  "8a4b3fb173e65eed0fe2a8cacddb342034d3a37ddd16a656f0d93fb6f9ab9a13",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_swarm.png",
+                      "size":  9063,
+                      "sha256":  "852e0ce3837e3b5fdb5cf0960b7d711c3648f5e5461fe71f93310e34a2bdc9cc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_thunderfist.png",
+                      "size":  7878,
+                      "sha256":  "a6c2abe362adeb2278d6757fc07aae799cebd77e6b6c1e630be53bcca3da6826",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_totem.png",
+                      "size":  8029,
+                      "sha256":  "b6b87bf5d6fb0ddbddadda708d12c20716f47a84f6c1bbc20be10388dea9ed86",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ab_vault.png",
+                      "size":  7360,
+                      "sha256":  "2d06663524a8ce6f8c8bf89f66d1ce906b186b1fd9c115f94cb10aaa2f5f4304",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_barbarian.png",
+                      "size":  141807,
+                      "sha256":  "0faa6d6fb1279c988acf9bdd9055466bf3fea0f82f1d389efeec24cd193f4f6c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_crusader.png",
+                      "size":  112698,
+                      "sha256":  "9ed639deb2667bb595b955beee38c0f992a93f5e6946168a44ee6208eb8a7f0a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_demonhunter.png",
+                      "size":  85104,
+                      "sha256":  "5139b9bd144edd4c72519b3a5394bddc9d1de17dd09f2b08e347e885b0f14641",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_monk.png",
+                      "size":  101419,
+                      "sha256":  "38df720af95ac47c452b68981e8620c4e9034cbcf94b845659adb792ce16f695",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_necromancer.png",
+                      "size":  91374,
+                      "sha256":  "0efbe2fef119f12dded3b24edf25d2017ad1905e4a27854fd4d77d8eb09241e6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_witchdoctor.png",
+                      "size":  98038,
+                      "sha256":  "4d9649b023fa206d5e0e1ec38a15754bbe838e691e88c9a00fe883812350cfca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_art_wizard.png",
+                      "size":  90132,
+                      "sha256":  "5dd8e6d4bd612c3ba988cae51b852f83769b42c64dff7ed3f95ee3998aa8084c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_back.png",
+                      "size":  42379,
+                      "sha256":  "e7446eb3282a7535c1bd819180b96f908ba0196c46c8df1cb2d41676629e4746",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_back_hot.png",
+                      "size":  49526,
+                      "sha256":  "54da8cf90f8dbace0094ee0ef9c8f700daf81ea1b5620875e2399bad7d97cee2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_back2.png",
+                      "size":  26015,
+                      "sha256":  "bac1026b5061417c3605558d555e7266067c1299783cc63e5b300d25266f1d8e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_back2_hot.png",
+                      "size":  29643,
+                      "sha256":  "fc037623dacc6c10849e5a2ed77b861f3ce80aae8ad7b8db4a832df0e16f0278",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_create.png",
+                      "size":  26026,
+                      "sha256":  "28d3fce916157d5fea33e465a26fd22182cf2fc9aded36ed536b3cfea4269cbb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_create_hot.png",
+                      "size":  29284,
+                      "sha256":  "5f29e299c364fbdfed29fd39d0274c0a158b94e66d68bab1ad36db828eeb75c2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_delete.png",
+                      "size":  25654,
+                      "sha256":  "e7e9d31969e7d0bc13966a708e3852254d68e5338240e70b3db3087bd9abc684",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_delete_hot.png",
+                      "size":  28938,
+                      "sha256":  "da9716292c1f40f1ddf14520ce92f1fcffd47ec2becc026f0b7ef193d73ce667",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_enter.png",
+                      "size":  119833,
+                      "sha256":  "59ee75c13af6f47fa8a159f0fef8c0809c5abdc088b8ccfaeb1129cfd4c3c283",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_enter_hot.png",
+                      "size":  132418,
+                      "sha256":  "0d7afde55f41e1057435f1bcc3a77870f344831791c8b419d1a999db7f577e44",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_hero.png",
+                      "size":  118146,
+                      "sha256":  "37830a9389f39f98afb6ffe352b43ff1305fa0de9b3f3c61519e9c3c8cb1690d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_b_hero_hot.png",
+                      "size":  130618,
+                      "sha256":  "afef17a64a0369943193675a3b0ef9497a6c5a564c3392cee605d3c6a61ae6c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_Bold.ttf",
+                      "size":  2105948,
+                      "sha256":  "392338c6e2926d7b435ecea51807b597b0937ce718226bf8468f60cfdd109a14",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_btn.png",
+                      "size":  40982,
+                      "sha256":  "dee2e4995e955c37fc804779474d7844a91ca81c048978582e6d51c643bd18fc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_btn_hot.png",
+                      "size":  47195,
+                      "sha256":  "1fe3915f3b9d4b330b179696d749960072781d67a347b690e40d689bae08ea9b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_btn_lit.png",
+                      "size":  73144,
+                      "sha256":  "ee33f2a000ab2df0657c4564391ce15022a410a444980f7e3b352f706ef421e2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_class_hot.png",
+                      "size":  50031,
+                      "sha256":  "236b3ef47c2e88bb4fc4dfc0a9813ecf7e41b18284e5fc5b262aca878a7ed41f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_class_lit.png",
+                      "size":  69868,
+                      "sha256":  "b3d3e9ba3777dbdd0485ebab29b332576c851385a1603b077c1b122b2e62fcd5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_class_off.png",
+                      "size":  44055,
+                      "sha256":  "99503f660937a609c71cd1ba17e2ae9dc18cff9cfd5852df77c52e00fbe78474",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_connect.png",
+                      "size":  1480114,
+                      "sha256":  "d32b02dcca2aae47f8954cb1ec9ad0ac5d36effa36da23ea2ab9c7e4e009ad2e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_cre_left.png",
+                      "size":  805004,
+                      "sha256":  "7d93e93cadb01daaea5424cea06fac09f7eb3c884c8c80fa0917e7ab7c813301",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_cre_right.png",
+                      "size":  886850,
+                      "sha256":  "843d1a192b916cc943456c922bb71bdb5e70caffb747a0bc691d8fe5df04ae63",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_down.png",
+                      "size":  1168,
+                      "sha256":  "f51cfcc1de7aaa73e2e0b6017ad41606e48e365e2c0b3b1ed0c44e2afd424733",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ember.png",
+                      "size":  25815,
+                      "sha256":  "f3cda730fa6cd9f88e0928376e863d63d060aeae11359a2b8ccab08bebb8925f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_1.png",
+                      "size":  41483,
+                      "sha256":  "b4a2c0bda5482bee5c4681178c8fadc7bf268eac16e0bded31bbdbcc7468a288",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_10.png",
+                      "size":  21895,
+                      "sha256":  "a573fb1746f8c2348f364e8595fa87c3b9e563633c8cd95d1c5d06aa5374dafe",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_11.png",
+                      "size":  21908,
+                      "sha256":  "5070b6f32aa1d38105698b50f6f19c413a1b9b7b424fa455bf17aa75e575b775",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_12.png",
+                      "size":  23222,
+                      "sha256":  "6b369d14ce052b434dc9cc893d900c25180d49a89b9809b06606b412923f3f9e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_13.png",
+                      "size":  19438,
+                      "sha256":  "6a2c8a93626dd2c2893f33fe4d004c54257907f965643613f4a5cfc86b02e6c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_14.png",
+                      "size":  22715,
+                      "sha256":  "9ab7cc4ce63bdedb7a730495d2f76ac4ab7778745f5caf58e731644e7736ea0c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_15.png",
+                      "size":  19337,
+                      "sha256":  "8eedf712867211bb3d5f7afa1011b632773fa70e0d35c7e40b8fbc096843f677",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_16.png",
+                      "size":  21360,
+                      "sha256":  "0fb9c1bf8a69ce5c010d6bd86bbf9bd0c863a52f3ef692a8e577b3e252ba2fac",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_2.png",
+                      "size":  23374,
+                      "sha256":  "385a9c387589ac043bb0fd4b39b0dc3e55bfead732bc26740654e09fa58b7d49",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_3.png",
+                      "size":  22468,
+                      "sha256":  "aff58513bade7c054a0d1e349729e2cfb178bd0dc3f944a1d294e7fd93f7401a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_4.png",
+                      "size":  19673,
+                      "sha256":  "6812d9b5a9a771719486d3e7ddd97a8ea930a0ae7db8e0ec9f879bbda8b1ff69",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_5.png",
+                      "size":  18091,
+                      "sha256":  "41a30ee21294ea550dcd0e68436568d66c88c8126ef392ad7b24b0de603c0518",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_6.png",
+                      "size":  19823,
+                      "sha256":  "bf8c895b40c51a2d43a4126ad95594a58006d3c6cbb12b4645d2ff30a5ab5575",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_7.png",
+                      "size":  20542,
+                      "sha256":  "bed018c2bb6c7e9d9c516c8eeb1c92e0536c42a77403995d0d623d59c11bbe76",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_8.png",
+                      "size":  19608,
+                      "sha256":  "9c672e0d570aed94604a1a6ff00dc2880be288657ba3103902a62154aca5c505",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_emblem_9.png",
+                      "size":  19887,
+                      "sha256":  "7e7e8546db93976676c2d8bc51caf4850a5f7fde33ebebaf231121e2f9398259",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_female_lit.png",
+                      "size":  24366,
+                      "sha256":  "7059a62e0b936f162863b7973626c0f7ef53337e8120053856289cbc6706b914",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_female_off.png",
+                      "size":  21564,
+                      "sha256":  "22e192c1e69f0c5b0027db328b5378400b3350d49e206983ed45afdb64d2db78",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_field.png",
+                      "size":  35258,
+                      "sha256":  "71fb277a3413026bba95d7dfb6028b6ff43356dcc3597f16a0ef25fd6ece61d7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_fog.png",
+                      "size":  120338,
+                      "sha256":  "537ae89844d41383e1b542dbbac7b7a4cefd7022fb9c0bd25c877e76ddf83438",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_frame.png",
+                      "size":  2782163,
+                      "sha256":  "6fadaae4a3677933736346636873f11228ffb758429e7acde093ff0de2f1fc1c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_garg_l.png",
+                      "size":  87066,
+                      "sha256":  "17471c270e4d9fa8c4d5e94ff267632628d98ca324bfa223e6b061168298b6cd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_garg_l2.png",
+                      "size":  91314,
+                      "sha256":  "83a7d9d719784352741faabc3cf632883a024bfb1e28ca6d26e2688fcef3bbd6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_garg_r.png",
+                      "size":  91040,
+                      "sha256":  "31acdc28745c1cc590537bc73d2b8acb9bc91169aaf63d515da06fc1e5e4d2dc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_garg_r2.png",
+                      "size":  74226,
+                      "sha256":  "32fcd015555558f15d116dd82c3e4748027cb82e620605924a0df610daecaf7c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_load.jpg",
+                      "size":  729234,
+                      "sha256":  "830df14602269c46cc855ae1c92350fff606a53a86645d3bf03f26563f968f23",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_load_back.jpg",
+                      "size":  3288,
+                      "sha256":  "9f5d716d533642805d643ff43b9b4d31c71b49b2bd0bd1bc1f82753fd46b329a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_load_edge.png",
+                      "size":  3170,
+                      "sha256":  "2b1c487f012c210fdbb3b998ad66aa0e58bb92cf9263982af7a569e77abe94a5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_load_fill.png",
+                      "size":  103171,
+                      "sha256":  "f7b29d168271cdc0afb41e9f16f17ffde186f80463cbdfa9395179cf635ebbc5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main.png",
+                      "size":  1679717,
+                      "sha256":  "8901f96778f3a7e174da1a9af88c2e102f875626443306915bed8ce963de2bb9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_0.png",
+                      "size":  81900,
+                      "sha256":  "a3a6f2a1721e8034748e9c3ae9b43171a98e2c4a06d9816e695c19aa7ee57f2f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_1.png",
+                      "size":  76855,
+                      "sha256":  "490f96195dfcab5bc9a7077805bacfe7d8c8fa08d5c4bab0387fce57366a9485",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_2.png",
+                      "size":  74316,
+                      "sha256":  "f9de346fe7cab2a7dddd84e071c6e98a5cf402c98661a8f90e5725e32930d8ab",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_3.png",
+                      "size":  72389,
+                      "sha256":  "5b6a6fff0f28ae7a7a6e4fb46c8b3044632ca6c9938208bb9aace528d8fd2b03",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_4.png",
+                      "size":  75980,
+                      "sha256":  "5e6e0c939019cc30e6adba36b710a1cc7f115e821d54c86aed0ceb7b6a7fbfbe",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_main_5.png",
+                      "size":  70070,
+                      "sha256":  "a546bb3fa3ee08c2698017dac0d0d2ffdbf4a015ae9c17c280044c9070d7661d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_male_lit.png",
+                      "size":  25483,
+                      "sha256":  "f90c0fd10f7e147032255d38500e996ed86e076a44f9f4a8c238c6d26489ea57",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_male_off.png",
+                      "size":  20628,
+                      "sha256":  "d4d2ea125cec2346e9c5be0e5ed3e48a156e14d212fae7f051c45a5caeecbae6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_name.png",
+                      "size":  28812,
+                      "sha256":  "149c0567718f7f527b63db7fbdb8349c5261f6b18500c2a5a9bf986f7ace8343",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_plaque.png",
+                      "size":  302512,
+                      "sha256":  "51c741a3e0f62a6c4662e5136d8eafc7485da5d19dfc1b3fe2602421d91e7b3b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_Regular.ttf",
+                      "size":  2567492,
+                      "sha256":  "dbbdbc37105a59dbd64a4a552b5841002c0990c30fd225fdcac198058e60266a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ring.png",
+                      "size":  22446,
+                      "sha256":  "34f368499207e89d9580190600aa4de6bbf7042681013b39ab8eb992e1eee788",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_ring_lit.png",
+                      "size":  28734,
+                      "sha256":  "df440b1a9eb6c3bf825e075c2f461cf341cbfcb7f0159f6d4431c9a12522453e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_row.png",
+                      "size":  34409,
+                      "sha256":  "5d98df7a6163f3131cc95f7a777ee67082938250b2a94d000b430b0cebf6cd81",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_row_lit.png",
+                      "size":  80057,
+                      "sha256":  "75b99470d72ce0de8b0f1dc2fa9f1265d2ac341193150bc389346bf2d22a76d5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_scene.png",
+                      "size":  865036,
+                      "sha256":  "039e407fe37b3655a47194a253a3e97b3b4ed872205ec595760007fa3392bf04",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sel_jaw.png",
+                      "size":  28695,
+                      "sha256":  "3cbc45e18f648521d7e1b7577cc6dc6480d72c6ce3ec7e37b91e081c4db4764b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sel_left.png",
+                      "size":  797525,
+                      "sha256":  "e95ca7d4b6b8bc00ae34e6bbcbc891bbd0156a5e8e505f188d4982c2edbc6994",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sel_lit.png",
+                      "size":  85514,
+                      "sha256":  "fe1da3a5e27990bda3a6d8977a97551e36c42bd90225461052784a942a3f9be4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sel_right.png",
+                      "size":  592651,
+                      "sha256":  "645870e3c57a0483d7cf00d118378f54d8d066a8bfe511bf8fb2c3ff8a3e1e5f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_servers.png",
+                      "size":  1147300,
+                      "sha256":  "cf49e237cac87a5d2a14055017160bdc7023e5bc5a3ab651d21b0a6ba879dbdd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_shadow.png",
+                      "size":  4993,
+                      "sha256":  "7702085818598bdf7c93f6fd2c5cd1fb71f77d198fca1997dec20e29920d68d8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_chat.png",
+                      "size":  23751,
+                      "sha256":  "07744adf1a7495013a8110032e7d91f08b4250c76cf517ecb87cbe7ea13849c5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_chat_hot.png",
+                      "size":  26037,
+                      "sha256":  "652a2fb530e2c995bd69c8a7addb26edffe139c25ecbc76be09d320d1769f835",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_credits.png",
+                      "size":  25591,
+                      "sha256":  "1eb826f66233b8079b4a352cf2cf5a03a7fd4d2ec28dd4a97b738e8ea709e220",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_credits_hot.png",
+                      "size":  27571,
+                      "sha256":  "88480b13003265ea14363315fba260bdb28d76001baec0f946a3004542cfa3e6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_enter.png",
+                      "size":  62246,
+                      "sha256":  "79b7bb22321a729dbb5235a1044788f1c69de01b9cf2b435b674959534e9aab4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_enter_hot.png",
+                      "size":  65331,
+                      "sha256":  "39dcd14ba5bf8eec301fe77d524b03aac5eaca22d197a9c40d9b88b1fbf376d0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_last.png",
+                      "size":  34529,
+                      "sha256":  "a0da95ab47b28eb9f8a2707199d47a353a0ecc96c10257cbdc9f0e428d0a7b7e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_last_hot.png",
+                      "size":  38309,
+                      "sha256":  "f03a5f1f2910d6b532106354b0fc452c36667b7f53dc5380db7bf55100f2412b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_logout.png",
+                      "size":  25344,
+                      "sha256":  "a90e5745f093fd7bd5dea8e97f4f875054797a47c494eeec4c91b40d6a1c8972",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_logout_hot.png",
+                      "size":  27387,
+                      "sha256":  "3d4d90866c324d5fe8c46789f19fd19dc878724db5c81ac0734c66f4e037a80a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_news.png",
+                      "size":  24997,
+                      "sha256":  "4f622783f8ad5d1c73d93f001cc7842638d50c09d7a319e439ffdaba48a197a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_news_hot.png",
+                      "size":  27186,
+                      "sha256":  "527ad9338fba2d4a4d28904aae2d846d5933686a052cc2063bedee4e4e749a0a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_order.png",
+                      "size":  16900,
+                      "sha256":  "110df6fb31c5143dc9479d66480b8e97354f6f049ff436ca0f3d35c44598aca0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_sv_order_hot.png",
+                      "size":  18125,
+                      "sha256":  "e68d39a262c8425c578c1af5fdf42ac76206fa6472da0895f70d43173d13977c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_thumb.png",
+                      "size":  3921,
+                      "sha256":  "234c0db3f4da6dd4bcd5e3a808dfdaf8bff74afa22c18debf1715c1d0c563fa9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_up.png",
+                      "size":  1087,
+                      "sha256":  "2da7ddc6333af498a716a027762c2a69a3c962ad408b5963b10689b49faf2f2b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_x_cre.png",
+                      "size":  3313,
+                      "sha256":  "2a344bddcec971c340288015d2e0e531521fcfa117f5739993c6633e71184b6a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_x_cre_hot.png",
+                      "size":  3465,
+                      "sha256":  "c2014be2d858275683a86a11533f846c18f3c366ae35add002cecd6117080167",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_x_hot.png",
+                      "size":  3874,
+                      "sha256":  "1a85419d774d4a2c3d74ac28394a6adbab895006d9fda0ccfaff71c4dbd20b91",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_x_sel.png",
+                      "size":  3253,
+                      "sha256":  "df626a060e5bded285531cb45116c722494a2ee10d654d60f5cfc5993c1962c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3H_x_sel_hot.png",
+                      "size":  3457,
+                      "sha256":  "b3ca0ad773fc57195bdfe653b402ac265449df87b6b3ef43721ef1854d342f63",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3Heroes.ini",
+                      "size":  4496,
+                      "sha256":  "0b34a8067bf5c4cc589cdd51bdff87eaff7ef3260ae65bdd31bf6b984a0eb133",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3Tips.txt",
+                      "size":  484,
+                      "sha256":  "96786bc5c64b24acf0a16bceaa4c6a78450ddc6d0533fc3733709d2fbae8168f",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI.xml",
                       "size":  9437,
                       "sha256":  "0fcf5dc9bb9d8e4d5d83297bea62bafeb2080d379af72a095502328e4ab78ef6",
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/EQUI_AAWindow.xml",
+                      "size":  34226,
+                      "sha256":  "8cae94cfdabaf3d9ba65e35ca4b53da786c7fd1fc4d466815a67dcf777a92356",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI_BuffWindow.xml",
                       "size":  14475,
                       "sha256":  "595a0df2cf0cb8dd4f791c1f24c7df87e0cd4e09d55ba95e81cb61a3dcee731a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_CharacterCreate.xml",
+                      "size":  127359,
+                      "sha256":  "7c044fed2c2b9c252c122d6877294ba394696b20ea93c180b831c698e6adfaa8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/EQUI_CharacterListWnd.xml",
+                      "size":  24428,
+                      "sha256":  "1f67f20ff248127228ad2b78a363344487d38cdc91f84a38600db2663cf592ca",
                       "once":  false
                   },
                   {
@@ -105,8 +891,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI_D3Theme.xml",
-                      "size":  98367,
-                      "sha256":  "d49aa94c1c8566cd494446dfbc937d2684005c7df35b2fddebcdba63630a029a",
+                      "size":  117098,
+                      "sha256":  "b9e652fa12fcb17324b59af8750473d8231ed47386ee675cbd9ea7344bb119e0",
                       "once":  false
                   },
                   {
@@ -141,8 +927,8 @@
                   },
                   {
                       "path":  "D3Adventure.ini",
-                      "size":  825,
-                      "sha256":  "0db303bac09e962081546c6b79a12eee1df000e33efca18b4e1cda8cda42be68",
+                      "size":  1680,
+                      "sha256":  "4704b9763b03b55316ac41052b3ddd98db3d7adc9cf769ee1fdb9f230387d6c2",
                       "once":  true
                   }
               ],

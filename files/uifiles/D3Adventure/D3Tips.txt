@@ -1,0 +1,5 @@
+; Tips on the loading screen, one per line. Lines starting with ; are left out.
+Spend your Paragon points across Core, Offense, Defense, and Utility to unlock devastating power.
+Drag the target, group, buff and chat windows wherever you like. They stay there the next time you play.
+Every hero shares one pool of Paragon points across all four trees, so choose where they count most.
+On the character screens, hold the left mouse button beside your hero and drag to turn them around.
