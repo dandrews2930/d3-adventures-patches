@@ -1,8 +1,13 @@
 Welcome to D3 Adventures.
 
-New: custom inventory, HUD, target, group, chat and buff windows. This is an early version, so please report problems.
+UI update 0.8:
+- Every class has its own icon in the group window
+- Group window art and numbers fixed
+- The group window remembers where you put it
 
-To turn it on, log in to a character and type:
+This is an early version, so please report problems.
+
+To turn the UI on, log in to a character and type:
 /loadskin D3Adventure 1
 
 To go back to the standard look:

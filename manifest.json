@@ -1,6 +1,6 @@
 {
-    "version":  "2026-12-31 18:48 UTC",
-    "news":  "Welcome to D3 Adventures.\r\n\r\nNew: custom inventory, HUD, target, group, chat and buff windows. This is an early version, so please report problems.\r\n\r\nTo turn it on, log in to a character and type:\r\n/loadskin D3Adventure 1\r\n\r\nTo go back to the standard look:\r\n/loadskin Default 1\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
+    "version":  "2026-12-31 19:13 UTC",
+    "news":  "Welcome to D3 Adventures.\r\n\r\nUI update 0.8:\r\n- Every class has its own icon in the group window\r\n- Group window art and numbers fixed\r\n- The group window remembers where you put it\r\n\r\nThis is an early version, so please report problems.\r\n\r\nTo turn the UI on, log in to a character and type:\r\n/loadskin D3Adventure 1\r\n\r\nTo go back to the standard look:\r\n/loadskin Default 1\r\n\r\nSelect D3 Adventures under Standard Servers after you log in.\r\n",
     "patcher":  {
                     "version":  "1.1.1.0",
                     "size":  492032,
@@ -9,8 +9,8 @@
     "files":  [
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  307200,
-                      "sha256":  "e4dbb4e6de001758ca7dd000f0bcbb4fa7b6763a3b3900a038f6487768d4c7ec",
+                      "size":  307712,
+                      "sha256":  "480f1854dd6bc8e100cdaed215366e532328df7c9a1699ad226c59f00f14b754",
                       "once":  false
                   },
                   {
@@ -34,13 +34,13 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "a62799e7c4249661f4149f2ab4fe459f4f5ec9438229710e05dc06db5cf4fd39",
+                      "sha256":  "1878bcd9aa7f8753faf3ecd49be1d903982c8215348c8b076529f43e045a8bb3",
                       "once":  false
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3A_Group.tga",
                       "size":  4194322,
-                      "sha256":  "437e03936fa034d181b91f461b594d366a5df010f025050591f0c26795faf45c",
+                      "sha256":  "e72e74db243d9b1afa88e7f82222c9e1e87f185f4a9f0a32686b875535f6c494",
                       "once":  false
                   },
                   {
@@ -70,13 +70,13 @@
                   {
                       "path":  "uifiles/D3Adventure/D3A_Rock.tga",
                       "size":  65554,
-                      "sha256":  "da9f2345e4939db935d31233a690a1b26d89e4130ef00d7ffb97003a1f67b98b",
+                      "sha256":  "2dab12ebe3dfc6f069c9f43e5da3df02c90cac757c4c8bc4b8ff831bd1036405",
                       "once":  false
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3A_Slate.tga",
                       "size":  65554,
-                      "sha256":  "eebf72cdcd473bede48473391ce65e849236ccc3e16638c7ecf6cd4be42ec413",
+                      "sha256":  "172869e7f22c26329bcffad01492ff9196feffdb5ded1cf760174f5009552557",
                       "once":  false
                   },
                   {
@@ -105,14 +105,14 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI_D3Theme.xml",
-                      "size":  93419,
-                      "sha256":  "0d9cdcc6e17297ccd81079f438f4111945deb36aa9ebb933b4e9ce6ca5c0c436",
+                      "size":  98367,
+                      "sha256":  "d49aa94c1c8566cd494446dfbc937d2684005c7df35b2fddebcdba63630a029a",
                       "once":  false
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI_GroupWindow.xml",
-                      "size":  63209,
-                      "sha256":  "a9386aae032b659b3dd43383ab7d2b1cc44ccd9bab65898eb3665a0b693b7177",
+                      "size":  63239,
+                      "sha256":  "369d7627f2402b1e9cd67667de3d54d7b2b297fa5e84481f5d75bd9c17fe79bb",
                       "once":  false
                   },
                   {
