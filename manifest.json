@@ -1,6 +1,6 @@
 {
-    "version":  "2027-01-01 03:54 UTC",
-    "news":  "Welcome to D3 Adventures.\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
+    "version":  "2027-01-01 05:52 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUI update 0.18:\n- Real Damage, Toughness and Recovery numbers, with a full stats page\n- The Skills and Paragon tabs open their windows (Skills is a preview)\n- Comparing items now shows what would really change\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.1.1.0",
                     "size":  492032,
@@ -9,8 +9,8 @@
     "files":  [
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  640000,
-                      "sha256":  "7c0e100edd0cecff7ddf8992f0ff4d422dbcdee30cd0e415f78c9fa9cfac4338",
+                      "size":  784384,
+                      "sha256":  "78a321bb43a5ae397956207a0c6a55ed3b6c393ec40134318c8af03b89441998",
                       "once":  false
                   },
                   {
@@ -40,7 +40,7 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "36eec522ebd965e445d38c9e71a0abac7798e374533cfb3dd30236a0c1edb435",
+                      "sha256":  "bcb40e97ac7d689a19e2c149ef6fbf57f266536538368af15834af41b9fca50a",
                       "once":  false
                   },
                   {
@@ -903,14 +903,38 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3Heroes.ini",
-                      "size":  4478,
-                      "sha256":  "35634d06e41ac265612b3c1d16a193829cc49f59b8908125a7801b99b187118d",
+                      "size":  4560,
+                      "sha256":  "cd038cdd7695baa1aa2d57eea4cd0a78caa99021f5b9e48a6a7a5297e99c5d7f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_Liquid.png",
+                      "size":  141414,
+                      "sha256":  "d0dfade6768369721803428ffbe29efb65061bd6d77f091588e220e3e21c9cde",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_Skills.png",
+                      "size":  639874,
+                      "sha256":  "4a73d1b156d41facb719d2daaf2531a9e37f8a09423146613b0ec74ec454e21f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_Stats.png",
+                      "size":  120283,
+                      "sha256":  "79c7af838b10b29301f5ff483fb0e08ee37d135dc23e27c957a9db60a6cb2e19",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3Skills.txt",
+                      "size":  54300,
+                      "sha256":  "fcd3263ba317a5e2fdef7d02636831698b3441e92b80a9ba890c5e84ed41852f",
                       "once":  false
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3Tips.txt",
-                      "size":  484,
-                      "sha256":  "96786bc5c64b24acf0a16bceaa4c6a78450ddc6d0533fc3733709d2fbae8168f",
+                      "size":  489,
+                      "sha256":  "f590b35d90553dcccafdd8302c43dd2f5c21096fce455a1761e280faea22a7d2",
                       "once":  false
                   },
                   {
@@ -1029,8 +1053,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI.xml",
-                      "size":  9482,
-                      "sha256":  "45bf571e9b542cb34d3073530537f9c518083bbc6302ee314b6513481590d52f",
+                      "size":  9525,
+                      "sha256":  "3dca8e47480214f05f28a79829e22ad27e0224ab0eadc9722a2c505a19a17375",
                       "once":  false
                   },
                   {
@@ -1076,6 +1100,12 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/EQUI_D3SkillsWnd.xml",
+                      "size":  695,
+                      "sha256":  "051fc152609f7825ad5f395d86e5dfbf03aa7917a37987887ba23b700e11bac5",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI_D3Theme.xml",
                       "size":  121303,
                       "sha256":  "045c50ed621bdbfb1b08b77863e7e6e92655587a9f50cb8778fd4f0546eec16a",
@@ -1101,8 +1131,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI_Inventory.xml",
-                      "size":  200265,
-                      "sha256":  "29cf03088b4bb953c0113bb7e0ca6b1f9412c8f9129b5993800ef93ab74f9ebd",
+                      "size":  203117,
+                      "sha256":  "e14a880d90d83ae700c6cff9b3db8db83c5c91e3cc027f0ee803216ee3069757",
                       "once":  false
                   },
                   {
@@ -1125,8 +1155,8 @@
                   },
                   {
                       "path":  "D3Adventure.ini",
-                      "size":  2345,
-                      "sha256":  "d5e91af8efa3fd36d37f074c96ee17bf3d074567611ae200cdf099dd84bb8b26",
+                      "size":  2611,
+                      "sha256":  "222be325a5b779ddb0f5c264da359a7001dbe4f8ec0ab51097f93e374193e5d0",
                       "once":  true
                   }
               ],

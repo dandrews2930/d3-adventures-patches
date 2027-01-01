@@ -1,5 +1,10 @@
 Welcome to D3 Adventures.
 
+UI update 0.18:
+- Real Damage, Toughness and Recovery numbers, with a full stats page
+- The Skills and Paragon tabs open their windows (Skills is a preview)
+- Comparing items now shows what would really change
+
 UI update 0.17:
 - Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.
 

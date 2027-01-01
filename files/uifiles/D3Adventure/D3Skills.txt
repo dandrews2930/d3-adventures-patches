@@ -1,0 +1,1161 @@
+; The abilities the client shows while the server sends none. Written by tools/skills/build.py; fields are separated by tabs.
+slots	active	1,2,4,9,14,19
+slots	passive	10,20,30,70
+class	barbarian	Barbarian	fury
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	might	Might
+group	tactics	Tactics
+group	rage	Rage
+skill	bash	Bash	primary	1	203	+6 Fury per attack		320%	A heavy blow that staggers a single foe and builds Fury.
+rune	Frostbite	6	
+rune	Onslaught	13	Lightning damage
+rune	Punish	26	
+rune	Instigation	44	Fire damage
+rune	Pulverize	52	100% Fire
+skill	cleave	Cleave	primary	3	104	+6 Fury per attack		200%	A wide swing that cuts everyone standing in front of you.
+rune	Rupture	9	160% Fire
+rune	Reaping Swing	18	Fire damage
+rune	Scattering Blast	30	80%
+rune	Broad Sweep	47	235% Lightning
+rune	Gathering Storm	55	Cold damage
+skill	frenzy	Frenzy	primary	11	50	+4 Fury per attack		220%	Strike faster and faster; each hit speeds up the next.
+rune	Sidearm	17	300% Cold
+rune	Berserk	22	Cold damage
+rune	Vanguard	34	
+rune	Smite	51	
+rune	Maniac	59	Fire damage
+skill	weaponthrow	Weapon Throw	primary	17	172	+6 Fury per attack		275%	Hurl a spare weapon at an enemy out of reach.
+rune	Mighty Throw	21	400% Lightning
+rune	Ricochet	25	Fire damage
+rune	Throwing Hammer	33	
+rune	Stupefy	42	
+rune	Balanced Weapon	54	Fire damage
+skill	hammeroftheancients	Hammer of the Ancients	secondary	2	214	-20 Fury		535%	Call down a giant hammer that crushes what is before you.
+rune	Rolling Thunder	7	505%
+rune	Smash	15	640% Fire
+rune	The Devil's Anvil	27	Cold damage
+rune	Thunderstrike	39	Lightning damage
+rune	Birthright	53	
+skill	rend	Rend	secondary	5	216	-20 Fury		1100% Physical over 5 s	Open deep wounds that bleed every enemy around you.
+rune	Ravage	11	Fire damage
+rune	Blood Lust	19	
+rune	Lacerate	33	1350% Lightning over 5 s
+rune	Mutilate	45	Cold damage
+rune	Bloodbath	56	1100% Physical over 5 s
+skill	seismicslam	Seismic Slam	secondary	12	169	-30 Fury		620%	Slam the ground and send a shockwave forward.
+rune	Stagger	18	Lightning damage
+rune	Shattered Ground	25	735% Fire
+rune	Rumble	35	15%, Physical damage
+rune	Strength from Earth	48	
+rune	Permafrost	57	755% Cold
+skill	whirlwind	Whirlwind	secondary	20	174	-10 Fury		340%	Spin through the enemy, hitting all you pass.
+rune	Dust Devils	24	180%
+rune	Hurricane	29	Cold damage
+rune	Blood Funnel	37	
+rune	Wind Shear	44	Lightning damage
+rune	Volcanic Eruption	59	400% Fire
+skill	ancientspear	Ancient Spear	secondary	26	209	-25 Fury		500%	Throw a barbed spear and drag the wounded back to you.
+rune	Ranseur	29	
+rune	Harpoon	34	
+rune	Jagged Edge	42	640% Fire
+rune	Boulder Toss	48	20%
+rune	Rage Flip	59	
+skill	groundstomp	Ground Stomp	defensive	4	201	+15 Fury	12		Stamp hard enough to stun everything nearby.
+rune	Deafening Crash	12	
+rune	Wrenching Smash	18	
+rune	Trembling Stomp	28	575% Fire
+rune	Foot of the Mountain	40	
+rune	Jarring Slam	54	
+skill	leap	Leap	defensive	8	4	+15 Fury	10	180%	Jump into the fight and land with a crash.
+rune	Iron Impact	14	
+rune	Launch	21	180%
+rune	Toppling Impact	32	
+rune	Call of Arreat	44	
+rune	Death from Above	60	
+skill	sprint	Sprint	defensive	16	112	-20 Fury			Run faster for a short while.
+rune	Rush	23	
+rune	Run Like the Wind	29	60% Physical
+rune	Marathon	38	
+rune	Gangway	46	25%
+rune	Forced March	53	
+skill	ignorepain	Ignore Pain	defensive	22	205		30		Shrug off a large part of all damage for a few moments.
+rune	Bravado	26	
+rune	Iron Hide	31	
+rune	Ignorance is Bliss	36	
+rune	Mob Rule	43	
+rune	Contempt for Weakness	58	
+skill	overpower	Overpower	might	9	49		12	380%	A sudden burst of steel that hits all around you.
+rune	Storm of Steel	15	380%
+rune	Killing Spree	23	Lightning damage
+rune	Crushing Advance	32	
+rune	Momentum	39	
+rune	Revel	49	760% Fire
+skill	revenge	Revenge	might	13	147			300%	Answer the blows you take with a healing counterstrike.
+rune	Blood Law	19	
+rune	Best Served Cold	25	Cold damage
+rune	Retribution	36	700% Fire
+rune	Grudge	41	Lightning damage
+rune	Provocation	52	
+skill	furiouscharge	Furious Charge	might	21	9	-1 Charge		600%	Rush forward and knock aside whatever stands in the way.
+rune	Battering Ram	27	1050% Fire
+rune	Merciless Assault	33	
+rune	Stamina	38	
+rune	Cold Rush	47	Cold damage
+rune	Dreadnought	56	Lightning damage
+skill	avalanche	Avalanche	might	61	126		30	2400%	Bring rocks down on a chosen spot.
+rune	Volcano	62	6600% Fire over 5 s
+rune	Lahar	63	
+rune	Snow-Capped Mountain	65	2800% Cold
+rune	Tectonic Rift	67	
+rune	Glacier	69	2400% Cold
+skill	threateningshout	Threatening Shout	tactics	14	28	+15 Fury	10		A roar that weakens the attacks of nearby enemies.
+rune	Intimidate	23	
+rune	Falter	28	
+rune	Grim Harvest	37	
+rune	Demoralize	43	
+rune	Terrify	57	
+skill	battlerage	Battle Rage	tactics	22	7	-20 Fury			Work yourself into a rage that raises damage and critical hits.
+rune	Marauder's Rage	26	
+rune	Ferocity	31	
+rune	Swords to Ploughshares	38	
+rune	Into the Fray	46	
+rune	Bloodshed	54	
+skill	warcry	War Cry	tactics	28	135	+20 Fury	20		A rallying cry that toughens you and your group.
+rune	Hardened Wrath	32	
+rune	Charge!	35	
+rune	Invigorate	41	
+rune	Veteran's Warning	49	
+rune	Impunity	60	
+skill	earthquake	Earthquake	rage	19	157	-25 Fury	60	4800% Fire over 8 s	Shake and burn the ground around you.
+rune	Giant's Stride	24	300% Fire
+rune	Chilling Earth	29	
+rune	The Mountain's Call	39	Lightning damage
+rune	Molten Fury	50	6000% Fire
+rune	Cave-In	56	Physical damage
+skill	calloftheancients	Call of the Ancients	rage	25	107		120	270%	Summon three ancient warriors to fight beside you.
+rune	The Council Rises	31	540% Fire
+rune	Duty to the Clan	37	Cold damage
+rune	Ancients' Blessing	45	
+rune	Ancients' Fury	51	
+rune	Together as One	58	Lightning damage
+skill	wrathoftheberserker	Wrath of the Berserker	rage	30	164		120		Become fury itself: stronger, faster and harder to hit.
+rune	Arreat's Wail	36	3400% Fire
+rune	Insanity	40	
+rune	Slaughter	46	300%
+rune	Striding Giant	52	
+rune	Thrive on Chaos	60	
+passive	poundofflesh	Pound of Flesh	10	99	Health globes appear more often and heal you more.
+passive	ruthless	Ruthless	10	216	Hit much harder against enemies that are almost dead.
+passive	nervesofsteel	Nerves of Steel	13	205	Vitality also makes your armor stronger.
+passive	weaponsmaster	Weapons Master	16	202	Each kind of weapon gives its own advantage.
+passive	inspiringpresence	Inspiring Presence	20	109	Your shouts last longer and heal the group.
+passive	berserkerrage	Berserker Rage	20	7	Deal more damage while your Fury is full.
+passive	bloodthirst	Bloodthirst	24	140	Spending Fury returns some of your life.
+passive	animosity	Animosity	27	135	Gain more Fury and hold more of it.
+passive	superstition	Superstition	30	46	Take less damage from magic, which feeds your Fury.
+passive	toughasnails	Tough as Nails	30	155	More armor, and attackers hurt themselves more on it.
+passive	noescape	No Escape	35	209	Thrown weapons and spears hit harder.
+passive	relentless	Relentless	40	132	Take far less damage when your life is low.
+passive	brawler	Brawler	45	198	Deal more damage when several enemies crowd you.
+passive	juggernaut	Juggernaut	50	151	Shake off control effects sooner and heal when you do.
+passive	unforgiving	Unforgiving	55	86	Fury builds by itself instead of fading.
+passive	boonofbulkathos	Boon of Bul-Kathos	60	107	Your greatest abilities are ready again sooner.
+passive	earthenmight	Earthen Might	64	169	Earth abilities give back Fury.
+passive	swordandboard	Sword and Board	66	213	Spending Fury behind a shield protects you further.
+passive	rampage	Rampage	68	3	Every kill makes you stronger for a while.
+class	crusader	Crusader	wrath
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	utility	Utility
+group	laws	Laws
+group	conviction	Conviction
+skill	punish	Punish	primary	1	211	+5 Wrath per attack		335%	Strike hard and ready your shield for the next blow.
+rune	Roar	6	75% Fire
+rune	Celerity	17	
+rune	Rebirth	26	
+rune	Retaliate	45	140% Holy
+rune	Fury	52	
+skill	slash	Slash	primary	3	176	+5 Wrath per attack		230% Fire	Sweep burning light across everyone ahead.
+rune	Electrify	9	
+rune	Carve	18	
+rune	Crush	34	
+rune	Zeal	47	
+rune	Guard	54	
+skill	smite	Smite	primary	11	78	+5 Wrath per attack		175% Holy, 150% Holy	Strike one enemy and chain holy light to others.
+rune	Shatter	14	60% Holy
+rune	Shackle	20	
+rune	Surge	37	
+rune	Reaping	51	
+rune	Shared Fate	57	
+skill	justice	Justice	primary	15	214	+5 Wrath per attack		245%	Throw a hammer of light at a distant foe.
+rune	Burst	22	60% Lightning
+rune	Crack	31	245% Holy
+rune	Hammer of Pursuit	40	335%
+rune	Sword of Justice	48	
+rune	Holy Bolt	60	
+skill	shieldbash	Shield Bash	secondary	2	82	-30 Wrath		700%	Charge a short way and slam the shield home.
+rune	Shattered Shield	7	740%
+rune	One on One	15	
+rune	Shield Cross	27	155%
+rune	Crumble	39	
+rune	Pound	53	1320%
+skill	sweepattack	Sweep Attack	secondary	5	50	-20 Wrath		480%	Swing a long flail in a wide arc.
+rune	Blazing Sweep	11	120% over 2 s
+rune	Trip Attack	19	
+rune	Holy Shock	33	
+rune	Gathering Sweep	45	Holy damage
+rune	Inspiring Sweep	55	
+skill	blessedhammer	Blessed Hammer	secondary	12	161	-10 Wrath		320% Holy	Send a holy hammer spiraling outward.
+rune	Burning Wrath	18	330% Fire
+rune	Thunderstruck	22	60% Lightning
+rune	Limitless	35	640% Holy
+rune	Brute Force	48	460% Physical
+rune	Dominion	57	
+skill	blessedshield	Blessed Shield	secondary	20	128	-20 Wrath		430% Holy	Throw your shield so that it bounces between enemies.
+rune	Staggering Shield	24	
+rune	Combust	29	310% Fire
+rune	Divine Aegis	38	
+rune	Shattering Throw	44	170% Holy
+rune	Piercing Shield	59	
+skill	fistoftheheavens	Fist of the Heavens	secondary	26	162	-30 Wrath		545% Lightning, 255% Lightning	Call a bolt from above that bursts where it lands.
+rune	Divine Well	32	40% Holy
+rune	Heaven's Tempest	36	100% Fire
+rune	Fissure	42	410% Lightning over 5 s, 135% Lightning
+rune	Reverberation	47	
+rune	Retribution	54	270% Holy, 435% Holy
+skill	shieldglare	Shield Glare	defensive	4	98		12		Blind the enemies in front with light from your shield.
+rune	Divine Verdict	12	
+rune	Uncertainty	18	
+rune	Zealous Glare	28	
+rune	Emblazoned Shield	41	60%
+rune	Subdue	51	
+skill	ironskin	Iron Skin	defensive	8	151		30		Turn your skin to metal for a few seconds.
+rune	Reflective Skin	14	
+rune	Steel Skin	21	
+rune	Explosive Skin	32	1400%
+rune	Charged Up	44	
+rune	Flash	56	
+skill	consecration	Consecration	defensive	16	187		30		Bless the ground so that allies on it heal.
+rune	Bathed in Light	23	
+rune	Bed of Nails	29	
+rune	Aegis Purgatory	39	
+rune	Shattered Ground	46	155% Fire
+rune	Fearful	53	
+skill	judgment	Judgment	defensive	22	133		20		Hold a group of enemies in place.
+rune	Penitence	27	
+rune	Mass Verdict	31	
+rune	Deliberation	37	
+rune	Resolved	43	
+rune	Debilitate	59	
+skill	provoke	Provoke	utility	9	153	+30 Wrath	20		Taunt those around you and gain Wrath from each.
+rune	Cleanse	15	
+rune	Flee Fool	23	
+rune	Too Scared to Run	32	
+rune	Charged Up	40	50% Lightning
+rune	Hit Me	50	
+skill	steedcharge	Steed Charge	utility	13	112		16		Call a warhorse and ride through the enemy.
+rune	Spiked Barding	19	
+rune	Nightmare	25	550%, Fire damage
+rune	Rejuvenation	36	
+rune	Endurance	42	
+rune	Draw and Quarter	52	185% Holy
+skill	condemn	Condemn	utility	21	83		15	1160% Holy	Gather holy power that explodes after a moment.
+rune	Vacuum	26	
+rune	Unleashed	33	
+rune	Eternal Retaliation	38	
+rune	Shattering Explosion	47	
+rune	Reciprocate	56	
+skill	phalanx	Phalanx	utility	27	96	-30 Wrath		490%	Send ghostly soldiers marching forward.
+rune	Bowmen	30	185%
+rune	Shield Charge	35	180%
+rune	Stampede	43	490%
+rune	Shield Bearers	49	
+rune	Bodyguard	64	Physical damage
+skill	lawsofvalor	Laws of Valor	laws	14	15		30		Your group attacks faster; call on it for more.
+rune	Invincible	21	
+rune	Frozen in Terror	25	
+rune	Critical	33	
+rune	Unstoppable Force	45	
+rune	Answered Prayer	54	
+skill	lawsofjustice	Laws of Justice	laws	17	130		30		Your group resists more; call on it to absorb damage.
+rune	Protect the Innocent	23	
+rune	Immovable Object	30	
+rune	Faith's Armor	37	
+rune	Decaying Strength	43	
+rune	Bravery	57	
+skill	lawsofhope	Laws of Hope	laws	24	132		30		Your group heals steadily; call on it for a shield.
+rune	Wings of Angels	31	
+rune	Eternal Hope	34	
+rune	Hopeful Cry	40	
+rune	Faith's Reward	48	
+rune	Promise of Faith	58	
+skill	fallingsword	Falling Sword	conviction	19	210	-25 Wrath	30	1700%	Rise into the sky and crash down on a chosen place.
+rune	Superheated	24	310% Fire
+rune	Part the Clouds	28	605% Lightning
+rune	Rise Brothers	38	Physical damage
+rune	Rapid Descent	50	
+rune	Flurry	56	230% Holy
+skill	akaratschampion	Akarat's Champion	conviction	25	163		90		Become a champion of light with more Wrath and damage.
+rune	Fire Starter	29	460% Fire over 3 s
+rune	Embodiment of Power	34	
+rune	Rally	42	
+rune	Prophet	49	
+rune	Hasteful	58	
+skill	heavensfury	Heaven's Fury	conviction	30	21		20	1710% Holy over 6 s	Hold a ray of holy light on your enemies.
+rune	Blessed Ground	31	1550% over 5 s
+rune	Ascendancy	36	2766% Holy over 6 s
+rune	Split Fury	44	1980% Holy over 6 s
+rune	Thou Shalt Not Pass	52	
+rune	Fires of Heaven	62	960% Holy
+skill	bombardment	Bombardment	conviction	61	51		60		Have the heavens rain fire on random targets.
+rune	Barrels of Spikes	63	
+rune	Annihilate	65	
+rune	Mine Field	67	160% Fire
+rune	Impactful Bombardment	69	3320%
+rune	Targeted	70	
+passive	heavenlystrength	Heavenly Strength	10	134	Carry a two-handed weapon together with a shield.
+passive	fervor	Fervor	10	110	One-handed weapons strike faster and ready abilities sooner.
+passive	vigilant	Vigilant	13	43	Heal steadily and take less harm from magic.
+passive	righteousness	Righteousness	16	187	Hold more Wrath.
+passive	insurmountable	Insurmountable	20	213	Blocking an attack gives Wrath.
+passive	fanaticism	Fanaticism	20	167	Your basic attacks are faster.
+passive	indestructible	Indestructible	25	99	Once in a while, survive a blow that would kill you.
+passive	holycause	Holy Cause	27	128	Weapon damage rises, and holy damage heals you.
+passive	wrathful	Wrathful	30	113	Spending Wrath heals you.
+passive	divinefortress	Divine Fortress	30	150	Blocking better also makes your armor better.
+passive	lordcommander	Lord Commander	35	109	Mounts and phalanxes are ready sooner and hit harder.
+passive	holdyourground	Hold Your Ground	40	77	Block more, but never dodge.
+passive	longarmofthelaw	Long Arm of the Law	45	121	Your laws last longer when called upon.
+passive	ironmaiden	Iron Maiden	50	155	Attackers suffer much more from your thorns.
+passive	renewal	Renewal	55	82	Blocking heals you.
+passive	finery	Finery	60	194	Every gem you wear adds Strength.
+passive	blunt	Blunt	65	214	Hammer abilities deal more damage.
+passive	toweringshield	Towering Shield	70	46	Shield abilities deal more damage and return sooner.
+class	demonhunter	Demon Hunter	hatred,discipline
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	hunting	Hunting
+group	devices	Devices
+group	archery	Archery
+skill	hungeringarrow	Hungering Arrow	primary	1	127	+4 Hatred		155%	An arrow that seeks its prey and may pierce it.
+rune	Puncturing Arrow	6	
+rune	Serrated Arrow	17	Fire damage
+rune	Shatter Shot	26	Lightning damage
+rune	Devouring Arrow	42	Cold damage
+rune	Spray of Teeth	52	60%
+skill	entanglingshot	Entangling Shot	primary	3	145	+4 Hatred		200%	Chain enemies together and slow them.
+rune	Chain Gang	9	
+rune	Shock Collar	18	80% Lightning over 2 s
+rune	Heavy Burden	34	Cold damage
+rune	Justice is Served	47	Fire damage
+rune	Bounty Hunter	54	
+skill	bolas	Bolas	primary	11	188	+4 Hatred		160% Fire, 110% Fire	Throw an explosive cord that goes off after a moment.
+rune	Volatile Explosives	14	
+rune	Thunder Ball	24	
+rune	Freezing Strike	37	160% Cold
+rune	Bitter Pill	51	Lightning damage
+rune	Imminent Doom	57	216% Fire, 148% Fire
+skill	evasivefire	Evasive Fire	primary	14	184	+4 Hatred		200%, 100%	Shoot while leaping back from enemies that come close.
+rune	Hardened	21	
+rune	Parting Gift	26	150% Physical
+rune	Covering Fire	34	200% Fire
+rune	Focus	42	Cold damage
+rune	Surge	53	Lightning damage
+skill	grenade	Grenade	primary	15	54	+4 Hatred		160% Fire	Roll out grenades that bounce and explode.
+rune	Tinkerer	22	
+rune	Cluster Grenades	32	200% Fire
+rune	Grenade Cache	40	160% Fire
+rune	Stun Grenade	48	
+rune	Cold Grenade	60	160% Cold, 120% Cold over 3 s
+skill	impale	Impale	secondary	2	215	-20 Hatred		750%	Throw a knife straight through one target.
+rune	Impact	7	
+rune	Chemical Burn	15	500% Fire over 2 s
+rune	Overpenetration	28	
+rune	Ricochet	53	Lightning damage
+rune	Grievous Wounds	58	
+skill	rapidfire	Rapid Fire	secondary	5	185	-20 Hatred		685% Physical	Fire a stream of arrows for as long as you can.
+rune	Withering Fire	11	
+rune	Frost Shots	19	Cold damage
+rune	Fire Support	32	145% Physical
+rune	High Velocity	45	
+rune	Bombardment	56	545% Fire
+skill	chakram	Chakram	secondary	12	197	-10 Hatred		380% Physical	Throw a curving blade that cuts on its way.
+rune	Twin Chakrams	18	220% Fire
+rune	Serpentine	26	500% Cold
+rune	Razor Disk	34	380% Physical
+rune	Boomerang	48	400% Lightning
+rune	Shuriken Cloud	57	200%, Physical damage
+skill	elementalarrow	Elemental Arrow	secondary	20	182	-10 Hatred		300% Fire	Loose an arrow charged with one of the elements.
+rune	Ball Lightning	24	300% Lightning
+rune	Frost Arrow	29	330% Cold
+rune	Immolation Arrow	36	300% Fire, 315% Fire over 2 s
+rune	Lightning Bolts	43	300% Lightning
+rune	Nether Tentacles	59	300% Physical
+skill	caltrops	Caltrops	defensive	4	159	-6 Discipline			Scatter spikes that slow whoever steps on them.
+rune	Hooked Spines	12	
+rune	Torturous Ground	18	
+rune	Jagged Spikes	28	270% Physical over 6 s
+rune	Carved Stakes	41	
+rune	Bait the Trap	54	
+skill	smokescreen	Smoke Screen	defensive	8	85	-14 Discipline	1.5		Vanish in smoke, so nothing can hurt you for a moment.
+rune	Displacement	14	
+rune	Lingering Fog	23	
+rune	Healing Vapors	33	
+rune	Special Recipe	44	
+rune	Vanishing Powder	59	
+skill	shadowpower	Shadow Power	defensive	16	93	-14 Discipline			Draw on shadows; your hits give back life.
+rune	Night Bane	21	
+rune	Blood Moon	29	
+rune	Well of Darkness	37	
+rune	Gloom	51	
+rune	Shadow Glide	58	
+skill	vault	Vault	hunting	9	5	-8 Discipline			Tumble out of danger.
+rune	Action Shot	16	75%
+rune	Rattling Roll	23	
+rune	Tumble	33	
+rune	Acrobatics	38	
+rune	Trail of Cinders	49	300% Fire over 3 s
+skill	preparation	Preparation	hunting	13	136		45		Take a breath and fill your Discipline at once.
+rune	Invigoration	19	
+rune	Punishment	25	
+rune	Battle Scars	35	
+rune	Focused Mind	44	
+rune	Backup Plan	52	
+skill	companion	Companion	hunting	17	144		30		Bring a trained animal to hunt with you.
+rune	Spider Companion	22	140% Physical
+rune	Bat Companion	29	Physical damage
+rune	Boar Companion	41	Physical damage
+rune	Ferret Companion	46	Physical damage
+rune	Wolf Companion	59	Physical damage
+skill	markedfordeath	Marked for Death	hunting	21	89	-3 Discipline			Mark an enemy so that it takes more damage.
+rune	Contagion	27	
+rune	Valley of Death	31	
+rune	Grim Reaper	39	
+rune	Mortal Enemy	48	
+rune	Death Toll	60	
+skill	fanofknives	Fan of Knives	devices	14	8		10	620%	Throw knives in every direction.
+rune	Pinpoint Accuracy	23	1600% Lightning
+rune	Bladed Armor	32	Cold damage
+rune	Knives Expert	38	Fire damage
+rune	Fan of Daggers	44	Fire damage
+rune	Assassin's Knives	59	620%
+skill	spiketrap	Spike Trap	devices	17	160	-15 Hatred		1160% Fire	Lay traps that go off when you attack.
+rune	Echoing Blast	27	2020% Cold
+rune	Custom Trigger	30	1900% Fire
+rune	Impaling Spines	39	1930%
+rune	Lightning Rod	46	2020% Lightning
+rune	Scatter	55	
+skill	sentry	Sentry	devices	25	100	-20 Hatred		280%	Set up a turret that shoots for you.
+rune	Spitfire Turret	28	120% Fire
+rune	Impaling Bolt	36	
+rune	Chain of Torment	45	300%
+rune	Polar Station	52	
+rune	Guardian Turret	60	
+skill	vengeance	Vengeance	devices	61	35		90	60%, 80%	Become vengeance, with guns and rockets at your side.
+rune	Personal Mortar	62	150%, Fire damage
+rune	Dark Heart	63	
+rune	Side Cannons	65	225%
+rune	Seethe	67	
+rune	From the Shadows	69	120% Cold
+skill	strafe	Strafe	archery	19	110	-12 Hatred		675%	Keep running while shooting at random targets.
+rune	Icy Trail	24	300% Cold over 3 s
+rune	Drifting Shadow	29	Lightning damage
+rune	Stinging Steel	37	
+rune	Rocket Storm	50	130% Fire
+rune	Demolition	56	460% Fire
+skill	multishot	Multishot	archery	22	183	-25 Hatred		360%	Fire a whole fan of arrows at once.
+rune	Fire at Will	26	Lightning damage
+rune	Wind Chill	31	
+rune	Suppression Fire	39	
+rune	Full Broadside	46	500%
+rune	Arsenal	55	300% Fire
+skill	clusterarrow	Cluster Arrow	archery	27	182	-40 Hatred		650% Fire, 250% Fire	An arrow that bursts into many small grenades.
+rune	Dazzling Arrow	33	Lightning damage
+rune	Shooting Stars	36	600% Physical
+rune	Maelstrom	41	450% Cold
+rune	Cluster Bombs	49	650% Fire
+rune	Loaded for Bear	58	850% Fire
+skill	rainofvengeance	Rain of Vengeance	archery	30	186		30	1500% over 5 s	Darken the sky with falling arrows.
+rune	Dark Cloud	35	3500% over 8 s
+rune	Shade	40	2800% Lightning over 5 s
+rune	Stampede	47	Fire damage
+rune	Anathema	54	5800% Fire over 2 s
+rune	Flying Strike	60	Cold damage
+passive	thrillofthehunt	Thrill of the Hunt	10	145	Your main attacks sometimes hold an enemy in place.
+passive	tacticaladvantage	Tactical Advantage	10	112	Move faster after a tumble or a vanishing act.
+passive	bloodvengeance	Blood Vengeance	13	140	Health globes restore Hatred and Discipline.
+passive	steadyaim	Steady Aim	16	106	Deal more damage when no enemy is near you.
+passive	culltheweak	Cull the Weak	20	117	Deal more damage to slowed enemies.
+passive	nightstalker	Night Stalker	20	87	Basic attacks sometimes restore Discipline.
+passive	brooding	Brooding	25	34	Standing still heals you more and more.
+passive	hotpursuit	Hot Pursuit	27	4	Hitting an enemy makes you run faster.
+passive	archery	Archery	30	184	Each kind of bow or crossbow has its own bonus.
+passive	numbingtraps	Numbing Traps	30	160	Enemies you slow or trap deal less damage.
+passive	perfectionist	Perfectionist	35	191	Discipline abilities cost less; armor and resistances rise.
+passive	customengineering	Custom Engineering	40	100	Carry more turrets and traps.
+passive	grenadier	Grenadier	45	54	Your grenades and explosions are larger and stronger.
+passive	sharpshooter	Sharpshooter	50	43	Your critical chance grows until you land a critical hit.
+passive	ballistics	Ballistics	55	51	Rockets deal far more damage and appear by themselves.
+passive	leech	Leech	60	113	Every hit gives back a little life.
+passive	ambush	Ambush	64	216	Deal much more damage to healthy enemies.
+passive	awareness	Awareness	66	19	Dodge more, and sometimes escape a fatal blow.
+passive	singleout	Single Out	68	88	Critical hits come easily against lone enemies.
+class	monk	Monk	spirit
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	techniques	Techniques
+group	focus	Focus
+group	mantras	Mantras
+skill	fistsofthunder	Fists of Thunder	primary	1	162	+14 Spirit per attack		200% Lightning, 400% Lightning	Blink to an enemy and strike with lightning fists.
+rune	Thunderclap	6	120% Lightning
+rune	Wind Blast	14	Cold damage
+rune	Static Charge	30	40% Lightning
+rune	Quickening	42	Physical damage
+rune	Bounding Light	52	240% Holy
+skill	deadlyreach	Deadly Reach	primary	3	22	+12 Spirit per attack		150% Physical	Strike from far off with the force of your will.
+rune	Piercing Trident	9	
+rune	Searing Grasp	18	260% Fire
+rune	Scattered Blows	34	215% Lightning
+rune	Strike from Beyond	47	Cold damage
+rune	Foresight	54	
+skill	cripplingwave	Crippling Wave	primary	11	199	+12 Spirit per attack		155% Physical	Sweeping blows that leave enemies slow and weak.
+rune	Mangle	17	255% Fire
+rune	Concussion	26	
+rune	Rising Tide	36	Holy damage
+rune	Tsunami	51	Cold damage
+rune	Breaking Wave	57	
+skill	wayofthehundredfists	Way of the Hundred Fists	primary	15	198	+12 Spirit per attack		190% Physical	Rain quick punches on whoever is in front of you.
+rune	Hands of Lightning	24	423% Lightning
+rune	Blazing Fists	32	Fire damage
+rune	Fists of Fury	40	60% Holy over 3 s
+rune	Assimilation	48	
+rune	Windforce Flurry	60	500% Cold
+skill	lashingtailkick	Lashing Tail Kick	secondary	2	201	-50 Spirit		755% Physical	A spinning kick that throws enemies back.
+rune	Vulture Claw Kick	7	755% Fire, 230% Fire over 3 s
+rune	Sweeping Armada	15	825% Physical
+rune	Spinning Flame Kick	28	755% Fire
+rune	Scorpion Sting	38	Lightning damage
+rune	Hand of Ytar	52	Cold damage
+skill	tempestrush	Tempest Rush	secondary	5	137	-30 Spirit		390%	Run straight through the crowd, striking as you pass.
+rune	Northern Breeze	11	500% Holy
+rune	Tailwind	20	
+rune	Flurry	33	90% Cold
+rune	Electric Field	45	135% Lightning
+rune	Bluster	56	Fire damage
+skill	waveoflight	Wave of Light	secondary	12	189	-75 Spirit		835% Holy	Strike a great bell of light and send it forward.
+rune	Wall of Light	18	Physical damage
+rune	Explosive Light	25	830% Fire
+rune	Empowered Wave	35	1045% Holy
+rune	Shattering Light	49	820% Cold
+rune	Pillar of the Ancients	57	635% Lightning, 785% Lightning over 3 s
+skill	blindingflash	Blinding Flash	defensive	4	98		15		A flash that blinds everyone around you.
+rune	Self Reflection	12	
+rune	Mystifying Light	19	
+rune	Replenishing Light	28	
+rune	Crippling Light	41	
+rune	Faith in the Light	55	
+skill	breathofheaven	Breath of Heaven	defensive	8	20		15		A burst of holy breath that heals allies and burns enemies.
+rune	Circle of Scorn	14	505% Holy
+rune	Circle of Life	21	
+rune	Blazing Wrath	32	
+rune	Infused with Light	44	
+rune	Zephyr	59	
+skill	serenity	Serenity	defensive	16	166		16		For a few seconds, nothing can harm you.
+rune	Peaceful Repose	23	
+rune	Unwelcome Disturbance	29	438% Physical
+rune	Tranquility	39	
+rune	Ascension	47	
+rune	Instant Karma	54	
+skill	innersanctuary	Inner Sanctuary	defensive	22	121		20		Lay down a circle that enemies cannot cross.
+rune	Sanctified Ground	26	
+rune	Safe Haven	31	
+rune	Temple of Protection	37	
+rune	Intervene	43	
+rune	Forbidden Palace	58	
+skill	dashingstrike	Dashing Strike	techniques	9	9	-1 Charge		370% Physical	Cross the field in an instant and strike on arrival.
+rune	Way of the Falling Star	15	Holy damage
+rune	Blinding Speed	23	Cold damage
+rune	Quicksilver	32	Lightning damage
+rune	Radiance	39	Fire damage
+rune	Barrage	49	975% Physical over 2 s
+skill	explodingpalm	Exploding Palm	techniques	13	153	-40 Spirit		1200% Physical over 9 s, 2770% Physical	Make an enemy bleed until it bursts when it dies.
+rune	The Flesh is Weak	18	
+rune	Strong Spirit	25	Holy damage
+rune	Impending Doom	36	6305% Cold
+rune	Shocking Grasp	44	Lightning damage
+rune	Essence Burn	51	1875% Fire over 9 s, 3260% Fire over 3 s
+skill	sweepingwind	Sweeping Wind	techniques	21	111	-75 Spirit		105%, 315%	Surround yourself with a cutting whirlwind.
+rune	Master of Wind	27	Cold damage
+rune	Blade Storm	33	145%, 435%
+rune	Fire Storm	38	Fire damage
+rune	Inner Storm	46	Holy damage
+rune	Cyclone	56	95% Lightning
+skill	cyclonestrike	Cyclone Strike	focus	14	85	-50 Spirit		261% Holy	Pull enemies in, then blast them.
+rune	Eye of the Storm	21	Lightning damage
+rune	Implosion	25	
+rune	Sunburst	34	454% Fire
+rune	Wall of Wind	41	Cold damage
+rune	Soothing Breeze	55	
+skill	sevensidedstrike	Seven-Sided Strike	focus	17	196	-50 Spirit	30	5677%	Strike seven times among your enemies in a heartbeat.
+rune	Sudden Assault	23	8285% Lightning
+rune	Incinerate	29	630% Fire over 3 s
+rune	Pandemonium	37	
+rune	Sustained Attack	43	
+rune	Fulminating Onslaught	60	877% Holy
+skill	mystically	Mystic Ally	focus	22	101		30		A spirit double fights beside you.
+rune	Water Ally	27	625% Cold
+rune	Fire Ally	31	480% Fire
+rune	Air Ally	39	
+rune	Enduring Ally	46	
+rune	Earth Ally	53	380% Physical
+skill	epiphany	Epiphany	focus	61	195		60		Spirit flows freely and every attack takes you to its target.
+rune	Desert Shroud	62	
+rune	Ascendance	63	
+rune	Soothing Mist	65	
+rune	Insight	67	
+rune	Inner Fire	69	353% Fire
+skill	mantraofsalvation	Mantra of Salvation	mantras	19	130	-50 Spirit			A chant that makes the group resist more.
+rune	Hard Target	24	
+rune	Divine Protection	33	
+rune	Wind through the Reeds	40	
+rune	Perseverance	50	
+rune	Agility	58	
+skill	mantraofretribution	Mantra of Retribution	mantras	21	156	-50 Spirit			A chant that burns those who strike the group.
+rune	Retaliation	28	202% Fire
+rune	Transgression	36	
+rune	Indignation	41	
+rune	Against All Odds	56	
+rune	Collateral Damage	59	101% Holy
+skill	mantraofhealing	Mantra of Healing	mantras	26	132	-50 Spirit			A chant that heals the group over time.
+rune	Sustenance	31	
+rune	Circular Breathing	38	
+rune	Boon of Inspiration	42	
+rune	Heavenly Body	48	
+rune	Time of Need	53	
+skill	mantraofconviction	Mantra of Conviction	mantras	30	129	-50 Spirit			A chant that makes nearby enemies take more damage.
+rune	Overawe	35	
+rune	Intimidation	44	
+rune	Dishearten	47	
+rune	Annihilation	55	
+rune	Submission	60	38%, Holy damage
+passive	resolve	Resolve	10	205	Enemies you hit deal less damage.
+passive	fleetfooted	Fleet Footed	10	112	You always run faster.
+passive	exaltedsoul	Exalted Soul	13	190	Hold more Spirit and regain it faster.
+passive	transcendence	Transcendence	16	11	Spending Spirit heals you.
+passive	chantofresonance	Chant of Resonance	20	123	Mantras cost less and give back Spirit.
+passive	seizetheinitiative	Seize the Initiative	20	110	Attack faster against healthy enemies.
+passive	theguardianspath	The Guardian's Path	24	30	Two weapons let you dodge more, a large one gives more Spirit.
+passive	sixthsense	Sixth Sense	27	142	Take less damage from attacks you do not dodge.
+passive	determination	Determination	30	96	Deal more damage for each enemy close to you.
+passive	relentlessassault	Relentless Assault	30	198	Deal more damage to stunned, blinded or held enemies.
+passive	beaconofytar	Beacon of Ytar	35	103	All your abilities are ready sooner.
+passive	alacrity	Alacrity	40	197	Basic attacks are faster.
+passive	harmony	Harmony	45	192	Each resistance also raises all the others.
+passive	combinationstrike	Combination Strike	50	199	Mixing different basic attacks raises your damage.
+passive	neardeathexperience	Near Death Experience	58	166	Once in a while, return from a fatal blow.
+passive	unity	Unity	64	108	The more allies near you, the more damage all deal.
+passive	momentum	Momentum	66	9	Moving a distance makes your next attacks stronger.
+passive	mythicrhythm	Mythic Rhythm	68	3	Every third strike strengthens your next spender.
+class	necromancer	Necromancer	essence
+group	primary	Primary
+group	secondary	Secondary
+group	corpses	Corpses
+group	reanimation	Reanimation
+group	curses	Curses
+group	bloodbone	Blood & Bone
+skill	bonespikes	Bone Spikes	primary	1	160	+24 Essence		150% Physical	Make bone spikes burst from the ground.
+rune	Sudden Impact	6	
+rune	Bone Pillars	13	225%, Poison damage
+rune	Frost Spikes	25	Cold damage
+rune	Path of Bones	43	100% Physical
+rune	Blood Spikes	52	50% Physical over 2 s
+skill	grimscythe	Grim Scythe	primary	3	104	+12 Essence per enemy hit		150% Physical	Mow through enemies with a ghostly scythe.
+rune	Execution	9	
+rune	Dual Scythes	18	150% Physical
+rune	Cursed Scythe	33	Poison damage
+rune	Frost Scythe	45	Cold damage
+rune	Blood Scythe	55	
+skill	siphonblood	Siphon Blood	primary	11	140	+15 Essence		300% Physical	Drain an enemy's blood into yourself.
+rune	Blood Sucker	17	
+rune	Suppress	24	Cold damage
+rune	Power Shift	35	Poison damage
+rune	Purity of Essence	51	
+rune	Drain Life	54	
+skill	bonespear	Bone Spear	secondary	2	215	-20 Essence		500% Physical	Throw a spear of bone that pierces everything in line.
+rune	Blighted Marrow	7	Poison damage
+rune	Teeth	17	300% Physical
+rune	Crystallization	25	Cold damage
+rune	Shatter	28	500% Physical
+rune	Blood Spear	53	650% Physical
+skill	skeletalmage	Skeletal Mage	secondary	5	33	-40 Essence		400% Physical	Raise a skeleton mage for a short time.
+rune	Gift of Death	11	
+rune	Contamination	15	100% Poison
+rune	Skeleton Archer	19	400% Cold
+rune	Singularity	29	
+rune	Life Support	47	
+skill	deathnova	Death Nova	secondary	12	178	-20 Essence		350% Poison	Release a ring of death around you.
+rune	Unstable Compound	18	
+rune	Tendril Nova	23	225% Physical
+rune	Blight	35	
+rune	Bone Nova	48	475% Physical
+rune	Blood Nova	57	450% Physical
+skill	corpseexplosion	Corpse Explosion	corpses	4	158			1050% Physical	Blow up the corpses in an area.
+rune	Bloody Mess	12	
+rune	Close Quarters	28	1575% Poison
+rune	Shrapnel	33	Poison damage
+rune	Dead Cold	40	Cold damage
+rune	Final Embrace	54	
+skill	corpselance	Corpse Lance	corpses	8	209			1750% Physical	Turn corpses into lances that fly at an enemy.
+rune	Shredding Splinters	14	Poison damage
+rune	Brittle Touch	21	Cold damage
+rune	Ricochet	34	Poison damage
+rune	Visceral Impact	44	
+rune	Blood Lance	56	525% Physical
+skill	devour	Devour	corpses	16	63				Consume nearby corpses for Essence.
+rune	Satiated	23	
+rune	Ruthless	29	
+rune	Devouring Aura	38	
+rune	Voracious	47	
+rune	Cannibalize 	53	
+skill	revive	Revive	corpses	22	31				Bring the dead back to fight for you.
+rune	Personal Army	26	
+rune	Horrific Return	31	Poison damage
+rune	Purgatory	36	
+rune	Recklessness	43	Cold damage
+rune	Oblation	58	
+skill	commandskeletons	Command Skeletons	reanimation	9	28	-50 Essence		50% Physical	Skeletons serve you; order them at one target.
+rune	Enforcer	15	
+rune	Frenzy	19	
+rune	Dark Mending	32	
+rune	Freezing Grasp	39	Cold damage
+rune	Kill Command	49	215% Poison
+skill	commandgolem	Command Golem	reanimation	13	90		45	450% Physical	A golem serves you and uses its power on command.
+rune	Flesh Golem	18	
+rune	Ice Golem	24	Cold damage
+rune	Bone Golem	36	2000% Physical
+rune	Decay Golem	41	Poison damage
+rune	Blood Golem	51	450% Physical
+skill	armyofthedead	Army of the Dead	reanimation	22	48		120	12000% Physical	Call an army of skeletons out of the earth.
+rune	Blighted Grasp	26	14000% Poison
+rune	Death Valley	34	
+rune	Unconventional Warfare	42	Physical damage
+rune	Frozen Army	46	12000% Cold
+rune	Dead Storm	54	15500% Physical over 5 s
+skill	landofthedead	Land of the Dead	reanimation	38	164		120		For a while, corpses are everywhere.
+rune	Frozen Lands	43	
+rune	Plaguelands	48	100% Poison, 10000%
+rune	Shallow Graves	53	
+rune	Invigoration	61	
+rune	Land of Plenty	65	
+skill	decrepify	Decrepify	curses	14	67	-10 Essence			A curse that slows enemies and weakens their attacks.
+rune	Dizzying Curse	21	
+rune	Enfeeblement	27	
+rune	Opportunist	33	
+rune	Wither	42	
+rune	Borrowed Time	57	
+skill	leech	Leech	curses	17	113	-10 Essence			A curse that gives life to whoever strikes the cursed.
+rune	Transmittable	23	
+rune	Osmosis	32	
+rune	Blood Flask	37	
+rune	Sanguine End	44	
+rune	Cursed Ground	59	
+skill	frailty	Frailty	curses	22	154	-10 Essence			A curse that kills enemies near the end of their life.
+rune	Scent of Blood	26	
+rune	Volatile Death	30	100%
+rune	Aura of Frailty	39	
+rune	Harvest Essence	46	
+rune	Early Grave	55	
+skill	bonearmor	Bone Armor	bloodbone	19	151		10	125% Physical	Tear bone from your enemies and wear it as armor.
+rune	Vengeful Armaments	22	145%
+rune	Dislocation	29	Poison damage
+rune	Limited Immunity	39	
+rune	Harvest of Anguish	48	Cold damage
+rune	Thy Flesh Sustained	56	
+skill	bonespirit	Bone Spirit	bloodbone	25	71			4000% Physical	Free a spirit that hunts an enemy and bursts in it.
+rune	Astral Projection	31	Cold damage
+rune	Panic Attack	37	Poison damage
+rune	Poltergeist	44	
+rune	Unfinished Business	50	1250% Cold
+rune	Possession	58	
+skill	bloodrush	Blood Rush	bloodbone	30	25	-5% Health	5		Cross a distance as blood, at the cost of life.
+rune	Potency	34	
+rune	Transfusion	40	
+rune	Molting	49	
+rune	Hemostasis	52	
+rune	Metabolism	60	
+skill	simulacrum	Simulacrum	bloodbone	61	120	-25% Health	120		A double made of blood copies your attacks.
+rune	Cursed Form	62	
+rune	Reservoir	63	
+rune	Self Sacrifice	65	
+rune	Blood Debt	67	
+rune	Blood and Bone	69	
+passive	lifefromdeath	Life from Death	10	99	Corpses you use sometimes leave health globes.
+passive	fueledbydeath	Fueled by Death	10	5	Using corpses makes you run faster.
+passive	standalone	Stand Alone	14	155	More armor while no minions serve you.
+passive	boneprison	 Bone Prison	16	145	Bone abilities sometimes hold enemies in place.
+passive	swiftharvesting	Swift Harvesting	20	3	Basic attacks are faster.
+passive	commanderoftherisendead	Commander of the Risen Dead	20	28	Orders to your minions cost less.
+passive	extendedservitude	Extended Servitude	24	136	Your minions stay longer.
+passive	rigormortis	Rigor Mortis	27	67	Poisoned enemies are slower.
+passive	overwhelmingessence	Overwhelming Essence	30	190	Hold more Essence.
+passive	darkreaping	Dark Reaping	31	161	Killing with a scythe gives back life and Essence.
+passive	spreadingmalediction	Spreading Malediction	38	87	Each cursed enemy raises your damage.
+passive	eternaltorment	 Eternal Torment	40	164	Curses never run out.
+passive	finalservice	Final Service	41	109	Once in a while, your minions die in your place.
+passive	grislytribute	Grisly Tribute	45	140	Life you gain is shared with your minions.
+passive	drawlife	Draw Life	50	113	Heal faster the more enemies are close.
+passive	serration	Serration	55	209	Bone abilities hurt more the farther they fly.
+passive	aberrantanimator	Aberrant Animator	64	178	Attackers of your minions suffer, and so do their neighbors.
+passive	bloodforblood	Blood for Blood	66	89	Health globes make your next blood ability free.
+passive	bloodispower	Blood Is Power	68	25	Losing life readies your abilities sooner.
+passive	rathmasshield	Rathma's Shield	70	132	Once in a while, blood costs nothing when you are near death.
+class	witchdoctor	Witch Doctor	mana
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	terror	Terror
+group	decay	Decay
+group	voodoo	Voodoo
+skill	poisondart	Poison Dart	primary	1	186			185% Poison, 40% Poison over 2 s	Blow a dart that goes on poisoning its target.
+rune	Splinters	6	110% Poison
+rune	Numbing Dart	13	
+rune	Spined Dart	25	Physical damage
+rune	Flaming Dart	43	565% Fire over 4 s
+rune	Snake to the Face	52	
+skill	corpsespiders	Corpse Spiders	primary	3	145			576% Physical	Throw a jar full of hungry spiders.
+rune	Leaping Spiders	9	645% Poison
+rune	Spider Queen	18	2625% Poison over 15 s
+rune	Widowmakers	33	700% Physical
+rune	Medusa Spiders	45	
+rune	Blazing Spiders	55	
+skill	plagueoftoads	Plague of Toads	primary	11	131			190% Poison	Let loose toads that burst when they reach an enemy.
+rune	Explosive Toads	17	245% Fire
+rune	Piercing Toads	24	130% Physical
+rune	Rain of Toads	35	182% Poison
+rune	Addling Toads	51	190% Poison
+rune	Toad Affinity	54	Cold damage
+skill	firebomb	Firebomb	primary	21	54			155% Fire	Throw a burning skull.
+rune	Flash Fire	28	
+rune	Roll the Bones	31	
+rune	Fire Pit	38	60% Fire over 3 s
+rune	Pyrogeist	47	880% Fire over 6 s
+rune	Ghost Bomb	60	30% Cold
+skill	graspofthedead	Grasp of the Dead	secondary	2	171	-150 Mana	8	760% Physical over 8 s	Dead hands rise and hold whoever walks over them.
+rune	Unbreakable Grasp	7	Cold damage
+rune	Groping Eels	15	1360% Physical
+rune	Death Is Life	25	Poison damage
+rune	Desperate Grasp	28	Poison damage
+rune	Rain of Corpses	53	420% Physical over 3 s
+skill	firebats	Firebats	secondary	5	51	-125 Mana		475% Fire	Breathe a stream of burning bats.
+rune	Dire Bats	11	500% Fire
+rune	Vampire Bats	19	Physical damage
+rune	Plague Bats	29	720% Poison
+rune	Hungry Bats	45	750% Fire
+rune	Cloud of Bats	56	425% Fire, 850%
+skill	haunt	Haunt	secondary	12	71	-50 Mana		4000% Cold over 12 s	Send a spirit to torment an enemy.
+rune	Consuming Spirit	18	Fire damage
+rune	Resentful Spirits	23	
+rune	Lingering Spirit	35	
+rune	Poisoned Spirit	48	Poison damage
+rune	Draining Spirit	57	Physical damage
+skill	locustswarm	Locust Swarm	secondary	21	159	-300 Mana		1040% Poison over 8 s	A plague of locusts that spreads from foe to foe.
+rune	Pestilence	27	
+rune	Devouring Swarm	33	
+rune	Cloud of Insects	37	
+rune	Diseased Swarm	42	750% Poison over 3 s
+rune	Searing Locusts	59	1480% Fire over 8 s
+skill	summonzombiedogs	Summon Zombie Dogs	defensive	4	165		45		Raise zombie dogs to guard you.
+rune	Rabid Dogs	12	Poison damage
+rune	Chilled to the Bone	19	
+rune	Life Link	28	
+rune	Burning Dogs	40	Fire damage
+rune	Leeching Beasts	54	
+skill	horrify	Horrify	defensive	8	29		10		Put on a terrible mask that sends enemies running.
+rune	Phobia	14	
+rune	Stalker	21	
+rune	Face of Death	34	
+rune	Frightening Aspect	44	
+rune	Ruthless Terror	56	
+skill	spiritwalk	Spirit Walk	defensive	16	38		10		Leave your body and walk unseen for a moment.
+rune	Jaunt	23	
+rune	Honored Guest	29	
+rune	Umbral Shock	38	750% Fire
+rune	Severance	47	
+rune	Healing Journey	53	
+skill	hex	Hex	defensive	22	114		15		A helper turns enemies into harmless animals.
+rune	Hedge Magic	26	
+rune	Jinx	31	
+rune	Angry Chicken	36	1350% Poison
+rune	Toad of Hugeness	43	750% Poison over 5 s
+rune	Unstable Form	58	500% Fire
+skill	soulharvest	Soul Harvest	terror	9	94		12		Take life force from all around to become stronger.
+rune	Swallow Your Soul	15	
+rune	Siphon	21	
+rune	Languish	32	
+rune	Soul to Waste	39	
+rune	Vengeful Spirit	49	640% Physical
+skill	sacrifice	Sacrifice	terror	13	144				Your zombie dogs burst at your command.
+rune	Black Blood	18	
+rune	Next of Kin	24	
+rune	Pride	36	
+rune	For the Master	41	1300% Physical
+rune	Provoke the Pack	51	
+skill	massconfusion	Mass Confusion	terror	22	33		60		Make enemies fight each other.
+rune	Unstable Realm	26	
+rune	Devolution	34	
+rune	Mass Hysteria	43	
+rune	Paranoia	46	
+rune	Mass Hallucination	54	400%, Physical damage
+skill	zombiecharger	Zombie Charger	decay	14	67	-150 Mana		560% Poison	Call a zombie that staggers forward and bursts.
+rune	Pile On	21	880% Physical
+rune	Undeath	27	480% Poison
+rune	Lumbering Cold	33	280% Cold
+rune	Explosive Beast	42	680% Fire
+rune	Zombie Bears	54	520% Poison
+skill	spiritbarrage	Spirit Barrage	decay	17	40	-100 Mana		600% Cold	Throw a handful of angry spirits at a foe.
+rune	The Spirit Is Willing	23	
+rune	Well of Souls	32	65% Fire
+rune	Phantasm	37	750% Cold over 5 s
+rune	Phlebotomize	44	
+rune	Manitou	59	6000% Cold over 20 s
+skill	acidcloud	Acid Cloud	decay	22	42	-175 Mana		300% Poison, 360% Poison over 3 s	Acid rains on an area and pools there.
+rune	Acid Rain	26	
+rune	Lob Blob Bomb	30	600% Poison over 5 s
+rune	Slow Burn	39	720% Cold over 6 s
+rune	Kiss of Death	46	333% Poison, 400% Poison over 3 s
+rune	Corpse Bomb	55	700% Fire
+skill	wallofdeath	Wall of Death	decay	28	48		8	1200% Physical over 6 s	Raise a wall of the dead.
+rune	Ring of Poison	32	1200% Poison over 8 s
+rune	Wall of Zombies	35	
+rune	Surrounded by Death	41	1250% Physical over 5 s
+rune	Fire Wall	49	1100% Fire over 4 s
+rune	Communicating with Spirits	60	1200% Cold
+skill	piranhas	Piranhas	decay	61	177	-250 Mana	8	400% Poison over 8 s	Make a pool of snapping fish; enemies in it take more damage.
+rune	Bogadile	62	1100% Physical
+rune	Zombie Piranhas	63	
+rune	Piranhado	65	
+rune	Wave of Mutilation	67	475%
+rune	Frozen Piranhas	69	400% Cold over 8 s
+skill	gargantuan	Gargantuan	voodoo	19	125		60		Raise a huge zombie that fights for you.
+rune	Humongoid	22	Cold damage
+rune	Restless Giant	29	
+rune	Wrathful Protector	39	Fire damage
+rune	Big Stinker	48	135% Poison
+rune	Bruiser	56	Fire damage
+skill	bigbadvoodoo	Big Bad Voodoo	voodoo	25	167		120		A dancing ritual that strengthens the whole group.
+rune	Jungle Drums	31	
+rune	Rain Dance	37	
+rune	Slam Dance	44	
+rune	Ghost Trance	50	
+rune	Boogie Man	58	
+skill	fetisharmy	Fetish Army	voodoo	30	173		120		A band of small warriors with daggers joins you.
+rune	Fetish Ambush	34	680% Cold
+rune	Devoted Following	40	
+rune	Legion of Daggers	46	
+rune	Tiki Torchers	52	Fire damage
+rune	Head Hunters	60	Poison damage
+passive	junglefortitude	Jungle Fortitude	10	131	You and your pets take less damage.
+passive	circleoflife	Circle of Life	10	165	Enemies that die near you may rise as zombie dogs.
+passive	spiritualattunement	Spiritual Attunement	13	190	Hold more Mana and regain it faster.
+passive	gruesomefeast	Gruesome Feast	16	140	Health globes give Mana and make you wiser for a while.
+passive	bloodritual	Blood Ritual	20	113	Part of the Mana cost is paid with life.
+passive	badmedicine	Bad Medicine	20	62	Poisoned enemies deal less damage.
+passive	zombiehandler	Zombie Handler	24	144	Keep one more zombie dog, and all pets have more life.
+passive	piercetheveil	Pierce the Veil	27	40	Hit harder, but abilities cost more Mana.
+passive	spiritvessel	Spirit Vessel	30	38	Spirit abilities return sooner, and may save your life.
+passive	fetishsycophants	Fetish Sycophants	30	173	Attacks sometimes call a small warrior.
+passive	rushofessence	Rush of Essence	36	71	Spirit abilities give back Mana.
+passive	visionquest	Vision Quest	40	200	Long-recovering abilities make Mana flow faster.
+passive	fierceloyalty	Fierce Loyalty	45	72	You and your pets run faster and share more.
+passive	graveinjustice	Grave Injustice	50	164	Enemies dying near you give life, Mana and ready abilities.
+passive	tribalrites	Tribal Rites	55	136	Your rituals and large summons are ready sooner.
+passive	confidenceritual	Confidence Ritual	60	96	Deal more damage to enemies that are close.
+passive	creepingdeath	Creeping Death	64	178	Your plagues never run out.
+passive	swamplandattunement	Swampland Attunement	66	194	More damage for the life, Mana and dogs you have.
+passive	midnightfeast	Midnight Feast	68	180	Your dogs and giant bite harder.
+class	wizard	Wizard	arcane
+group	primary	Primary
+group	secondary	Secondary
+group	defensive	Defensive
+group	force	Force
+group	conjuration	Conjuration
+group	mastery	Mastery
+skill	magicmissile	Magic Missile	primary	1	37			230% Arcane	Launch a bolt of arcane force.
+rune	Charged Blast	6	325% Arcane
+rune	Glacial Spike	13	175% Cold
+rune	Split	31	80% Arcane
+rune	Seeker	42	285% Arcane
+rune	Conflagrate	52	130% Fire over 3 s
+skill	shockpulse	Shock Pulse	primary	3	21			194% Lightning	Release a small charge that runs along the ground.
+rune	Explosive Bolts	9	184% Cold
+rune	Fire Bolts	18	274% Fire
+rune	Piercing Orb	33	214% Lightning
+rune	Power Affinity	47	Arcane damage
+rune	Living Lightning	54	165% Lightning
+skill	spectralblade	Spectral Blade	primary	11	49			168% Arcane	Call blades that cut everyone in front of you.
+rune	Flame Blades	19	
+rune	Siphoning Blade	24	
+rune	Thrown Blade	35	231% Lightning
+rune	Barrier Blades	51	
+rune	Ice Blades	57	
+skill	electrocute	Electrocute	primary	15	162			138% Lightning	Lightning that jumps from enemy to enemy.
+rune	Chain Lightning	22	
+rune	Forked Lightning	29	44% Fire
+rune	Lightning Blast	36	140% Lightning
+rune	Surge of Power	44	
+rune	Arc Lightning	59	310% Lightning
+skill	rayoffrost	Ray of Frost	secondary	2	56	-16 Arcane Power		430% Cold, 405%	A beam of cold that slows and freezes.
+rune	Cold Blood	7	
+rune	Numb	15	
+rune	Black Ice	28	1625% Cold
+rune	Sleet Storm	38	300% Cold, 220%
+rune	Snow Blast	53	
+skill	arcaneorb	Arcane Orb	secondary	5	83	-30 Arcane Power		435% Arcane	Throw an orb that bursts on its first target.
+rune	Obliteration	11	700% Arcane
+rune	Arcane Orbit	20	265% Arcane
+rune	Spark	32	349% Lightning
+rune	Scorch	45	221% Fire, 734% Fire over 5 s
+rune	Frozen Orb	55	950% Cold
+skill	arcanetorrent	Arcane Torrent	secondary	12	40	-16 Arcane Power		400% Arcane, 305%	Keep throwing arcane missiles at the cursor.
+rune	Flame Ward	18	Fire damage
+rune	Death Blossom	25	1215% Arcane, 640%
+rune	Arcane Mines	34	825% Arcane
+rune	Static Discharge	49	150% Lightning
+rune	Cascade	57	582% Arcane
+skill	disintegrate	Disintegrate	secondary	21	25	-18 Arcane Power		390% Arcane, 250%	A beam of pure force that passes through everything.
+rune	Convergence	26	Fire damage
+rune	Volatility	30	750% Arcane
+rune	Entropy	39	435% Arcane, 340%
+rune	Chaos Nexus	48	115% Arcane
+rune	Intensify	59	
+skill	frostnova	Frost Nova	defensive	4	58		11		Freeze all enemies around you.
+rune	Shatter	12	
+rune	Cold Snap	18	
+rune	Frozen Mist	28	915% Cold over 8 s
+rune	Deep Freeze	41	
+rune	Bone Chill	51	
+skill	diamondskin	Diamond Skin	defensive	8	138		15		A skin of diamond that absorbs damage.
+rune	Crystal Shell	14	
+rune	Prism	20	
+rune	Sleek Shell	32	
+rune	Enduring Skin	44	
+rune	Diamond Shards	56	863% Arcane
+skill	slowtime	Slow Time	defensive	16	136		15		A bubble in which enemies and arrows move slowly.
+rune	Time Shell	23	
+rune	Exhaustion	29	
+rune	Time Warp	39	
+rune	Point of No Return	47	
+rune	Stretch Time	53	
+skill	teleport	Teleport	defensive	22	102		11		Be somewhere else at once.
+rune	Safe Passage	26	
+rune	Wormhole	31	
+rune	Reversal	37	
+rune	Fracture	43	
+rune	Calamity	59	175% Arcane
+skill	waveofforce	Wave of Force	force	9	70	-25 Arcane Power		390% Arcane	Push everything away with a burst of power.
+rune	Impactful Wave	15	
+rune	Debilitating Force	22	
+rune	Arcane Attunement	32	
+rune	Static Pulse	39	Lightning damage
+rune	Heat Wave	49	475% Fire
+skill	energytwister	Energy Twister	force	13	85	-35 Arcane Power		1525% Arcane over 6 s	Let a whirl of energy wander across the field.
+rune	Mistral Breeze	19	Cold damage
+rune	Gale Force	24	
+rune	Raging Storm	36	3200% Arcane over 6 s
+rune	Wicked Wind	41	835% Arcane over 6 s
+rune	Storm Chaser	52	196% Lightning
+skill	hydra	Hydra	force	21	176	-15 Arcane Power		165% Fire	Summon a many-headed beast that spits at your foes.
+rune	Arcane Hydra	26	205% Arcane
+rune	Lightning Hydra	33	255% Lightning
+rune	Blazing Hydra	38	155% Fire over 3 s
+rune	Frost Hydra	46	255% Cold
+rune	Mammoth Hydra	56	330%, Fire damage
+skill	meteor	Meteor	force	25	51	-40 Arcane Power		740% Fire, 235% Fire over 3 s	Pull a burning rock out of the sky.
+rune	Thunder Crash	29	Lightning damage
+rune	Star Pact	34	20% Arcane
+rune	Comet	43	740% Cold, 235% Cold over 3 s
+rune	Meteor Shower	48	277% Fire
+rune	Molten Impact	58	1648% Fire, 625% Fire over 3 s
+skill	blizzard	Blizzard	force	27	111	-40 Arcane Power		1075% Cold over 6 s	Cover an area with falling ice.
+rune	Lightning Storm	35	
+rune	Frozen Solid	42	
+rune	Snowbound	47	
+rune	Apocalypse	54	Fire damage
+rune	Unrelenting Storm	60	1810% Cold over 8 s
+skill	icearmor	Ice Armor	conjuration	14	57	-25 Arcane Power			Ice that chills whoever strikes you up close.
+rune	Chilling Aura	21	
+rune	Crystallize	31	
+rune	Jagged Ice	42	189% Cold
+rune	Ice Reflect	49	75% Cold
+rune	Frozen Storm	53	80% Cold
+skill	stormarmor	Storm Armor	conjuration	17	156	-25 Arcane Power		175% Lightning	Lightning that lashes out at those near you.
+rune	Reactive Armor	23	189% Lightning
+rune	Power of the Storm	33	
+rune	Thunder Storm	37	315% Lightning
+rune	Scramble	43	
+rune	Shocking Aspect	58	425% Lightning
+skill	magicweapon	Magic Weapon	conjuration	20	30	-25 Arcane Power			Fill your weapon with magic to hit harder.
+rune	Electrify	27	61% Lightning
+rune	Force Weapon	35	
+rune	Conduit	38	
+rune	Ignite	46	300% Fire over 3 s
+rune	Deflection	55	
+skill	familiar	Familiar	conjuration	22	73	-20 Arcane Power		240% Arcane	A small companion of light attacks by your side.
+rune	Sparkflint	30	
+rune	Icicle	40	
+rune	Ancient Guardian	44	
+rune	Arcanot	50	
+rune	Cannoneer	57	240% Arcane
+skill	energyarmor	Energy Armor	conjuration	28	78	-25 Arcane Power			Armor of energy, at the price of some Arcane Power.
+rune	Absorption	32	
+rune	Pinpoint Barrier	41	
+rune	Energy Tap	48	
+rune	Force Armor	54	
+rune	Prismatic Armor	60	
+skill	explosiveblast	Explosive Blast	mastery	19	157	-20 Arcane Power	6	945% Arcane	Gather power that explodes around you.
+rune	Unleashed	24	
+rune	Flash	29	Lightning damage
+rune	Short Fuse	39	909% Fire
+rune	Obliterate	50	990% Cold
+rune	Chain Reaction	56	520% Fire
+skill	mirrorimage	Mirror Image	mastery	25	109		15		Make copies of yourself to confuse your enemies.
+rune	Hard Light	31	
+rune	Duplicates	37	
+rune	Mocking Demise	45	309% Arcane
+rune	Extension of Will	51	
+rune	Mirror Mimics	58	
+skill	archon	Archon	mastery	30	75		120		Become a being of pure arcane power.
+rune	Combustion	36	3680% Fire
+rune	Teleport	40	
+rune	Pure Power	46	
+rune	Slow Time	52	
+rune	Improved Archon	60	
+skill	blackhole	Black Hole	mastery	61	87	-20 Arcane Power	12	700% Arcane over 2 s	Tear open a hole that pulls enemies together.
+rune	Supermassive	62	1290% Lightning over 2 s
+rune	Absolute Zero	63	Cold damage
+rune	Event Horizon	65	
+rune	Blazar	67	700% Fire over 2 s, 725% Fire
+rune	Spellsteal	69	
+passive	blur	Blur	10	85	Take less damage.
+passive	powerhungry	Power Hungry	10	40	Deal more damage to enemies far away.
+passive	evocation	Evocation	13	136	All your abilities are ready sooner.
+passive	glasscannon	Glass Cannon	16	25	Much more damage, but less armor and resistance.
+passive	prodigy	Prodigy	20	37	Basic spells give back Arcane Power.
+passive	astralpresence	Astral Presence	24	190	Hold more Arcane Power and regain it faster.
+passive	illusionist	Illusionist	27	109	Escapes are ready again after a heavy blow.
+passive	coldblooded	Cold Blooded	30	56	Chilled and frozen enemies take more damage.
+passive	conflagration	Conflagration	34	51	Fire makes enemies easier to hit critically.
+passive	paralysis	Paralysis	37	162	Lightning sometimes stuns.
+passive	galvanizingward	Galvanizing Ward	40	70	A shield forms when you have not been hit for a while.
+passive	temporalflux	Temporal Flux	45	136	Arcane damage slows enemies.
+passive	dominance	Dominance	50	15	Kills build up a protective shield.
+passive	arcanedynamo	Arcane Dynamo	55	21	Basic spells charge your next great one.
+passive	unstableanomaly	Unstable Anomaly	60	99	Once in a while, a shield saves you from death.
+passive	unwaveringwill	Unwavering Will	64	121	Standing still makes you stronger and tougher.
+passive	audacity	Audacity	66	195	Deal more damage to enemies that are close.
+passive	elementalexposure	Elemental Exposure	68	191	Changing elements makes enemies take more damage.
