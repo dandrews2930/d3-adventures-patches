@@ -52,6 +52,7 @@
 		<Include>EQUI_D3Theme.xml</Include>
 		<Include>EQUI_D3WaypointWnd.xml</Include>
 		<Include>EQUI_D3SkillsWnd.xml</Include>
+		<Include>EQUI_D3PaneWnd.xml</Include>
 		<Include>EQUI_CharacterCreate.xml</Include>
 		<Include>EQUI_BuffWindow.xml</Include>
 		<Include>EQUI_ChatWindow.xml</Include>
