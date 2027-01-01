@@ -1,11 +1,11 @@
-version: 20261231-ui15
+version: 20261231-ui16
 deletes: []
 downloadprefix: https://raw.githubusercontent.com/dandrews2930/d3-adventures-patches/main/files/
 downloads:
 - name: D3AdventureClient.dll
-  md5: D76F44B7F19F1320A31CEF3DF36175AE
+  md5: 6CA2FF85A407F8109F2D92ABC5FD72EF
   date: "20261231"
-  size: 488448
+  size: 591872
 - name: dinput8.dll
   md5: BBCE83893C15FABEB8B3E59E7E2E4031
   date: "20261231"
@@ -19,7 +19,7 @@ downloads:
   date: "20261231"
   size: 47
 - name: plugins/D3Adventure.asi
-  md5: 5E943EF19C7EDB8061686FA1C016F68A
+  md5: 3A6FCB1490B8CCEE362F78F403C3A944
   date: "20261231"
   size: 99840
 - name: uifiles/D3Adventure/D3A_Bank.tga
@@ -366,6 +366,42 @@ downloads:
   md5: 8FD216FEE6D93FB07C3D029909897B53
   date: "20261231"
   size: 74226
+- name: uifiles/D3Adventure/D3H_ItemBottom.png
+  md5: 9E4DA3A7A09B6B4E12B6B493457F67B3
+  date: "20261231"
+  size: 137976
+- name: uifiles/D3Adventure/D3H_ItemBottomGlow.png
+  md5: 69164AC4C5C9060A1C3A64F34DC70DC9
+  date: "20261231"
+  size: 928
+- name: uifiles/D3Adventure/D3H_ItemLeft.png
+  md5: 8ADA68FE3AC1C3471FB6E800E862E341
+  date: "20261231"
+  size: 135552
+- name: uifiles/D3Adventure/D3H_ItemLeftGlow.png
+  md5: 4C49ABE8F9303239112E7C4D5758AC0A
+  date: "20261231"
+  size: 13553
+- name: uifiles/D3Adventure/D3H_ItemRight.png
+  md5: 3BAA9726DEB8F0A70BBF23115839BBFE
+  date: "20261231"
+  size: 134796
+- name: uifiles/D3Adventure/D3H_ItemRightGlow.png
+  md5: 3E5B11AEA14EFEB3F15835F5D6D934A7
+  date: "20261231"
+  size: 13628
+- name: uifiles/D3Adventure/D3H_ItemSocket.png
+  md5: D01DEF3109AC0B219702E70BFB519892
+  date: "20261231"
+  size: 2709
+- name: uifiles/D3Adventure/D3H_ItemTop.png
+  md5: FF89EBCD517B9CB5221A01002EA82E99
+  date: "20261231"
+  size: 214881
+- name: uifiles/D3Adventure/D3H_ItemTopGlow.png
+  md5: 98FB5ABA545E6511275B04FECAD5AFD4
+  date: "20261231"
+  size: 12330
 - name: uifiles/D3Adventure/D3H_load.jpg
   md5: 51715B9F174A2BFBA4A1402483EDAFD9
   date: "20261231"
@@ -622,3 +658,7 @@ downloads:
   md5: 3F3962207A1F25F0832793B6AC5739F2
   date: "20261231"
   size: 54430
+- name: uifiles/old_default/README.txt
+  md5: BC081AFB433AE11FA1946D5625271A06
+  date: "20261231"
+  size: 482
