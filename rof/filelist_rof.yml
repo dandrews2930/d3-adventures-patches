@@ -1,11 +1,15 @@
-version: 20261231-ui16
+version: 20261231-ui17
 deletes: []
 downloadprefix: https://raw.githubusercontent.com/dandrews2930/d3-adventures-patches/main/files/
 downloads:
 - name: D3AdventureClient.dll
-  md5: 6CA2FF85A407F8109F2D92ABC5FD72EF
+  md5: AC0D3AF5A044B17FB52288CC1550E09A
   date: "20261231"
-  size: 591872
+  size: 640000
+- name: d3waypoint.eqg
+  md5: 86CE0147B967EA91C84F0FE3368AABFC
+  date: "20261231"
+  size: 3429571
 - name: dinput8.dll
   md5: BBCE83893C15FABEB8B3E59E7E2E4031
   date: "20261231"
@@ -19,7 +23,7 @@ downloads:
   date: "20261231"
   size: 47
 - name: plugins/D3Adventure.asi
-  md5: 3A6FCB1490B8CCEE362F78F403C3A944
+  md5: 498D08D883309CB1ECA520B4A5564118
   date: "20261231"
   size: 99840
 - name: uifiles/D3Adventure/D3A_Bank.tga
@@ -602,10 +606,86 @@ downloads:
   md5: 8661E3590B47CAC262C847BE6ED7E149
   date: "20261231"
   size: 484
-- name: uifiles/D3Adventure/EQUI.xml
-  md5: 4BB3D9417073FE041CEDC118DF92A9B3
+- name: uifiles/D3Adventure/D3W_Assets.txt
+  md5: 542F68968DA326EF0763038E72AAE29E
   date: "20261231"
-  size: 9437
+  size: 16
+- name: uifiles/D3Adventure/D3W_Close.png
+  md5: A42A5466C47798FBDAA73AEAAE265C2F
+  date: "20261231"
+  size: 4586
+- name: uifiles/D3Adventure/D3W_Down.png
+  md5: 763D8FE683564A98CEF4153B8B076D8C
+  date: "20261231"
+  size: 1607
+- name: uifiles/D3Adventure/D3W_Fold.png
+  md5: 6FF8D1729424A479526778925F42D177
+  date: "20261231"
+  size: 2040
+- name: uifiles/D3Adventure/D3W_Frame.png
+  md5: 0F4B793D58FE17A907D2D89DDE68A63C
+  date: "20261231"
+  size: 1344868
+- name: uifiles/D3Adventure/D3W_Glow.png
+  md5: 63E0C6049533CACDC2945EE2A3787665
+  date: "20261231"
+  size: 92768
+- name: uifiles/D3Adventure/D3W_Here.png
+  md5: E7F27886758FDA7A37D9735F90D96D36
+  date: "20261231"
+  size: 1635
+- name: uifiles/D3Adventure/D3W_Portrait.png
+  md5: D9F899A1B21801B61EC50149654540FA
+  date: "20261231"
+  size: 4592
+- name: uifiles/D3Adventure/D3W_Row.png
+  md5: 3B23CAA1BF69BE4BC4918E1CBC98A00F
+  date: "20261231"
+  size: 42581
+- name: uifiles/D3Adventure/D3W_Row_cloister.png
+  md5: 786BD3EF161191E25EA1E3E67EB8579C
+  date: "20261231"
+  size: 56757
+- name: uifiles/D3Adventure/D3W_Row_depths.png
+  md5: BC2DA70485241381A7B6AD8EEF005246
+  date: "20261231"
+  size: 57281
+- name: uifiles/D3Adventure/D3W_Row_embers.png
+  md5: 8A09FF255110A32BA488F24205590AD7
+  date: "20261231"
+  size: 57417
+- name: uifiles/D3Adventure/D3W_Row_graves.png
+  md5: 5FB8D2CC62E93A6EEDC505231756FF18
+  date: "20261231"
+  size: 56400
+- name: uifiles/D3Adventure/D3W_Row_moor.png
+  md5: DAE89D1B578A6C2A441457C9ECF0D3B8
+  date: "20261231"
+  size: 59526
+- name: uifiles/D3Adventure/D3W_Row_ruins.png
+  md5: 27BEF7B399D0689BC8D8F149E2D9816C
+  date: "20261231"
+  size: 57251
+- name: uifiles/D3Adventure/D3W_Row_temple.png
+  md5: 4EBA77EA3C6886B147E29FF3742DD68C
+  date: "20261231"
+  size: 55386
+- name: uifiles/D3Adventure/D3W_Row_vaults.png
+  md5: 858ECFDA745FCED3C18C00B86CA92AEC
+  date: "20261231"
+  size: 56913
+- name: uifiles/D3Adventure/D3W_Thumb.png
+  md5: 80B63CA620F2C0E5EE3B351EBF9FE068
+  date: "20261231"
+  size: 2200
+- name: uifiles/D3Adventure/D3W_Up.png
+  md5: 14A845BC9DC11C4EDD5A2A875D19BF5A
+  date: "20261231"
+  size: 1616
+- name: uifiles/D3Adventure/EQUI.xml
+  md5: 9C4D31CFF445A8C6B8C2DD18FE7BF5CB
+  date: "20261231"
+  size: 9482
 - name: uifiles/D3Adventure/EQUI_AAWindow.xml
   md5: 68DE9FF21C835B7F22E1AFF4F5862C96
   date: "20261231"
@@ -638,6 +718,10 @@ downloads:
   md5: A265EED3E2141138C7D5442658767B5D
   date: "20261231"
   size: 121303
+- name: uifiles/D3Adventure/EQUI_D3WaypointWnd.xml
+  md5: 3838EFBF8B6F58B12642EC20D05AF301
+  date: "20261231"
+  size: 696
 - name: uifiles/D3Adventure/EQUI_GroupWindow.xml
   md5: 8BD78B7B5F571CEE5F17B8CABDF461E1
   date: "20261231"

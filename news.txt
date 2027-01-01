@@ -1,5 +1,8 @@
 Welcome to D3 Adventures.
 
+UI update 0.17:
+- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.
+
 UI update 0.16:
 - New item cards for tooltips and item windows
 - The D3 look is now on by default for every hero

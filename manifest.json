@@ -1,6 +1,6 @@
 {
-    "version":  "2027-01-01 02:12 UTC",
-    "news":  "Welcome to D3 Adventures.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
+    "version":  "2027-01-01 03:54 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.1.1.0",
                     "size":  492032,
@@ -9,8 +9,14 @@
     "files":  [
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  591872,
-                      "sha256":  "ffa2bd1036fb1e8d876f101690c4a587badc657a15b462e28e4a38799ecf1c9c",
+                      "size":  640000,
+                      "sha256":  "7c0e100edd0cecff7ddf8992f0ff4d422dbcdee30cd0e415f78c9fa9cfac4338",
+                      "once":  false
+                  },
+                  {
+                      "path":  "d3waypoint.eqg",
+                      "size":  3429571,
+                      "sha256":  "dd3a4556f0f8cc58b0078e073c2ad4ecda1cf0c1f8838a7fb64cd6b239527e45",
                       "once":  false
                   },
                   {
@@ -34,7 +40,7 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "8f824201d1b258c209b484d5e038e13e6b1fbd44816f07318e9ab728f800be90",
+                      "sha256":  "36eec522ebd965e445d38c9e71a0abac7798e374533cfb3dd30236a0c1edb435",
                       "once":  false
                   },
                   {
@@ -908,9 +914,123 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/D3W_Assets.txt",
+                      "size":  16,
+                      "sha256":  "03193c3ceda29d057473a0a2757cde7832224c2902e7aa8e725e3f12c95e3da6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Close.png",
+                      "size":  4586,
+                      "sha256":  "1ab738010f49a13042446518d308cc33393c9d0c4ad940e7a132514eabdd648a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Down.png",
+                      "size":  1607,
+                      "sha256":  "9c52e4bf7247cd90d8154036c49d59dcb3a07f85546d03dd693b86ce50a29973",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Fold.png",
+                      "size":  2040,
+                      "sha256":  "b524674c0205b0e7afec1114c6619de785b0b6870a92d99b768c96904c26fef4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Frame.png",
+                      "size":  1344868,
+                      "sha256":  "e971fc99adbdc12b74238570de77184fad30f2f3a84dcd2064a8c4944e3d1ae2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Glow.png",
+                      "size":  92768,
+                      "sha256":  "104648a35a7c393dde1f5f7304e7fa203e1f170073ae040ef0ccf38e2dda30b6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Here.png",
+                      "size":  1635,
+                      "sha256":  "c933396b11e01d974e4bf512b1fd5593a1cce52596a094ba9e0d7c2a831b25e8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Portrait.png",
+                      "size":  4592,
+                      "sha256":  "43e3e4c20e393a8cbc53ea45da4096d05a4f2f2e7dd614206af4f16d28974e2c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row.png",
+                      "size":  42581,
+                      "sha256":  "d426782069a08da0e9ab2b37d193c76fe50c4fe5d31fed451ffbc5658fa33006",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_cloister.png",
+                      "size":  56757,
+                      "sha256":  "16331d22286c90c24c3eef22684238431d84e4cc42296aae90e1a933e84c73dc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_depths.png",
+                      "size":  57281,
+                      "sha256":  "b37e9c3456eb03f91cfc9aea67502a01e6e631dafd3e07db7598d9676904941e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_embers.png",
+                      "size":  57417,
+                      "sha256":  "31af131429f1bdfa9ceaf998a41f334e60443cb4591d60eb5f2d9942bcb48bb4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_graves.png",
+                      "size":  56400,
+                      "sha256":  "2efed6a74dd355bc23b1150b33e26d26e4dadaad1b3a2e8dc284ed1908fdebcd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_moor.png",
+                      "size":  59526,
+                      "sha256":  "5ccf298f6210b0667f302564ace62adc55f319fa99808b397a06e34226ac09db",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_ruins.png",
+                      "size":  57251,
+                      "sha256":  "7d7cd6ea478bc0533423715acdec48b479a7f7582ab09f66b23aed197cc426d6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_temple.png",
+                      "size":  55386,
+                      "sha256":  "38435d07245bde11ca3b7c2e6047aebbf15edaeb31ec03b89c56d67a307be6de",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Row_vaults.png",
+                      "size":  56913,
+                      "sha256":  "5ea400475dc384b5a72ad15a8683a8e82fc45850d746c2953e8f7a1ecf1bdffe",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Thumb.png",
+                      "size":  2200,
+                      "sha256":  "fe125e06ebdcbce8d3e5333d7a20d9c24f7371a9ddf97808f0a1b6caa5d76f58",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3W_Up.png",
+                      "size":  1616,
+                      "sha256":  "97af7fdf14bcfd361037bc6ce47161c98895f9a4bd4a454dd158f0519128b3d5",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI.xml",
-                      "size":  9437,
-                      "sha256":  "0fcf5dc9bb9d8e4d5d83297bea62bafeb2080d379af72a095502328e4ab78ef6",
+                      "size":  9482,
+                      "sha256":  "45bf571e9b542cb34d3073530537f9c518083bbc6302ee314b6513481590d52f",
                       "once":  false
                   },
                   {
@@ -962,6 +1082,12 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/EQUI_D3WaypointWnd.xml",
+                      "size":  696,
+                      "sha256":  "b195de35074f926ad0060aef5575fcd85ab37579cbf8609d5dc99d13d6b332df",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI_GroupWindow.xml",
                       "size":  63239,
                       "sha256":  "369d7627f2402b1e9cd67667de3d54d7b2b297fa5e84481f5d75bd9c17fe79bb",
@@ -999,8 +1125,8 @@
                   },
                   {
                       "path":  "D3Adventure.ini",
-                      "size":  2159,
-                      "sha256":  "3d071a9a542280170395621f05b48f49fa31d37f5c302c860d20796cdd466d2d",
+                      "size":  2345,
+                      "sha256":  "d5e91af8efa3fd36d37f074c96ee17bf3d074567611ae200cdf099dd84bb8b26",
                       "once":  true
                   }
               ],
