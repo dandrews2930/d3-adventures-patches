@@ -1,0 +1,600 @@
+<?xml version="1.0" encoding="us-ascii"?>
+<XML ID="EQInterfaceDefinitionLanguage">
+	<Schema xmlns="EverQuestData" xmlns:dt="EverQuestDataTypes" />
+	<Label item="BIGB_BankerName">
+		<ScreenID>BIGB_BankerName</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>402</X><Y>208</Y></Location>
+		<Size><CX>158</CX><CY>16</CY></Size>
+		<Text>Banker Name</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<NoWrap>true</NoWrap>
+		<AlignCenter>false</AlignCenter>
+		<AlignRight>true</AlignRight>
+	</Label>
+	<InvSlot item="BIGB_BankSlot0">
+		<ScreenID>BIGB_BankSlot0</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>42</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 0</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot1">
+		<ScreenID>BIGB_BankSlot1</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>84</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 1</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot2">
+		<ScreenID>BIGB_BankSlot2</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>126</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 2</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot3">
+		<ScreenID>BIGB_BankSlot3</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 3</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot4">
+		<ScreenID>BIGB_BankSlot4</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>210</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 4</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot5">
+		<ScreenID>BIGB_BankSlot5</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>252</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 5</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot6">
+		<ScreenID>BIGB_BankSlot6</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>294</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 6</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot7">
+		<ScreenID>BIGB_BankSlot7</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>336</X><Y>42</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 7</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot8">
+		<ScreenID>BIGB_BankSlot8</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>42</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 8</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot9">
+		<ScreenID>BIGB_BankSlot9</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>84</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 9</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot10">
+		<ScreenID>BIGB_BankSlot10</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>126</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 10</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot11">
+		<ScreenID>BIGB_BankSlot11</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 11</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot12">
+		<ScreenID>BIGB_BankSlot12</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>210</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 12</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot13">
+		<ScreenID>BIGB_BankSlot13</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>252</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 13</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot14">
+		<ScreenID>BIGB_BankSlot14</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>294</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 14</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot15">
+		<ScreenID>BIGB_BankSlot15</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>336</X><Y>84</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 15</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_BankSlot16">
+		<ScreenID>BIGB_BankSlot16</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>42</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 16</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot17">
+		<ScreenID>BIGB_BankSlot17</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>84</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 17</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot18">
+		<ScreenID>BIGB_BankSlot18</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>126</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 18</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot19">
+		<ScreenID>BIGB_BankSlot19</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>168</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 19</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot20">
+		<ScreenID>BIGB_BankSlot20</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>210</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 20</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot21">
+		<ScreenID>BIGB_BankSlot21</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>252</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 21</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot22">
+		<ScreenID>BIGB_BankSlot22</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>294</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 22</EQType>
+	</InvSlot>
+		<InvSlot item="BIGB_BankSlot23">
+		<ScreenID>BIGB_BankSlot23</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>336</X><Y>126</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/Bank 23</EQType>
+	</InvSlot>
+	<Button item="BIGB_AutoButton">
+		<ScreenID>AutoButton</ScreenID>
+		<!--<Font>2</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>262</X><Y>704</Y></Location>
+		<Size><CX>76</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Click on this button with an item on your cursor, and it will be placed in your non-shared bank, if possible.</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>Auto-Bank</Text>
+		<TextColor><R>214</R><G>170</G><B>105</B></TextColor>
+		<Template>BDT_D3_Small</Template>
+	</Button>
+	<Label item="BIGB_SharedBankLabel">
+		<ScreenID>BIGB_SharedBankLabel</ScreenID>
+		<Font>3</Font>
+		<Text>Shared Bank</Text>
+		<TextColor><R>214</R><G>170</G><B>105</B></TextColor>
+		<Size><CX>120</CX><CY>16</CY></Size>
+		<AlignCenter>false</AlignCenter>
+		<Location><X>42</X><Y>200</Y></Location>
+	</Label>
+	<InvSlot item="BIGB_SharedBankSlot0">
+		<ScreenID>BIGB_SharedBankSlot0</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>42</X><Y>220</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/SharedBank 0</EQType>
+	</InvSlot>
+	<InvSlot item="BIGB_SharedBankSlot1">
+		<ScreenID>BIGB_SharedBankSlot1</ScreenID><ItemOffsetY>1</ItemOffsetY><ItemOffsetX>1</ItemOffsetX>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>84</X><Y>220</Y></Location>
+		<Size><CX>42</CX><CY>42</CY></Size>
+		<Background>A_D3_SlotCell</Background>
+		<EQType>inventory/SharedBank 1</EQType>
+	</InvSlot>
+	<Button item="BIGB_SharedMoney0">
+		<ScreenID>BIGB_SharedMoney0</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>184</X><Y>704</Y></Location>
+		<Size><CX>74</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Platinum shared by the characters on your account. Drop coins here or click to pick some up.</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>60000</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankPlatinum</Template>
+		<DecalOffset><X>0</X><Y>0</Y></DecalOffset>
+		<DecalSize><CX>20</CX><CY>20</CY></DecalSize>
+	</Button>
+	<Button item="BIGB_AltStorageButton">
+		<ScreenID>AltStorageButton</ScreenID>
+		<!--<Font>2</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>418</X><Y>704</Y></Location>
+		<Size><CX>76</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Click on this button to open the Alt Storage access window.</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>Shroud Bank</Text>
+		<TextColor><R>214</R><G>170</G><B>105</B></TextColor>
+		<Template>BDT_D3_Small</Template>
+	</Button>
+	<Button item="BIGB_Money0">
+		<ScreenID>BIGB_Money0</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>148</X><Y>681</Y></Location>
+		<Size><CX>92</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Drop coins here or click to pick up Platinum</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>60000</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankPlatinum</Template>
+		<DecalOffset><X>0</X><Y>0</Y></DecalOffset>
+		<DecalSize><CX>20</CX><CY>20</CY></DecalSize>
+	</Button>
+	<Button item="BIGB_Money1">
+		<ScreenID>BIGB_Money1</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>252</X><Y>681</Y></Location>
+		<Size><CX>92</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Drop coins here or click to pick up Gold</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>60000</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankGold</Template>
+		<!--	
+			<SoundPressed/>
+			<SoundUp/>
+			<SoundFlyby/>
+		-->
+		<DecalOffset><X>0</X><Y>0</Y></DecalOffset>
+		<DecalSize><CX>20</CX><CY>20</CY></DecalSize>
+	</Button>
+	<Button item="BIGB_Money2">
+		<ScreenID>BIGB_Money2</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>356</X><Y>681</Y></Location>
+		<Size><CX>92</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Drop coins here or click to pick up Silver</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>60000</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankSilver</Template>
+		<!-- 
+			<SoundPressed/>
+			<SoundUp/>
+			<SoundFlyby/>
+		-->
+		<DecalOffset><X>0</X><Y>0</Y></DecalOffset>
+		<DecalSize><CX>20</CX><CY>20</CY></DecalSize>
+	</Button>
+	<Button item="BIGB_Money3">
+		<ScreenID>BIGB_Money3</ScreenID>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>460</X><Y>681</Y></Location>
+		<Size><CX>92</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<TooltipReference>Drop coins here or click to pick up Copper</TooltipReference>
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>60000</Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankCopper</Template>
+		<!-- 
+			<SoundPressed/>
+			<SoundUp/>
+			<SoundFlyby/>
+		-->
+		<DecalOffset><X>0</X><Y>0</Y></DecalOffset>
+		<DecalSize><CX>20</CX><CY>20</CY></DecalSize>
+	</Button>
+	<Button item="BIGB_ChangeButton">
+		<ScreenID>ChangeButton</ScreenID>
+		<!--<Font>2</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>340</X><Y>704</Y></Location>
+		<Size><CX>76</CX><CY>20</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<!--<TooltipReference/>-->
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text>Change</Text>
+		<TextColor><R>214</R><G>170</G><B>105</B></TextColor>
+		<Template>BDT_D3_Small</Template>
+	</Button>
+	<Button item="BIGB_DoneButton">
+		<ScreenID>DoneButton</ScreenID><TooltipReference>Close</TooltipReference>
+		<!--<Font>3</Font>-->
+		<RelativePosition>true</RelativePosition>
+		<Location><X>584</X><Y>50</Y></Location>
+		<Size><CX>33</CX><CY>31</CY></Size>
+		<Style_Transparent>false</Style_Transparent>
+		<!--<TooltipReference/>-->
+		<Style_Checkbox>false</Style_Checkbox>
+		<!--<RadioGroup/>-->
+		<Text></Text>
+		<TextColor>
+			<R>255</R>
+			<G>255</G>
+			<B>255</B>
+		</TextColor>
+		<Template>BDT_D3_BankX</Template>
+	</Button>
+	<StaticAnimation item="D3_BankArt"><ScreenID>D3_BankArt</ScreenID><RelativePosition>true</RelativePosition><Location><X>0</X><Y>0</Y></Location><Size><CX>699</CX><CY>769</CY></Size><Animation>A_D3_BankWindow</Animation></StaticAnimation>
+<InvSlot item="D3_BankCell1"><ScreenID>D3_BankCell1</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/0</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell2"><ScreenID>D3_BankCell2</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/1</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell3"><ScreenID>D3_BankCell3</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/2</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell4"><ScreenID>D3_BankCell4</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/3</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell5"><ScreenID>D3_BankCell5</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/4</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell6"><ScreenID>D3_BankCell6</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/5</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell7"><ScreenID>D3_BankCell7</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/6</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell8"><ScreenID>D3_BankCell8</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/7</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell9"><ScreenID>D3_BankCell9</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/8</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell10"><ScreenID>D3_BankCell10</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>243</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/9</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell11"><ScreenID>D3_BankCell11</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/10</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell12"><ScreenID>D3_BankCell12</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/11</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell13"><ScreenID>D3_BankCell13</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/12</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell14"><ScreenID>D3_BankCell14</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/13</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell15"><ScreenID>D3_BankCell15</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/14</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell16"><ScreenID>D3_BankCell16</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/15</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell17"><ScreenID>D3_BankCell17</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/16</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell18"><ScreenID>D3_BankCell18</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/17</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell19"><ScreenID>D3_BankCell19</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/18</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell20"><ScreenID>D3_BankCell20</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>285</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/19</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell21"><ScreenID>D3_BankCell21</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/20</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell22"><ScreenID>D3_BankCell22</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/21</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell23"><ScreenID>D3_BankCell23</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/22</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell24"><ScreenID>D3_BankCell24</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/23</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell25"><ScreenID>D3_BankCell25</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/24</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell26"><ScreenID>D3_BankCell26</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/25</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell27"><ScreenID>D3_BankCell27</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/26</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell28"><ScreenID>D3_BankCell28</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/27</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell29"><ScreenID>D3_BankCell29</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/28</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell30"><ScreenID>D3_BankCell30</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>327</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/29</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell31"><ScreenID>D3_BankCell31</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/30</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell32"><ScreenID>D3_BankCell32</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/31</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell33"><ScreenID>D3_BankCell33</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/32</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell34"><ScreenID>D3_BankCell34</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/33</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell35"><ScreenID>D3_BankCell35</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/34</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell36"><ScreenID>D3_BankCell36</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/35</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell37"><ScreenID>D3_BankCell37</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/36</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell38"><ScreenID>D3_BankCell38</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/37</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell39"><ScreenID>D3_BankCell39</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/38</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell40"><ScreenID>D3_BankCell40</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>369</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/39</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell41"><ScreenID>D3_BankCell41</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/40</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell42"><ScreenID>D3_BankCell42</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/41</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell43"><ScreenID>D3_BankCell43</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/42</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell44"><ScreenID>D3_BankCell44</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/43</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell45"><ScreenID>D3_BankCell45</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/44</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell46"><ScreenID>D3_BankCell46</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/45</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell47"><ScreenID>D3_BankCell47</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/46</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell48"><ScreenID>D3_BankCell48</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/47</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell49"><ScreenID>D3_BankCell49</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/48</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell50"><ScreenID>D3_BankCell50</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>411</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/49</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell51"><ScreenID>D3_BankCell51</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/50</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell52"><ScreenID>D3_BankCell52</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/51</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell53"><ScreenID>D3_BankCell53</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/52</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell54"><ScreenID>D3_BankCell54</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/53</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell55"><ScreenID>D3_BankCell55</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/54</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell56"><ScreenID>D3_BankCell56</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/55</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell57"><ScreenID>D3_BankCell57</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/56</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell58"><ScreenID>D3_BankCell58</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/57</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell59"><ScreenID>D3_BankCell59</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/58</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell60"><ScreenID>D3_BankCell60</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>453</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/59</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell61"><ScreenID>D3_BankCell61</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/60</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell62"><ScreenID>D3_BankCell62</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/61</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell63"><ScreenID>D3_BankCell63</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/62</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell64"><ScreenID>D3_BankCell64</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/63</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell65"><ScreenID>D3_BankCell65</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/64</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell66"><ScreenID>D3_BankCell66</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/65</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell67"><ScreenID>D3_BankCell67</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/66</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell68"><ScreenID>D3_BankCell68</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/67</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell69"><ScreenID>D3_BankCell69</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/68</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell70"><ScreenID>D3_BankCell70</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>495</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/69</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell71"><ScreenID>D3_BankCell71</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/70</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell72"><ScreenID>D3_BankCell72</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/71</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell73"><ScreenID>D3_BankCell73</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/72</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell74"><ScreenID>D3_BankCell74</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/73</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell75"><ScreenID>D3_BankCell75</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/74</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell76"><ScreenID>D3_BankCell76</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/75</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell77"><ScreenID>D3_BankCell77</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/76</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell78"><ScreenID>D3_BankCell78</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/77</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell79"><ScreenID>D3_BankCell79</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/78</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell80"><ScreenID>D3_BankCell80</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>537</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/79</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell81"><ScreenID>D3_BankCell81</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/80</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell82"><ScreenID>D3_BankCell82</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/81</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell83"><ScreenID>D3_BankCell83</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/82</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell84"><ScreenID>D3_BankCell84</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/83</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell85"><ScreenID>D3_BankCell85</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/84</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell86"><ScreenID>D3_BankCell86</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/85</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell87"><ScreenID>D3_BankCell87</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/86</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell88"><ScreenID>D3_BankCell88</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/87</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell89"><ScreenID>D3_BankCell89</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/88</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell90"><ScreenID>D3_BankCell90</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>579</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/89</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell91"><ScreenID>D3_BankCell91</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/90</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell92"><ScreenID>D3_BankCell92</ScreenID><RelativePosition>true</RelativePosition><Location><X>182</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/91</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell93"><ScreenID>D3_BankCell93</ScreenID><RelativePosition>true</RelativePosition><Location><X>224</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/92</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell94"><ScreenID>D3_BankCell94</ScreenID><RelativePosition>true</RelativePosition><Location><X>266</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/93</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell95"><ScreenID>D3_BankCell95</ScreenID><RelativePosition>true</RelativePosition><Location><X>308</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/94</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell96"><ScreenID>D3_BankCell96</ScreenID><RelativePosition>true</RelativePosition><Location><X>350</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/95</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell97"><ScreenID>D3_BankCell97</ScreenID><RelativePosition>true</RelativePosition><Location><X>392</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/96</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell98"><ScreenID>D3_BankCell98</ScreenID><RelativePosition>true</RelativePosition><Location><X>434</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/97</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell99"><ScreenID>D3_BankCell99</ScreenID><RelativePosition>true</RelativePosition><Location><X>476</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/98</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<InvSlot item="D3_BankCell100"><ScreenID>D3_BankCell100</ScreenID><RelativePosition>true</RelativePosition><Location><X>518</X><Y>621</Y></Location><Size><CX>42</CX><CY>42</CY></Size><Background>A_D3_BankCell</Background><EQType>inventory/Bank 0/99</EQType><ItemOffsetX>1</ItemOffsetX><ItemOffsetY>1</ItemOffsetY></InvSlot>
+<StaticAnimation item="D3_BankPlateArt"><ScreenID>D3_BankPlateArt</ScreenID><RelativePosition>true</RelativePosition><Location><X>0</X><Y>0</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Animation>A_D3_BankPlate</Animation></StaticAnimation>
+<StaticAnimation item="D3_BankLitArt"><ScreenID>D3_BankLitArt</ScreenID><RelativePosition>true</RelativePosition><Location><X>0</X><Y>0</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Animation>A_D3_BankLit</Animation></StaticAnimation>
+<Screen item="D3_BankPlate0"><ScreenID>D3_BankPlate0</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>256</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate1"><ScreenID>D3_BankPlate1</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>300</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate2"><ScreenID>D3_BankPlate2</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>344</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate3"><ScreenID>D3_BankPlate3</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>388</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate4"><ScreenID>D3_BankPlate4</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>432</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate5"><ScreenID>D3_BankPlate5</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>476</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate6"><ScreenID>D3_BankPlate6</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>520</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankPlate7"><ScreenID>D3_BankPlate7</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>564</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankPlateArt</Pieces></Screen>
+<Screen item="D3_BankLit0"><ScreenID>D3_BankLit0</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>245</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit1"><ScreenID>D3_BankLit1</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>289</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit2"><ScreenID>D3_BankLit2</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>333</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit3"><ScreenID>D3_BankLit3</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>377</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit4"><ScreenID>D3_BankLit4</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>421</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit5"><ScreenID>D3_BankLit5</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>465</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit6"><ScreenID>D3_BankLit6</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>509</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<Screen item="D3_BankLit7"><ScreenID>D3_BankLit7</ScreenID><RelativePosition>true</RelativePosition><Location><X>575</X><Y>553</Y></Location><Size><CX>92</CX><CY>62</CY></Size><Style_Transparent>true</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>D3_BankLitArt</Pieces></Screen>
+<InvSlot item="D3_BankTab0"><ScreenID>D3_BankTab0</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>256</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 0</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick0"><ScreenID>D3_BankPick0</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>254</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab1"><ScreenID>D3_BankTab1</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>300</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 1</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick1"><ScreenID>D3_BankPick1</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>298</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab2"><ScreenID>D3_BankTab2</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>344</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 2</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick2"><ScreenID>D3_BankPick2</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>342</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab3"><ScreenID>D3_BankTab3</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>388</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 3</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick3"><ScreenID>D3_BankPick3</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>386</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab4"><ScreenID>D3_BankTab4</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>432</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 4</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick4"><ScreenID>D3_BankPick4</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>430</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab5"><ScreenID>D3_BankTab5</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>476</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 5</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick5"><ScreenID>D3_BankPick5</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>474</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab6"><ScreenID>D3_BankTab6</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>520</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 6</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick6"><ScreenID>D3_BankPick6</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>518</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<InvSlot item="D3_BankTab7"><ScreenID>D3_BankTab7</ScreenID><RelativePosition>true</RelativePosition><Location><X>595</X><Y>564</Y></Location><Size><CX>40</CX><CY>40</CY></Size><Background>A_D3_Clear</Background><EQType>inventory/Bank 7</EQType><ItemOffsetX>0</ItemOffsetX><ItemOffsetY>0</ItemOffsetY></InvSlot>
+<Button item="D3_BankPick7"><ScreenID>D3_BankPick7</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>588</X><Y>562</Y></Location><Size><CX>66</CX><CY>44</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Look inside. Click the lit tab to take the bag out.</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_BankTab</Template></Button>
+<Button item="D3_BankTabsUp"><ScreenID>D3_BankTabsUp</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>589</X><Y>611</Y></Location><Size><CX>20</CX><CY>20</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>Previous bank slots</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_Prev</Template></Button>
+<Label item="D3_BankTabsPage"><ScreenID>D3_BankTabsPage</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>609</X><Y>614</Y></Location><Size><CX>24</CX><CY>14</CY></Size><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><NoWrap>true</NoWrap><AlignCenter>true</AlignCenter></Label>
+<Button item="D3_BankTabsDown"><ScreenID>D3_BankTabsDown</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>633</X><Y>611</Y></Location><Size><CX>20</CX><CY>20</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>More bank slots</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_Next</Template></Button>
+<Label item="D3_BankStatus"><ScreenID>D3_BankStatus</ScreenID><Font>3</Font><RelativePosition>true</RelativePosition><Location><X>140</X><Y>208</Y></Location><Size><CX>260</CX><CY>16</CY></Size><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><NoWrap>true</NoWrap></Label>
+<Label item="D3_BankShared"><ScreenID>D3_BankShared</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>140</X><Y>707</Y></Location><Size><CX>42</CX><CY>14</CY></Size><Text>Shared</Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><TooltipReference>Platinum shared by the characters on your account</TooltipReference><NoWrap>true</NoWrap></Label>
+<Button item="D3_BankPrev"><ScreenID>D3_BankPrev</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>498</X><Y>704</Y></Location><Size><CX>20</CX><CY>20</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>First slots of this box</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_Prev</Template></Button>
+<Label item="D3_BankPage"><ScreenID>D3_BankPage</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>518</X><Y>707</Y></Location><Size><CX>22</CX><CY>14</CY></Size><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><NoWrap>true</NoWrap><AlignCenter>true</AlignCenter></Label>
+<Button item="D3_BankNext"><ScreenID>D3_BankNext</ScreenID><Font>2</Font><RelativePosition>true</RelativePosition><Location><X>540</X><Y>704</Y></Location><Size><CX>20</CX><CY>20</CY></Size><Style_Transparent>false</Style_Transparent><TooltipReference>More slots of this box</TooltipReference><Style_Checkbox>true</Style_Checkbox><Text></Text><TextColor><R>214</R><G>170</G><B>105</B></TextColor><Template>BDT_D3_Next</Template></Button>
+<Screen item="D3_BankPlain"><ScreenID>D3_BankPlain</ScreenID><RelativePosition>true</RelativePosition><Location><X>140</X><Y>243</Y></Location><Size><CX>420</CX><CY>420</CY></Size><DrawTemplate>WDT_D3</DrawTemplate><Style_Transparent>false</Style_Transparent><Style_Border>false</Style_Border><Style_Sizable>false</Style_Sizable><Pieces>BIGB_BankSlot0</Pieces><Pieces>BIGB_BankSlot1</Pieces><Pieces>BIGB_BankSlot2</Pieces><Pieces>BIGB_BankSlot3</Pieces><Pieces>BIGB_BankSlot4</Pieces><Pieces>BIGB_BankSlot5</Pieces><Pieces>BIGB_BankSlot6</Pieces><Pieces>BIGB_BankSlot7</Pieces><Pieces>BIGB_BankSlot8</Pieces><Pieces>BIGB_BankSlot9</Pieces><Pieces>BIGB_BankSlot10</Pieces><Pieces>BIGB_BankSlot11</Pieces><Pieces>BIGB_BankSlot12</Pieces><Pieces>BIGB_BankSlot13</Pieces><Pieces>BIGB_BankSlot14</Pieces><Pieces>BIGB_BankSlot15</Pieces><Pieces>BIGB_BankSlot16</Pieces><Pieces>BIGB_BankSlot17</Pieces><Pieces>BIGB_BankSlot18</Pieces><Pieces>BIGB_BankSlot19</Pieces><Pieces>BIGB_BankSlot20</Pieces><Pieces>BIGB_BankSlot21</Pieces><Pieces>BIGB_BankSlot22</Pieces><Pieces>BIGB_BankSlot23</Pieces><Pieces>BIGB_SharedBankLabel</Pieces><Pieces>BIGB_SharedBankSlot0</Pieces><Pieces>BIGB_SharedBankSlot1</Pieces></Screen>
+
+	<Screen item="BigBankWnd"><Style_ClientMovable>true</Style_ClientMovable>
+		<!--<ScreenID/>-->
+		<!--<Font/>-->
+		<RelativePosition>false</RelativePosition>
+		<Location><X>20</X><Y>0</Y></Location>
+		<Size><CX>699</CX><CY>769</CY></Size>
+		<Text>Bank</Text>
+		<Style_Transparent>true</Style_Transparent>
+		<!--<TooltipReference/>-->
+		<DrawTemplate>WDT_D3</DrawTemplate>
+		<Style_Titlebar>false</Style_Titlebar>
+		<Style_Qmarkbox>false</Style_Qmarkbox>
+		<Style_Closebox>false</Style_Closebox>
+		<Style_Minimizebox>false</Style_Minimizebox>
+		<Style_Border>false</Style_Border>
+		<Style_Sizable>false</Style_Sizable>
+	<Pieces>D3_BankArt</Pieces><Pieces>D3_BankCell1</Pieces><Pieces>D3_BankCell2</Pieces><Pieces>D3_BankCell3</Pieces><Pieces>D3_BankCell4</Pieces><Pieces>D3_BankCell5</Pieces><Pieces>D3_BankCell6</Pieces><Pieces>D3_BankCell7</Pieces><Pieces>D3_BankCell8</Pieces><Pieces>D3_BankCell9</Pieces><Pieces>D3_BankCell10</Pieces><Pieces>D3_BankCell11</Pieces><Pieces>D3_BankCell12</Pieces><Pieces>D3_BankCell13</Pieces><Pieces>D3_BankCell14</Pieces><Pieces>D3_BankCell15</Pieces><Pieces>D3_BankCell16</Pieces><Pieces>D3_BankCell17</Pieces><Pieces>D3_BankCell18</Pieces><Pieces>D3_BankCell19</Pieces><Pieces>D3_BankCell20</Pieces><Pieces>D3_BankCell21</Pieces><Pieces>D3_BankCell22</Pieces><Pieces>D3_BankCell23</Pieces><Pieces>D3_BankCell24</Pieces><Pieces>D3_BankCell25</Pieces><Pieces>D3_BankCell26</Pieces><Pieces>D3_BankCell27</Pieces><Pieces>D3_BankCell28</Pieces><Pieces>D3_BankCell29</Pieces><Pieces>D3_BankCell30</Pieces><Pieces>D3_BankCell31</Pieces><Pieces>D3_BankCell32</Pieces><Pieces>D3_BankCell33</Pieces><Pieces>D3_BankCell34</Pieces><Pieces>D3_BankCell35</Pieces><Pieces>D3_BankCell36</Pieces><Pieces>D3_BankCell37</Pieces><Pieces>D3_BankCell38</Pieces><Pieces>D3_BankCell39</Pieces><Pieces>D3_BankCell40</Pieces><Pieces>D3_BankCell41</Pieces><Pieces>D3_BankCell42</Pieces><Pieces>D3_BankCell43</Pieces><Pieces>D3_BankCell44</Pieces><Pieces>D3_BankCell45</Pieces><Pieces>D3_BankCell46</Pieces><Pieces>D3_BankCell47</Pieces><Pieces>D3_BankCell48</Pieces><Pieces>D3_BankCell49</Pieces><Pieces>D3_BankCell50</Pieces><Pieces>D3_BankCell51</Pieces><Pieces>D3_BankCell52</Pieces><Pieces>D3_BankCell53</Pieces><Pieces>D3_BankCell54</Pieces><Pieces>D3_BankCell55</Pieces><Pieces>D3_BankCell56</Pieces><Pieces>D3_BankCell57</Pieces><Pieces>D3_BankCell58</Pieces><Pieces>D3_BankCell59</Pieces><Pieces>D3_BankCell60</Pieces><Pieces>D3_BankCell61</Pieces><Pieces>D3_BankCell62</Pieces><Pieces>D3_BankCell63</Pieces><Pieces>D3_BankCell64</Pieces><Pieces>D3_BankCell65</Pieces><Pieces>D3_BankCell66</Pieces><Pieces>D3_BankCell67</Pieces><Pieces>D3_BankCell68</Pieces><Pieces>D3_BankCell69</Pieces><Pieces>D3_BankCell70</Pieces><Pieces>D3_BankCell71</Pieces><Pieces>D3_BankCell72</Pieces><Pieces>D3_BankCell73</Pieces><Pieces>D3_BankCell74</Pieces><Pieces>D3_BankCell75</Pieces><Pieces>D3_BankCell76</Pieces><Pieces>D3_BankCell77</Pieces><Pieces>D3_BankCell78</Pieces><Pieces>D3_BankCell79</Pieces><Pieces>D3_BankCell80</Pieces><Pieces>D3_BankCell81</Pieces><Pieces>D3_BankCell82</Pieces><Pieces>D3_BankCell83</Pieces><Pieces>D3_BankCell84</Pieces><Pieces>D3_BankCell85</Pieces><Pieces>D3_BankCell86</Pieces><Pieces>D3_BankCell87</Pieces><Pieces>D3_BankCell88</Pieces><Pieces>D3_BankCell89</Pieces><Pieces>D3_BankCell90</Pieces><Pieces>D3_BankCell91</Pieces><Pieces>D3_BankCell92</Pieces><Pieces>D3_BankCell93</Pieces><Pieces>D3_BankCell94</Pieces><Pieces>D3_BankCell95</Pieces><Pieces>D3_BankCell96</Pieces><Pieces>D3_BankCell97</Pieces><Pieces>D3_BankCell98</Pieces><Pieces>D3_BankCell99</Pieces><Pieces>D3_BankCell100</Pieces><Pieces>Screen:D3_BankPlate0</Pieces><Pieces>Screen:D3_BankPlate1</Pieces><Pieces>Screen:D3_BankPlate2</Pieces><Pieces>Screen:D3_BankPlate3</Pieces><Pieces>Screen:D3_BankPlate4</Pieces><Pieces>Screen:D3_BankPlate5</Pieces><Pieces>Screen:D3_BankPlate6</Pieces><Pieces>Screen:D3_BankPlate7</Pieces><Pieces>Screen:D3_BankLit0</Pieces><Pieces>Screen:D3_BankLit1</Pieces><Pieces>Screen:D3_BankLit2</Pieces><Pieces>Screen:D3_BankLit3</Pieces><Pieces>Screen:D3_BankLit4</Pieces><Pieces>Screen:D3_BankLit5</Pieces><Pieces>Screen:D3_BankLit6</Pieces><Pieces>Screen:D3_BankLit7</Pieces><Pieces>D3_BankTab0</Pieces><Pieces>D3_BankPick0</Pieces><Pieces>D3_BankTab1</Pieces><Pieces>D3_BankPick1</Pieces><Pieces>D3_BankTab2</Pieces><Pieces>D3_BankPick2</Pieces><Pieces>D3_BankTab3</Pieces><Pieces>D3_BankPick3</Pieces><Pieces>D3_BankTab4</Pieces><Pieces>D3_BankPick4</Pieces><Pieces>D3_BankTab5</Pieces><Pieces>D3_BankPick5</Pieces><Pieces>D3_BankTab6</Pieces><Pieces>D3_BankPick6</Pieces><Pieces>D3_BankTab7</Pieces><Pieces>D3_BankPick7</Pieces><Pieces>D3_BankTabsUp</Pieces><Pieces>D3_BankTabsPage</Pieces><Pieces>D3_BankTabsDown</Pieces><Pieces>D3_BankStatus</Pieces><Pieces>BIGB_BankerName</Pieces><Pieces>BIGB_Money0</Pieces><Pieces>BIGB_Money1</Pieces><Pieces>BIGB_Money2</Pieces><Pieces>BIGB_Money3</Pieces><Pieces>D3_BankShared</Pieces><Pieces>BIGB_SharedMoney0</Pieces><Pieces>BIGB_AutoButton</Pieces><Pieces>BIGB_ChangeButton</Pieces><Pieces>BIGB_AltStorageButton</Pieces><Pieces>D3_BankPrev</Pieces><Pieces>D3_BankPage</Pieces><Pieces>D3_BankNext</Pieces><Pieces>BIGB_DoneButton</Pieces><Pieces>Screen:D3_BankPlain</Pieces></Screen>
+</XML>

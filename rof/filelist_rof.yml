@@ -1,11 +1,11 @@
-version: 20261231-ui13
+version: 20261231-ui15
 deletes: []
 downloadprefix: https://raw.githubusercontent.com/dandrews2930/d3-adventures-patches/main/files/
 downloads:
 - name: D3AdventureClient.dll
-  md5: 12C995753DF4F484E3BDE47014DE467D
+  md5: D76F44B7F19F1320A31CEF3DF36175AE
   date: "20261231"
-  size: 468480
+  size: 488448
 - name: dinput8.dll
   md5: BBCE83893C15FABEB8B3E59E7E2E4031
   date: "20261231"
@@ -19,9 +19,13 @@ downloads:
   date: "20261231"
   size: 47
 - name: plugins/D3Adventure.asi
-  md5: F9C09AA5E6A8CCF837131BF54340E0F7
+  md5: 5E943EF19C7EDB8061686FA1C016F68A
   date: "20261231"
   size: 99840
+- name: uifiles/D3Adventure/D3A_Bank.tga
+  md5: DA40DCD78729357BF00201C673A87637
+  date: "20261231"
+  size: 4194322
 - name: uifiles/D3Adventure/D3A_Group.tga
   md5: D2A7FB2003CD90AA01A75B34B9619DFA
   date: "20261231"
@@ -570,6 +574,10 @@ downloads:
   md5: 68DE9FF21C835B7F22E1AFF4F5862C96
   date: "20261231"
   size: 34226
+- name: uifiles/D3Adventure/EQUI_BigBankWnd.xml
+  md5: 4260B3C557DFEB092156401E51695695
+  date: "20261231"
+  size: 70757
 - name: uifiles/D3Adventure/EQUI_BuffWindow.xml
   md5: 8846FE68A0D0FD7A0851EA878C76CC8E
   date: "20261231"
@@ -591,9 +599,9 @@ downloads:
   date: "20261231"
   size: 1840
 - name: uifiles/D3Adventure/EQUI_D3Theme.xml
-  md5: B4AFB938BC9A1EB7E499AF2C8DC31C1E
+  md5: A265EED3E2141138C7D5442658767B5D
   date: "20261231"
-  size: 117098
+  size: 121303
 - name: uifiles/D3Adventure/EQUI_GroupWindow.xml
   md5: 8BD78B7B5F571CEE5F17B8CABDF461E1
   date: "20261231"
