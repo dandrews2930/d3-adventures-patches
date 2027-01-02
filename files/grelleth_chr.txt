@@ -1,0 +1,16 @@
+15
+krk,krk_chr
+gr1,gr1
+gyo,gyo
+gya,gya
+sey,sey
+ala,ala
+hdl,hdl
+brx,brx
+grd,grd
+jub,poinnovation_chr
+bgb,bgb_chr
+I07,I07
+box,box_chr
+rkp,rkp
+wae,wae

@@ -1,0 +1,7 @@
+6
+gnl,gnl
+snk,snk
+fis,oot_chr
+isb,isb_chr
+I12,I12
+gnd,gnd

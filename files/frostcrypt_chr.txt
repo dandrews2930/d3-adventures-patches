@@ -1,0 +1,16 @@
+15
+pgr,pgr_chr
+pbr,pbr_chr
+glm,glm_chr
+pma,pma
+fgt,fgt
+snk,snk
+spt,spt
+bxi,bxi
+gfr,gfr
+gfs,gfs
+sat,sat
+gus,gus
+crs,crs
+cst,cst
+gbn,gbn

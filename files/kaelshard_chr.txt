@@ -1,0 +1,15 @@
+14
+myg,myg
+cdm,cdm
+cdf,cdf
+wlf,wlf
+wrm,wrm
+drp,drp
+mph,mph
+she,she
+ldr,ldr
+BRL,BRL_CHR
+PSC,PSC
+dke,dke
+crs,crs
+bwd,bwd_chr

@@ -1,0 +1,7 @@
+dest_frst_w1.eqg
+dest_frst_w2.eqg
+dest_frst_w3.eqg
+dest_frst_f.eqg
+dest_cgi.eqg
+gus_anims.eqg
+fgt_anims.eqg

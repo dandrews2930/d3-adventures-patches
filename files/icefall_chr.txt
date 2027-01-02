@@ -1,0 +1,15 @@
+14
+sbu,eastwastes_chr
+pbr,pbr_chr
+drv,drv_chr
+glm,glm_chr
+pma,pma
+tar,tar
+fgt,fgt
+t03,t03
+t06,t06
+t12,t12
+gfr,gfr
+grn,grn
+gfs,gfs
+mth,mth

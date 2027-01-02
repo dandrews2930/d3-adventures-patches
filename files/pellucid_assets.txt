@@ -1,0 +1,5 @@
+gus_anims.eqg
+dest_tst.eqg
+mansionequip.eqg
+portalgun.eqg
+portaldisc.eqg

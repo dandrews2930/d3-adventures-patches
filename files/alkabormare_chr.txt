@@ -1,0 +1,16 @@
+15
+gia,permafrost_chr
+rim,misty_chr
+was,misty_chr
+she,she
+bkd,bkd
+cst,cst
+wlf,wlf
+bar,bar
+fgi,dreadlands_chr
+coc,dreadlands_chr
+lyc,dreadlands_chr
+mth,mth
+tnt,tnt
+fud,fud_chr
+eru,eru

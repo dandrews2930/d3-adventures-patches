@@ -1,0 +1,4 @@
+transfurnace.eqg
+hivemound.eqg
+portalgun.eqg
+portaldisc.eqg

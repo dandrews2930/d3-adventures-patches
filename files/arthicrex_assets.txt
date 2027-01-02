@@ -1,0 +1,5 @@
+Tradeskill_objects.eqg
+gus_anims.eqg
+toothwall.eqg
+portalgun.eqg
+portaldisc.eqg

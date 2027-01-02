@@ -1,0 +1,17 @@
+16
+cst,cst
+grl,grl
+rdg,rdg
+amy,amy
+gho,gho
+rea,fearplane_chr
+tnt,tnt
+fud,fud_chr
+spq,spq
+amy,amy
+zmf,zmf
+zmm,zmm
+scc,scc
+wil,commons_chr
+cub,qcat_chr
+brx,brx

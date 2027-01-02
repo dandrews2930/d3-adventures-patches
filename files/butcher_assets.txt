@@ -1,0 +1,2 @@
+crescent_tradeskill_obj.eqg
+potactics_chr

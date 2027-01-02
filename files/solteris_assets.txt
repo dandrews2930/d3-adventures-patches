@@ -1,0 +1,3 @@
+solrotower_chr2
+solrotower_chr
+gus_anims.eqg

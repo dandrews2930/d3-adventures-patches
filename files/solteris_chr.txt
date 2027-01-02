@@ -1,0 +1,14 @@
+13
+gtd,gtd_chr
+efe,efe_chr
+mmf,mmf_chr
+glm,glm
+cst,cst
+btn,btn
+dvs,dvs
+dcm,dcm
+myg,myg
+fie,fie
+vam,vam
+vaf,vaf
+gum,gum

@@ -1,0 +1,10 @@
+9
+syn,syn_chr
+gem,hole_chr
+i12,i12
+aam,aam
+bkd,bkd
+cth,cth
+she,she
+cst,cst
+eru,eru

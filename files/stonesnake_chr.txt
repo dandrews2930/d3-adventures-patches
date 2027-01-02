@@ -1,0 +1,16 @@
+15
+fng,fng
+btl,btl
+mud,mud
+mph,mph
+cse,cse
+tar,tar
+ka,ka
+bel,bel
+gnd,gnd
+kbd,kbd
+gyo,gyo
+cdm,cdm
+clw,clw
+cam,cam
+cst,cst

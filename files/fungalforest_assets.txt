@@ -1,0 +1,4 @@
+gus_anims.eqg
+fungalforestwall.eqg
+portalgun.eqg
+portaldisc.eqg

@@ -1,0 +1,5 @@
+4
+rtn,rtn
+cst,cst
+hnm,hnm
+hnf,hnf

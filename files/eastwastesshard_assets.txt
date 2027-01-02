@@ -1,0 +1,3 @@
+crystaldome.eqg
+crystals.eqg
+ew_houses.eqg

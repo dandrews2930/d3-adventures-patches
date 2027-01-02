@@ -1,0 +1,14 @@
+13
+sed,sed_chr
+stu,stu_chr
+slg,powater_chr
+wmp,wmp_chr
+crb,crb_chr
+glm,glm
+dvs,dvs
+crl,crl
+gus,gus
+kdg,kdg
+shs,shs
+hnm,hnm
+cls,cls

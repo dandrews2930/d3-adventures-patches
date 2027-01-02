@@ -1,0 +1,10 @@
+9
+pir,feerrott_chr
+stu,stu_chr
+cro,ponightmare_chr
+shm,shm_chr
+shn,ssratemple_chr
+shf,ssratemple_chr
+cry,cry
+crs,crs
+gus,gus

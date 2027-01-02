@@ -1,0 +1,3 @@
+dest_catapult.eqg
+dest_dev_fortwall.eqg
+dest_mound.eqg

@@ -1,0 +1,5 @@
+shardsobj.eqg
+crystals.eqg
+dest_sphere_shield.eqg
+lavastorm_chr
+acrylia_chr

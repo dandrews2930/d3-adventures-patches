@@ -1,0 +1,5 @@
+Tradeskill_objects.eqg
+gus_anims.eqg
+phexterior1c1.eqg
+phexterior1a.eqg
+phexterior1d1.eqg

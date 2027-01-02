@@ -1,0 +1,8 @@
+7
+dke,dke
+drl,drl
+cst,cst
+ski,ski
+xim,xim
+srk,srk
+cdr,cdr

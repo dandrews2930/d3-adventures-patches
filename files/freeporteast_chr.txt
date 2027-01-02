@@ -1,0 +1,11 @@
+10
+flg,flg
+rtn,rtn
+btn,btn
+shi,shi
+scr,scr_chr
+qcm,qeynos_chr
+qcf,qeynos_chr
+fpm,freporte_chr
+bgm,freporte_chr
+brl,brl_chr

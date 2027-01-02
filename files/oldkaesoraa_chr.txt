@@ -1,0 +1,7 @@
+6
+ikg,sebilis_chr
+srk,srk
+wof,wof
+dre,dre
+cst,cst
+sok,sok

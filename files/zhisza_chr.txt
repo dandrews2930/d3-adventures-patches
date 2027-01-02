@@ -1,0 +1,9 @@
+8
+nin,nin_chr
+glm,glm
+tar,tar
+snk,snk
+btl,btl
+grl,grl
+shs,shs
+hnm,hnm

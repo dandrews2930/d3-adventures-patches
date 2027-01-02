@@ -1,0 +1,16 @@
+15
+dvs,dvs
+cst,cst
+bsg,bsg
+xhm,xhm
+bkd,bkd
+sin,sin
+i11,i11
+spq,spq
+xef,xef
+xem,xem
+xhf,xhf
+xhm,xhm
+mrt,mrt
+aam,aam
+rdg,rdg

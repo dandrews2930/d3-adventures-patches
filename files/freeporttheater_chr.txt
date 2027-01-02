@@ -1,0 +1,10 @@
+9
+bse,bse
+fgh,fgh_chr
+gem,paineel_chr
+mmy,mmy_chr
+sdc,sdc_chr
+rtn,rtn
+btn,btn
+scr,scr_chr
+cst,cst

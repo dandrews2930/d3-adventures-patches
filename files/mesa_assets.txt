@@ -1,0 +1,5 @@
+Tradeskill_objects.eqg
+DEST_TNT_G.eqg
+DEST_CGW.eqg
+gus_anims.eqg
+fgt_anims.eqg

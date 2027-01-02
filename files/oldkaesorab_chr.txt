@@ -1,0 +1,6 @@
+5
+ikg,sebilis_chr
+dml,charasis_chr
+dre,dre
+sok,sok
+PGS,PGS

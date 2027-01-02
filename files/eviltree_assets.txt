@@ -1,0 +1,2 @@
+campfireset.eqg
+crystals.eqg

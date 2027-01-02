@@ -1,5 +1,12 @@
 Welcome to D3 Adventures.
 
+Update 0.22 (development test):
+- The Rift tower stands in Crescent Reach, by the waypoint stone. Click it to choose a Rift (testers)
+- New Rift windows: difficulty and tier, progress and time, rewards and gem upgrades
+- Portals between the floors, and seven pylons to click
+- New heroes start in Crescent Reach, which has its own waypoint stone
+- The patcher now also checks the lists of monster and armor models and repairs them
+
 Update 0.21 (development test):
 - Monsters drop your own loot on the ground. Click it, or walk over gold and globes
 - Random equipment from Normal to Primal, sockets and gems

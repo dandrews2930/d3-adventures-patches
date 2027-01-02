@@ -1,0 +1,16 @@
+15
+blv,blv
+bnr,bnr
+cst,cst
+dcm,dcm
+dcf,dcf
+dsg,dsg
+dvs,dvs
+glb,glb
+ldr,ldr
+mdr,mdr
+sdr,sdr
+shd,shd
+shl,shl
+tar,tar
+udk,udk_chr

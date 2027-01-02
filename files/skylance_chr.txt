@@ -1,0 +1,12 @@
+11
+crb,crb_chr
+dke,dke
+dma,dma
+dre,dre
+dvs,dvs
+glb,glb
+glm,glm_chr
+mes,mes
+srn,srn
+ttb,ttb_chr
+vac,vac_chr

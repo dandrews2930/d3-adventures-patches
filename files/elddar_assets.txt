@@ -1,0 +1,3 @@
+dest_tak_orctent.eqg
+dest_tak_totem.eqg
+dest_elddar_door.eqg

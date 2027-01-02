@@ -1,0 +1,14 @@
+13
+bur,bur
+sta,sta
+nin,nin
+glm,glm
+cst,cst
+I00,I00
+mud,mud
+gen,gen
+cls,cls
+clw,clw
+box,box
+bel,bel
+cam,cam

@@ -1,0 +1,2 @@
+Tradeskill_objects.eqg
+voidportal.eqg

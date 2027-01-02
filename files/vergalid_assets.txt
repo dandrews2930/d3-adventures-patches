@@ -1,0 +1,4 @@
+dest_wallofdead.eqg
+dest_sphere_shield.eqg
+gus_anims.eqg
+fgt_anims.eqg

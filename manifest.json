@@ -1,6 +1,6 @@
 {
-    "version":  "2027-01-01 22:27 UTC",
-    "news":  "Welcome to D3 Adventures.\n\nUpdate 0.21 (development test):\n- Monsters drop your own loot on the ground. Click it, or walk over gold and globes\n- Random equipment from Normal to Primal, sockets and gems\n- 63 zones are open\n- Weapon skills are always at their maximum\n- Buff bars you can move and turn, and the missing item pictures\n- The game can now use 4 GB of memory. Start it with this patcher once so it can be set\n\nUI update 0.18:\n- Real Damage, Toughness and Recovery numbers, with a full stats page\n- The Skills and Paragon tabs open their windows (Skills is a preview)\n- Comparing items now shows what would really change\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
+    "version":  "2027-01-02 00:26 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUpdate 0.22 (development test):\n- The Rift tower stands in Crescent Reach, by the waypoint stone. Click it to choose a Rift (testers)\n- New Rift windows: difficulty and tier, progress and time, rewards and gem upgrades\n- Portals between the floors, and seven pylons to click\n- New heroes start in Crescent Reach, which has its own waypoint stone\n- The patcher now also checks the lists of monster and armor models and repairs them\n\nUpdate 0.21 (development test):\n- Monsters drop your own loot on the ground. Click it, or walk over gold and globes\n- Random equipment from Normal to Primal, sockets and gems\n- 63 zones are open\n- Weapon skills are always at their maximum\n- Buff bars you can move and turn, and the missing item pictures\n- The game can now use 4 GB of memory. Start it with this patcher once so it can be set\n\nUI update 0.18:\n- Real Damage, Toughness and Recovery numbers, with a full stats page\n- The Skills and Paragon tabs open their windows (Skills is a preview)\n- Comparing items now shows what would really change\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.2.0.0",
                     "size":  493056,
@@ -8,15 +8,609 @@
                 },
     "files":  [
                   {
+                      "path":  "abysmal_chr.txt",
+                      "size":  143,
+                      "sha256":  "7a01d95e47fb36e06cf0f19cd7ad7616efd23c7c9eed2bd0eda67a4f77a9d233",
+                      "once":  false
+                  },
+                  {
+                      "path":  "acrylia_chr.txt",
+                      "size":  42,
+                      "sha256":  "e3b03205c77f4078dcb36dc9fd1c905d22e5c3f2ec0e0dba0ddd00316db79867",
+                      "once":  false
+                  },
+                  {
+                      "path":  "airplane_chr.txt",
+                      "size":  53,
+                      "sha256":  "a66e0166fedd70fffaf9ab38c841d3e8ac34113f50c2e72433ed1c8e7945d0b2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "akanon_chr.txt",
+                      "size":  57,
+                      "sha256":  "03dd609dfb4f731aed5b73633a4e89e81fd9fa19d3e8c0119fc4ac1ee2527c8b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "alkabormare_chr.txt",
+                      "size":  199,
+                      "sha256":  "e30f391b0abc34e7ff2ec01518a50163131e696c4a9a83d78b563278900a8e31",
+                      "once":  false
+                  },
+                  {
+                      "path":  "anguish_chr.txt",
+                      "size":  200,
+                      "sha256":  "e4ccd6061098f2ecec31a78751074d1dd0418fac44e01b047751b29228f5d306",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arcstone_chr.txt",
+                      "size":  182,
+                      "sha256":  "67b332b92ac1159bb0aaebab8a80e39501d8ac2690223a9f7bc7e26234465051",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arelis_assets.txt",
+                      "size":  63,
+                      "sha256":  "b88dd728c5dd127a174bdbd3cbbbcff54cde31c16eb0e3b97505e2b30fad39ca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arelis_chr.txt",
+                      "size":  260,
+                      "sha256":  "e4fe8aec9e90d0711484aaaba0f4590571fb7c92233c24f7f5212553f0c6a0ed",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arena_chr.txt",
+                      "size":  30,
+                      "sha256":  "d4b2fcb20e1326acdc97174db2ea219b8bb434c866d33758fbfa3299ae293140",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arena2_chr.txt",
+                      "size":  219,
+                      "sha256":  "f8c2fa86999a7fd3ba33f5f47cc0b6ae805c5514c3e53b7d16ec455efb2367c7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "argath_assets.txt",
+                      "size":  58,
+                      "sha256":  "c106df81e46d36dddbe4d1321e93dea592dd01a7f77450732e009e67b1db55cb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "argath_chr.txt",
+                      "size":  130,
+                      "sha256":  "93429518cf7cc90c896b887ba351a9a8b085b1c2a391134e4946ffe0e6704b87",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arthicrex_assets.txt",
+                      "size":  83,
+                      "sha256":  "ded4383f7bbb2f7f17f1c7a8f664d098a42eaf320798e15fc81bb38b83955954",
+                      "once":  false
+                  },
+                  {
+                      "path":  "arthicrex_chr.txt",
+                      "size":  209,
+                      "sha256":  "b148ae4837592652a29f2bcf016b51f7bcb2d60ed55129b12c4379ca9867f574",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ashengate_assets.txt",
+                      "size":  13,
+                      "sha256":  "f3ce5b0f85c3a0c56923afa9ce6ef6e52033837dc23590d1824917b8af14c8c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ashengate_chr.txt",
+                      "size":  219,
+                      "sha256":  "1ebad591bca62c3860e9b2c0b2f7f9bf9778e7cab63f58982a588f88da8f963c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "atiiki_assets.txt",
+                      "size":  31,
+                      "sha256":  "c61766c41a9c8f71d32d458b315a47ef565340a95b1dc77fd597e28275ba3d43",
+                      "once":  false
+                  },
+                  {
+                      "path":  "atiiki_chr.txt",
+                      "size":  238,
+                      "sha256":  "e111b47ceecb1df6122d9ce57a07bae8a5d0b1afd9d4983ba050626b506ecf8b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "barindu_chr.txt",
+                      "size":  208,
+                      "sha256":  "50d7ee804b3e81d3ee1f8b05d6ee3756ecccf9d60f2282c3e14f6133339acc20",
+                      "once":  false
+                  },
+                  {
+                      "path":  "barren_chr.txt",
+                      "size":  298,
+                      "sha256":  "7620d217b654d03c2fb2c24a3fb22c7da7c2ddd995f5f26871690c015e6fb29c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bazaar_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bazaar_chr.txt",
+                      "size":  16,
+                      "sha256":  "19d72f3844a418e006ede50fc7910ea8790290d50e996059ec3df77e0a2aa9b2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "beastdomain_chr.txt",
+                      "size":  236,
+                      "sha256":  "646e8bc51d94ee9b0cda6118e08f576eaa1479dc8a988bf9b45180cd9b07450d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "befallen_chr.txt",
+                      "size":  115,
+                      "sha256":  "bdf60def5121fb235ae71a3a51061dcb1a4fb303027f43110bb4e0a0fe9743c7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "beholder_assets.txt",
+                      "size":  14,
+                      "sha256":  "d4975e5ef7dc52a65e40ba5389058bd41b6c31dd1470d1d9cdc2d84512abd9cc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "beholder_chr.txt",
+                      "size":  25,
+                      "sha256":  "8b253d162692dc1412fe96e0903549dca4fed92103f5e8ea2fdf456e6be5a4b6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bertoxtemple_assets.txt",
+                      "size":  17,
+                      "sha256":  "4cd6075181e3c15081cba9f6cf14c7ed9a219aa7f0d8faec4130bea49f718adf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bertoxtemple_chr.txt",
+                      "size":  170,
+                      "sha256":  "6e59d366fca1a1fb25a991e4d63f46443c642f385ba1ff433d6322d06e995986",
+                      "once":  false
+                  },
+                  {
+                      "path":  "blackburrow_chr.txt",
+                      "size":  43,
+                      "sha256":  "c89eed006339318d3c64b079b4c97bd4006b3c29a2c65a83c7262abb45c22224",
+                      "once":  false
+                  },
+                  {
+                      "path":  "blacksail_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "blacksail_chr.txt",
+                      "size":  148,
+                      "sha256":  "bbda2df1db54c67a5b952c916be3391f1cb4afe87d89bcb0a26e6821577c1aa1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bloodfields_chr.txt",
+                      "size":  164,
+                      "sha256":  "8cd6e8e806c705afe2cd86a6ca85f935fd16ab2b7dcc9387b8145ece6617a840",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bloodmoon_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bloodmoon_chr.txt",
+                      "size":  155,
+                      "sha256":  "5ea2a26ef609b528fa3457c48d5da31fdcd7c9e1ae31589c38c04d472b09090c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "bothunder_chr.txt",
+                      "size":  25,
+                      "sha256":  "0cf0745ffe9785bb3c046b26e10112014f29c68d5c6412877a37a898ef651946",
+                      "once":  false
+                  },
+                  {
+                      "path":  "breedinggrounds_assets.txt",
+                      "size":  27,
+                      "sha256":  "115b2a96aef76ea9ef9afe4610dc37f1a627695fb8d8b28ce83407918c8cc500",
+                      "once":  false
+                  },
+                  {
+                      "path":  "breedinggrounds_chr.txt",
+                      "size":  116,
+                      "sha256":  "b3735b527f532c740574a1b5ef281f501fdd40059fd8a05bcd825a9c85d6c81c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "brellsarena_chr.txt",
+                      "size":  39,
+                      "sha256":  "17ca3eb3f8eed11c119f0697a09a0318d460fbf0cd10872478dedf2f13bb12f5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "brellsrest_assets.txt",
+                      "size":  68,
+                      "sha256":  "dd94e38e46b022e003832789f8b45bb9d1278d15a1dec02cc6eb068f73fdab75",
+                      "once":  false
+                  },
+                  {
+                      "path":  "brellsrest_chr.txt",
+                      "size":  137,
+                      "sha256":  "4fdcfbd5a76e41356632b8af533caa4e8fde31b777f5e8011aee0510dacc4624",
+                      "once":  false
+                  },
+                  {
+                      "path":  "brellstemple_assets.txt",
+                      "size":  101,
+                      "sha256":  "925bd6a4b01d87eff3917a21246ab0073302ef6bc4c6ccabba23dedd0ea8e52f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "brellstemple_chr.txt",
+                      "size":  206,
+                      "sha256":  "285a98cd5e637eef26e741949b9624b70cf2bf9519508f96e7f1eda9939556e4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "broodlands_chr.txt",
+                      "size":  141,
+                      "sha256":  "24c7ef8495d4f8d0d70a5947b2ad1d294a1ee04d91ae0d15dd9f0a5978910381",
+                      "once":  false
+                  },
+                  {
+                      "path":  "buriedsea_chr.txt",
+                      "size":  417,
+                      "sha256":  "7bad99eebf2a46917224d622189b29b50220ee40cb1c98960e7cb2e5a83f96bf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "burningwood_chr.txt",
+                      "size":  25,
+                      "sha256":  "ee52a21b82216208ff2ba149bdc656a9bdaeee8d7fb2a2ff7636239ae2ffff77",
+                      "once":  false
+                  },
+                  {
+                      "path":  "butcher_assets.txt",
+                      "size":  42,
+                      "sha256":  "9a36d880e1b8c7be23caaa55fe4eca76296bd6f2a93aca25377018aca8b97b45",
+                      "once":  false
+                  },
+                  {
+                      "path":  "butcher_chr.txt",
+                      "size":  130,
+                      "sha256":  "6b61a584db20272133bf157b7663bd97c9008e3ea3bc12c27de31918cbc2e571",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cabeast_assets.txt",
+                      "size":  38,
+                      "sha256":  "ed391101c1c0b3c667cc4eed12d65bd6d2bcd5972a21f1a8dc8eb461d49f9ab1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cabeast_chr.txt",
+                      "size":  47,
+                      "sha256":  "2409ee44915a5fb3478ea0a79aac29afabb9202e18b5f70096535393bab1b438",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cauldron_chr.txt",
+                      "size":  47,
+                      "sha256":  "57df7d705fef25ab7d5a88e7babfa927a1c2d12a141d8316f7123eaae55ccd90",
+                      "once":  false
+                  },
+                  {
+                      "path":  "causeway_chr.txt",
+                      "size":  168,
+                      "sha256":  "03dd24bddaed0d6515985ddc7501165bc445ae871c16e0b926467a3912e7c60b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cazicthule_chr.txt",
+                      "size":  12,
+                      "sha256":  "c8798a6c422e15a38fec3ac03af542d9384acf909f54c1d6297cd076ae767689",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chambersa_chr.txt",
+                      "size":  66,
+                      "sha256":  "d50970e39dd6bba7a17c438a4436648ad793636dd29be45a32dcce8283d61bed",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chambersb_chr.txt",
+                      "size":  94,
+                      "sha256":  "6b4051cfe287c4358ca65b420ee7e9f2666cb884e5dc3e626b8469b7c7847e0b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chambersc_chr.txt",
+                      "size":  70,
+                      "sha256":  "6cf75147125eb27b359fe84d04626c4a3898e96ebfec6935fbe1e65b05e811a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chambersd_chr.txt",
+                      "size":  61,
+                      "sha256":  "de1423f3743a52040363a73b4b86131703d7b376793fa0475bbcbf354b356957",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chamberse_chr.txt",
+                      "size":  94,
+                      "sha256":  "20654b0c005996f4539a61cc238b0dd3a3ab9e52cc26a80a46f9436df34b03f5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chambersf_chr.txt",
+                      "size":  84,
+                      "sha256":  "ff309041911c06de3a0fd18a484982fe8490c2598fc90f312059c93e8895240e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chapterhouse_assets.txt",
+                      "size":  12,
+                      "sha256":  "2089332b305adf400d77d07ca7bea4c4dfdfbfb1c6d65f5ebd0e10aad641f89d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chapterhouse_chr.txt",
+                      "size":  192,
+                      "sha256":  "13bd587de7fe8ddf192b7530401ec1713e1d596df85686e7b201ab2bea66a1fd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "charasis_chr.txt",
+                      "size":  52,
+                      "sha256":  "6a3ec335ba77438894a214525afc27e10f36c49e7cfb051bb03d8a581a40cedd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chardokb_chr.txt",
+                      "size":  387,
+                      "sha256":  "0a9743d23c2875b068c0402081a2a588d9a854cbc788f451bcf31a7352959864",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chelsithreborn_assets.txt",
+                      "size":  81,
+                      "sha256":  "597203fec8671e60ee768a6b25f0474d4fcd3dc327fa7c180e454248b303113a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "chelsithreborn_chr.txt",
+                      "size":  135,
+                      "sha256":  "840f41ba97fbb22ec3b883573e1cc374bc849e97045a5c2669f0f97f67d2646f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "citymist_chr.txt",
+                      "size":  38,
+                      "sha256":  "668edf5233b97f0a9861f107ad40631dcac34c8e20d7693eb151a880115708fd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cityofbronze_chr.txt",
+                      "size":  201,
+                      "sha256":  "9001cd8b48545e68eb3a9f501e308475bbd529c873b1ffea94a22554e2ff64bc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cobaltscar_chr.txt",
+                      "size":  21,
+                      "sha256":  "7b77803cbdd56d9bdf27c96f3107acfccb660d14c7a55890c6d696d13d90e0f7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "codecay_chr.txt",
+                      "size":  21,
+                      "sha256":  "b767db365976a3c41453501ca32f9e14a7a11ac1f9f7bed4bab03b80487b32b5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "commonlands_assets.txt",
+                      "size":  30,
+                      "sha256":  "d7cc1bf3bc49b442052d4590bf8a8df21ee699f02c34a838f861155b36b26530",
+                      "once":  false
+                  },
+                  {
+                      "path":  "commonlands_chr.txt",
+                      "size":  366,
+                      "sha256":  "c0a097c2c59f9c2966e1b8ea83b947c5c2bbafdee9bc310ffa27eebe71569ed5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "commons_chr.txt",
+                      "size":  43,
+                      "sha256":  "4bc4443ce09f4fe7ac62b92438cdc286f1c562acbc70ef02b31df14a3138e2c3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "convorteum_assets.txt",
+                      "size":  84,
+                      "sha256":  "2f4a1646462f1d3d177efb9248b187e4ba6733ef1a124dca27996c6601609057",
+                      "once":  false
+                  },
+                  {
+                      "path":  "convorteum_chr.txt",
+                      "size":  224,
+                      "sha256":  "1fabfaf075015feb6eb8e2eb3063c2ee4d40c9ee043056d313558cfe9976183f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "coolingchamber_assets.txt",
+                      "size":  56,
+                      "sha256":  "25fcca0895ad18812b07cb262af4311d2e52d3dad901963958a99361c301827d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "coolingchamber_chr.txt",
+                      "size":  181,
+                      "sha256":  "3eb235a493b69eb38d85c27e8e31be1b9cd214eb9959e3e8646f51569b898b97",
+                      "once":  false
+                  },
+                  {
+                      "path":  "corathus_assets.txt",
+                      "size":  62,
+                      "sha256":  "3e9d57110c4c8644992a5b811b3429d4c89a817bf2dc536ec557656eec6fe4ca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "corathus_chr.txt",
+                      "size":  84,
+                      "sha256":  "2e190e318bd8c64070e8e14e122e3e5eacae48f906d0a178393038fe491f9f35",
+                      "once":  false
+                  },
+                  {
+                      "path":  "corathusa_chr.txt",
+                      "size":  66,
+                      "sha256":  "3642cfc620fa2ef55cd4c659444c1123dd4053340c54f7b615b14d769a910d0d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "corathusb_chr.txt",
+                      "size":  64,
+                      "sha256":  "adc5962ac651fdd47b21aa013fa50e81e6ada16258cb3fd8cf70c597d266ba9b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crescent_assets.txt",
+                      "size":  88,
+                      "sha256":  "52ae3798989d1d3c566d067c96c785fed032b4b710cd15af613155dd78c49278",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crescent_chr.txt",
+                      "size":  275,
+                      "sha256":  "7a0ad02c52a76904022ef802b34b4d5f64d63ae3d7b4850e768d317ade12dfd8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crushbone_chr.txt",
+                      "size":  42,
+                      "sha256":  "8429fdab78ef5233b56c5ef8756ccbb2f591922eb230f0a1104042acc4e2a9e6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cryptofshade_assets.txt",
+                      "size":  13,
+                      "sha256":  "f3ce5b0f85c3a0c56923afa9ce6ef6e52033837dc23590d1824917b8af14c8c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "cryptofshade_chr.txt",
+                      "size":  61,
+                      "sha256":  "959ecb5d022824d1312d5aee17cec712b51b61ad3ee87276135989b02432b235",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crystal_chr.txt",
+                      "size":  30,
+                      "sha256":  "40e4e27effd7891c1a8d07b91bfe0a52c52dfbd346579b614a629620f27f9726",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crystallos_chr.txt",
+                      "size":  214,
+                      "sha256":  "58de9961af0dea9af2c9ef89559cc531dd563319389fb3404df9e6725db9a7f4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "crystalshard_chr.txt",
+                      "size":  116,
+                      "sha256":  "0cebd2e5c6261a53080bd28a7335d309daed87f35a1f799c31d879ad71265e72",
+                      "once":  false
+                  },
+                  {
                       "path":  "D3AdventureClient.dll",
-                      "size":  914944,
-                      "sha256":  "2b2ff5f691c15dafd06fb678f40bdf0ac6425edae76dff0206f5284bac1f3d57",
+                      "size":  996352,
+                      "sha256":  "58fd40d2b46e406250e02c5a7eeff04622a7492ac7ddb9841ee65992876206ae",
+                      "once":  false
+                  },
+                  {
+                      "path":  "d3rift.eqg",
+                      "size":  5710656,
+                      "sha256":  "c04543c9e14cf03b7175372310639e4dc8bc20d07aa4df50c4ed31667f757bdf",
                       "once":  false
                   },
                   {
                       "path":  "d3waypoint.eqg",
                       "size":  3429571,
                       "sha256":  "dd3a4556f0f8cc58b0078e073c2ad4ecda1cf0c1f8838a7fb64cd6b239527e45",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dalnir_chr.txt",
+                      "size":  110,
+                      "sha256":  "26bb62af168edad6403e366e4b347cca552229d7b151dfe6bc1ea7faaa7227f8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dawnshroud_chr.txt",
+                      "size":  68,
+                      "sha256":  "4e472b4b5ca320c60c94766e47c0743f1cb490df0d8ed4a667f3c43ccaa3ca5c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "deadbone_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "deadbone_chr.txt",
+                      "size":  85,
+                      "sha256":  "b729274a99ac5a3d92e7c4d1da1e58b0c4317ab0a95fc528da763d069c0ae445",
+                      "once":  false
+                  },
+                  {
+                      "path":  "delvea_chr.txt",
+                      "size":  94,
+                      "sha256":  "cccd9dd87499262217756d07ae24faccbd7b234bbc60d6e1ec34fa5db8cb4f02",
+                      "once":  false
+                  },
+                  {
+                      "path":  "delveb_chr.txt",
+                      "size":  39,
+                      "sha256":  "d3e6a1fc6213c4bc7fbe22c0de62c294917b15de8e5250885bc689ab0a7ce237",
+                      "once":  false
+                  },
+                  {
+                      "path":  "devastation_assets.txt",
+                      "size":  202,
+                      "sha256":  "160c7aa9fb022731f34b9509d88ade973692030b9aef2e81f0f3d1c0aef01a55",
+                      "once":  false
+                  },
+                  {
+                      "path":  "devastation_chr.txt",
+                      "size":  143,
+                      "sha256":  "8b7599eb13dcf2a2e2a34d38cc4e5e93d0b136200ba4916aa11fbb00cc142076",
+                      "once":  false
+                  },
+                  {
+                      "path":  "devastationa_assets.txt",
+                      "size":  19,
+                      "sha256":  "44dc34b516ea99c280fee721de02f313392aa4680a8a20530b2dc596533e7abd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "devastationa_chr.txt",
+                      "size":  79,
+                      "sha256":  "1a016b54e78796ccb7b53d9129cd227f09a562c6f9d935b650e3994b256a154a",
                       "once":  false
                   },
                   {
@@ -32,15 +626,2775 @@
                       "once":  false
                   },
                   {
+                      "path":  "direwind_assets.txt",
+                      "size":  28,
+                      "sha256":  "f194b839300341a731ed22b68cc56c78533050b7db13710e89b8c91e891a6f9d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "direwind_chr.txt",
+                      "size":  214,
+                      "sha256":  "e22085787bdd9fef9d330574f07c5c81867f7463c38589388223a5ca3040049d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "discord_assets.txt",
+                      "size":  32,
+                      "sha256":  "88e314e9d84e9a4de25d3a1bb99f6c658a061746b4f54b9d0c9d7802701f440c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "discord_chr.txt",
+                      "size":  269,
+                      "sha256":  "c53cd161e34f4f22c35bc29cbb5d38fb2c127c53bb945b41623389d21f5c2bf6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "discordtower_assets.txt",
+                      "size":  30,
+                      "sha256":  "d6abaa99f1832ba0214366b2bd0bc902458a72946f2e64713fa9c07be34aba91",
+                      "once":  false
+                  },
+                  {
+                      "path":  "discordtower_chr.txt",
+                      "size":  321,
+                      "sha256":  "09b20b2f87add246f32ccf7fe431456201b26ec1e8f97e151e4aa73671c0d70e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "drachnidhive_assets.txt",
+                      "size":  29,
+                      "sha256":  "6deff0863cd05865e462937ffca64698a922e915979bc64f05e03d6e9fe103d2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "drachnidhive_chr.txt",
+                      "size":  57,
+                      "sha256":  "d384f817128d0de5fe62c48d6b561a113b4601e6e60c18527354f92ee9c1fac8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "drachnidhivea_chr.txt",
+                      "size":  75,
+                      "sha256":  "5801fa3923ca1e10f43bfb61a3564895e19abdb0281f020a8627d6f1abc02ed6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "drachnidhiveb_chr.txt",
+                      "size":  77,
+                      "sha256":  "8d1319897517803258d6efcd6eea4f49584c6b3c2834652d565be4f5144b0f32",
+                      "once":  false
+                  },
+                  {
+                      "path":  "drachnidhivec_chr.txt",
+                      "size":  55,
+                      "sha256":  "f31eeea035fa3dcd0ec9e8ae0fb2173cecea9621a4aedb3736e522fead277c98",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragoncrypt_chr.txt",
+                      "size":  66,
+                      "sha256":  "ed12b8e1dae2275786c16e97dd571d23a787bbac4b91e8b79bcf6e1d1417ebbd",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragonscale_assets.txt",
+                      "size":  93,
+                      "sha256":  "bd0b7d481dbd16181c0ad9f02900f31961b1283e18e6e67954b7943229ccb046",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragonscale_chr.txt",
+                      "size":  233,
+                      "sha256":  "096bfcbaa1e7a2d4a9861cd1f14acc07fd4b124c467b1ab334508d8498df0079",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragonscalea_assets.txt",
+                      "size":  37,
+                      "sha256":  "5856fff364b87cffb1309f7b29aeb0b502a3c8437ad447729999b96f26ba66ee",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragonscalea_chr.txt",
+                      "size":  94,
+                      "sha256":  "1bc3132d4d29a1ff44392df76b1f98521b1bcc0b5fff889b60bed75d0c100b84",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dragonscaleb_chr.txt",
+                      "size":  75,
+                      "sha256":  "a23ce99721544ad16dd30489e4257bceb478f082c1f8ca9b1fffe2e2d575fea1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranik_chr.txt",
+                      "size":  203,
+                      "sha256":  "81ffb695203de0817a0ff12a12b74a9a18b15b86ef82d0c40e0568a098b29ca3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikcatacombsa_chr.txt",
+                      "size":  106,
+                      "sha256":  "ae16532c823f5869db321c5659ee80c5d2ce38c9bd24b1380e19a16f050ff492",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikcatacombsb_chr.txt",
+                      "size":  96,
+                      "sha256":  "57bf96959312041c6f3ee1bfc7f3c7b322816f0e30b26922325171dfdf23d748",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikcatacombsc_chr.txt",
+                      "size":  96,
+                      "sha256":  "52c2c3b7ea83fa9a50ea5e744abf2b311afffc7fc4bfdae22eb149978584a520",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikhollowsa_chr.txt",
+                      "size":  106,
+                      "sha256":  "5202eabceced1c5af7fd1e5969abe17da57875f4e68a33e80e6687f22fc7a0f7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikhollowsb_chr.txt",
+                      "size":  87,
+                      "sha256":  "3989d7357e45fa91bbffedc7c77979d936a747b738bd18b6f7816dfc359bd243",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dranikhollowsc_chr.txt",
+                      "size":  48,
+                      "sha256":  "a381b0dab1666b57fc6d506d4efc0f9900db8672f426d95b3f0e265bf1695c1f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "draniksewersa_chr.txt",
+                      "size":  94,
+                      "sha256":  "4984d76cd3b06b5734c45d233fe6a1a1c80a4a8f27d82628741bbdf86ae25828",
+                      "once":  false
+                  },
+                  {
+                      "path":  "draniksewersb_chr.txt",
+                      "size":  104,
+                      "sha256":  "8dab2a4e7157e03bc953745171499823146f06b8ae41f5c9407c067fb925ef4a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "draniksewersc_chr.txt",
+                      "size":  119,
+                      "sha256":  "a9bb955a2ebc2d9704b3fe29d201992d35817b525cd335f8765c1ebc1fa8130b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "draniksscar_chr.txt",
+                      "size":  115,
+                      "sha256":  "8e064f34de5ff81de6ec523c07d98f7c5b13a39b0dd03b2ab4b54b2dc9487916",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dreadlands_chr.txt",
+                      "size":  171,
+                      "sha256":  "87c8ff5b457528c958fd83d44842831e3129bc98240904bb3ac41f2e431d647a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dreadspire_chr.txt",
+                      "size":  217,
+                      "sha256":  "94a3f70e86535bb3595a99d2d538117f72bb52ac2791ff8b8f02992b90101eb5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "droga_chr.txt",
+                      "size":  35,
+                      "sha256":  "ea594dc14f3e82293fe0ae6bee67cbcb775c57d65b90eee67406d18e67517801",
+                      "once":  false
+                  },
+                  {
+                      "path":  "dulak_chr.txt",
+                      "size":  341,
+                      "sha256":  "613544e2191652ad0483aea16ed13d58333d4422e31e33bd41af5d558d083e2b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastkarana_chr.txt",
+                      "size":  106,
+                      "sha256":  "187cf16e4061cd6ad4fb611143267ec23b361a47a6aa4b382a66bba58bea0827",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastkorlach_chr.txt",
+                      "size":  180,
+                      "sha256":  "d97300a35c5d91faa06b74cccef76fb8b82e8a45b42164c00bc151ba739b8457",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastkorlacha_chr.txt",
+                      "size":  119,
+                      "sha256":  "4fe13adf53090a69d3ad75e5c648c56f490be185b5dd6463183bc4631d7f67b5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastsepulcher_assets.txt",
+                      "size":  15,
+                      "sha256":  "ab5b98e909f15792f2b89c89a551438512ddae7e0ec34b92e104b852662b9eac",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastsepulcher_chr.txt",
+                      "size":  380,
+                      "sha256":  "c5dcac8ec3500096645def0369ef68df63bcf7f779889e3d51279a06417b8bac",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastwastes_assets.txt",
+                      "size":  12,
+                      "sha256":  "2089332b305adf400d77d07ca7bea4c4dfdfbfb1c6d65f5ebd0e10aad641f89d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastwastes_chr.txt",
+                      "size":  272,
+                      "sha256":  "8fa103e986f3e451e47dd0565d885901fe38675310d3638f39183c3c58da287d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastwastesshard_assets.txt",
+                      "size":  46,
+                      "sha256":  "6d3ea09e83f6725072c519e40c10921fa8f0f706f29b08fc74f089dbcb437024",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eastwastesshard_chr.txt",
+                      "size":  354,
+                      "sha256":  "4f682a6428229977770b0c7b4064a83b02347d8d3eb20f313958c03fbba0a7f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "echo_chr.txt",
+                      "size":  12,
+                      "sha256":  "d2b79f16ed3dc4e44e6bc2e82290de97c8486c5088239b42ddac1fb0e6423c96",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ecommons_chr.txt",
+                      "size":  52,
+                      "sha256":  "8fdb6f7dc89b36a492dac649e9f69f8e0528573cc3c4be5e529f9fe24d9862f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "elddar_assets.txt",
+                      "size":  62,
+                      "sha256":  "d3a80c6d0ea793d64e061e7bb69d493190c1cd2470c1380ba745e54a1c98fbca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "elddar_chr.txt",
+                      "size":  174,
+                      "sha256":  "d5b28a79206c2e01e61041a97ff140ed70b602b53136ff4ab054214fb9771beb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "elddara_chr.txt",
+                      "size":  43,
+                      "sha256":  "9a927d005c6858b1bc0aff080430e97b612b7a7968bcd9de04040d51ca115a61",
+                      "once":  false
+                  },
+                  {
+                      "path":  "emeraldjungle_chr.txt",
+                      "size":  52,
+                      "sha256":  "352f43eabdf5fca649fd5050f1eb5de8016442e96705405aacb2a557384e442c",
+                      "once":  false
+                  },
+                  {
                       "path":  "eqhost.txt",
                       "size":  47,
                       "sha256":  "e48d4ceaa6a1c9ea5b1c34abd661d170bed120dd4e8bef53766c6ee19b04a903",
                       "once":  false
                   },
                   {
+                      "path":  "erudnext_chr.txt",
+                      "size":  21,
+                      "sha256":  "d57b36a4c4141814096abc66877e2cb0186478dc9a78c58186894e2b6dc39cc8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "erudnint_chr.txt",
+                      "size":  12,
+                      "sha256":  "72f7cd3e745902018e464c763067758ad264074754273a45bf47d23e43bee0a8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "erudsxing_chr.txt",
+                      "size":  61,
+                      "sha256":  "74c78664529b3ae9fa77f616f18ca0ff5ff67b9322530f23e1605fb40a79a02c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "everfrost_assets.txt",
+                      "size":  44,
+                      "sha256":  "a65f2cb50cd1d5c190ed509647b96d6cc90037557361fd6e1c34f2f91015e8c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "everfrost_chr.txt",
+                      "size":  87,
+                      "sha256":  "0211be318dc2ee8a9cfc5bce08cabd1fb5340c120c2c809e1f0a4c20c65b856d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eviltree_assets.txt",
+                      "size":  31,
+                      "sha256":  "317ef068dd298321c1b0f1719fc43442be73b766a440de9d2725c68860ea8120",
+                      "once":  false
+                  },
+                  {
+                      "path":  "eviltree_chr.txt",
+                      "size":  300,
+                      "sha256":  "838e82071e6360f403facd89b5a424ee86542361b5a4570b077899be63ccd1d8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fallen_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fallen_chr.txt",
+                      "size":  207,
+                      "sha256":  "c207bd523a3ce21239af250fcf2f61f09307100031f1368d609d3c6cdafb8bc2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fearplane_chr.txt",
+                      "size":  48,
+                      "sha256":  "d4d652edf3911f6372a234b73bf9b9650a6e8e96fbeed02ffe3f29028ab3f416",
+                      "once":  false
+                  },
+                  {
+                      "path":  "feerrott_assets.txt",
+                      "size":  53,
+                      "sha256":  "6540e5fd7db302330e41c93543ebda613dbaef009b7f16f12fe61d4c4f778471",
+                      "once":  false
+                  },
+                  {
+                      "path":  "feerrott_chr.txt",
+                      "size":  225,
+                      "sha256":  "bf7696b327719cd2359e2b444092c1c18f31425bec4c96dc134992fb011ab1fc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "feerrott2_assets.txt",
+                      "size":  18,
+                      "sha256":  "bdc874acd782d7cc3e62d1c7d8431172555e041eddb3f2fdcc68e4bc4bc3e93f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "feerrott2_chr.txt",
+                      "size":  175,
+                      "sha256":  "1d4696d705f584ac936a3e7b3bdf01d2440210e3a77f45e356456ab9642d1e2b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "felwithea_chr.txt",
+                      "size":  21,
+                      "sha256":  "6f4ce6ae0775db9fb8956079dc5535ceda2dee07d50d5d71728175a1e1d2a5c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ferubi_chr.txt",
+                      "size":  220,
+                      "sha256":  "994d5c1dc1563c4aeac5fe9fb9720de5636e8bd1ef45db8f3d536a7bb67444eb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fhalls_chr.txt",
+                      "size":  39,
+                      "sha256":  "03d105d28d362ec588f0fb84f2e372e01aacdd821067aa5fa93537ca6169fc34",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fieldofbone_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fieldofbone_chr.txt",
+                      "size":  69,
+                      "sha256":  "6beba48e060064c4257e3614c3f5eb9f32034dd3aeba2b7157a147e13706c4c5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "firiona_chr.txt",
+                      "size":  143,
+                      "sha256":  "8e72b046f6bb9aef08eb9f9bd8ea11e988f09c12428fa46c61b9b14eeb102936",
+                      "once":  false
+                  },
+                  {
+                      "path":  "foundation_assets.txt",
+                      "size":  13,
+                      "sha256":  "f3ce5b0f85c3a0c56923afa9ce6ef6e52033837dc23590d1824917b8af14c8c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "foundation_chr.txt",
+                      "size":  236,
+                      "sha256":  "afe5ead7724c91d918ccde85ed6d0840f6d642f666f4aeeac85ab32946f7cd85",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportacademy_chr.txt",
+                      "size":  52,
+                      "sha256":  "a72824552e3b1902de18af40757735a027402880fd1672a217b98eedcb480293",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportarena_chr.txt",
+                      "size":  257,
+                      "sha256":  "9b1aa04c4429970d6a3286954771ec1fdd3deb12c89fe525c51a7d4fef15e139",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportcityhall_chr.txt",
+                      "size":  199,
+                      "sha256":  "624cf5e4698343baf4c9b3f754420fd1fe24dbbaef60fa59714743af68be54a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeporteast_assets.txt",
+                      "size":  38,
+                      "sha256":  "59c2049cc9cb249b5909d3655210b26c9a7d634bebaaa03f03401ff1fd68089c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeporteast_chr.txt",
+                      "size":  134,
+                      "sha256":  "908a38e3b9afe3998ccb8737c0f1483017d18977231bb5c63f7c7ea9f51b153b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeporthall_chr.txt",
+                      "size":  43,
+                      "sha256":  "ddcdfa6b8b78385b51598cffd613fc543045798ba8063de69fd72a8222e1fe0e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportmilitia_chr.txt",
+                      "size":  61,
+                      "sha256":  "43d118c36c0501efcbfe2cdcbdd90dafc056be15c7ce56edc899ec7ac8d75d31",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportsewers_chr.txt",
+                      "size":  255,
+                      "sha256":  "f9cda9e031d8a008f5824de4dcded5050a9ff668e3db94e62011376f8290bf2e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeporttemple_chr.txt",
+                      "size":  43,
+                      "sha256":  "ddcdfa6b8b78385b51598cffd613fc543045798ba8063de69fd72a8222e1fe0e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeporttheater_chr.txt",
+                      "size":  108,
+                      "sha256":  "8e7818758b08965529fcce370979571d2ad48fc8ce5c86be4d7219f63feb049e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportwest_assets.txt",
+                      "size":  102,
+                      "sha256":  "8b5ccadcfd00a5f719a628fe4075479135a242a3f77ce205344ad2ea196433cf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freeportwest_chr.txt",
+                      "size":  291,
+                      "sha256":  "43e8f57c2e4c0714291cc639219015580d43e3f9acb5c4703dbe686963771c22",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freporte_chr.txt",
+                      "size":  122,
+                      "sha256":  "13f8a1f15080f9dce05777a465b9e2f4ceada21ee52a62275c4cdc86274997bc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freportn_assets.txt",
+                      "size":  14,
+                      "sha256":  "55a494e09b7dc8e1f541e3a0019d9e284eba5ade23e63704374c84832f4924ba",
+                      "once":  false
+                  },
+                  {
+                      "path":  "freportw_chr.txt",
+                      "size":  21,
+                      "sha256":  "d9665c8ac426137ac5340562d8649b4a6dd576aad345c131d22034746ed4eab7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "frontiermtns_chr.txt",
+                      "size":  120,
+                      "sha256":  "01298d452fe6cbf62152952ce0b2f1f9c166f8a7dd69332cc755a7f7b480af79",
+                      "once":  false
+                  },
+                  {
+                      "path":  "frostcrypt_assets.txt",
+                      "size":  113,
+                      "sha256":  "422398e1e5671aace046281bbc082c9ed86578103a3c07c15e9b19cd43d9dbb4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "frostcrypt_chr.txt",
+                      "size":  151,
+                      "sha256":  "dec116b812edef25b0c368ab36ef81388608948b56b27bfef1759bf34f577612",
+                      "once":  false
+                  },
+                  {
+                      "path":  "frozenshadow_assets.txt",
+                      "size":  29,
+                      "sha256":  "9565a0403f846c4a56449d6b109ad359018a257f35472a3929af3061c17a37b5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "frozenshadow_chr.txt",
+                      "size":  140,
+                      "sha256":  "267c6ccc7653f6e3c69fcb7781f2f50f9afdfbd2640c79ab2241d26ea13485d4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fungalforest_assets.txt",
+                      "size":  66,
+                      "sha256":  "4fa2d0f7820790a58c6ca6f5251ee431d517fabad7282b62341c8a0e7f8022d7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "fungalforest_chr.txt",
+                      "size":  191,
+                      "sha256":  "6a3f9319c3bd830e92a661bb7bcd96d1f902db65c2540d078eaba10670aa9061",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gfaydark_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gfaydark_chr.txt",
+                      "size":  61,
+                      "sha256":  "20ac33ecc8cb6585a4d3e662ed4bbb0463304b24a528ea7c3acf2fa6b4d26f87",
+                      "once":  false
+                  },
+                  {
+                      "path":  "greatdivide_chr.txt",
+                      "size":  37,
+                      "sha256":  "19f4db01a1dc4da6d15b1d33e6356e2edc06faac12b178ff785006985ccaf15b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "grelleth_assets.txt",
+                      "size":  27,
+                      "sha256":  "99dd68360fbe8358c86dacc40b4e783270a6f7dce2828717301da792405c7412",
+                      "once":  false
+                  },
+                  {
+                      "path":  "grelleth_chr.txt",
+                      "size":  164,
+                      "sha256":  "06ca1dc40cc9abe7cbb3f2f7cb1bfc0cdf48dfebe5b61f56ecadb4e3bff29a15",
+                      "once":  false
+                  },
+                  {
+                      "path":  "griegsend_chr.txt",
+                      "size":  21,
+                      "sha256":  "85695bce69803dff73f6530168de0bff9d18a3e879f643c603e49812fd33c40b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "grobb_chr.txt",
+                      "size":  85,
+                      "sha256":  "ce108b117cd489a60e3a75b8551984cc82761bd8c271748079c93907432845e1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "growthplane_chr.txt",
+                      "size":  21,
+                      "sha256":  "2160c28ab94d6964bbc2d1af12e7b3a9b58d0ec37d1d10ae675bba3762afe5a3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guardian_assets.txt",
+                      "size":  54,
+                      "sha256":  "0a3e1581f8444989583312b0f1f4c5bc37a76e000ba932fbcc59f4f522df0de1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guardian_chr.txt",
+                      "size":  166,
+                      "sha256":  "83049b18927b55aa95eeb744cfbd08efeb7d5fa4f982168a7d93b95014c6ff22",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guildhall_assets.txt",
+                      "size":  17,
+                      "sha256":  "53dae6abefa3f709fb134ae4cad516e532733fc17cb01b0be1c717cc88f64046",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guildhall3_assets.txt",
+                      "size":  22,
+                      "sha256":  "c3f776ddaf4b6930fec85f5a988fc0fed5bb050a80edacc266939affef3af680",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guildlobby_chr.txt",
+                      "size":  12,
+                      "sha256":  "91bc0e6fa4efa053aa78ba40e53cbb0fcc559d0933108b2186d2a08f8a8a9555",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guka_chr.txt",
+                      "size":  224,
+                      "sha256":  "8814ce96e310901b78e2f398bd6a5951e01c7524f32a0c010283d9e252066aba",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukb_chr.txt",
+                      "size":  215,
+                      "sha256":  "7dc6f2bcfba7ce197a45299879da70c3d23909ec751fceb28f2b99544fc30748",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukbottom_chr.txt",
+                      "size":  30,
+                      "sha256":  "eb8b15902080361e3708185773880e4707caed3f6711f594fb8881c8fcdaa45a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukc_chr.txt",
+                      "size":  231,
+                      "sha256":  "6fa0c48c6e91dfcf7cd9abd8da8281bed2758bc972d006b61243c199a59d23e8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukd_chr.txt",
+                      "size":  224,
+                      "sha256":  "8814ce96e310901b78e2f398bd6a5951e01c7524f32a0c010283d9e252066aba",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guke_chr.txt",
+                      "size":  224,
+                      "sha256":  "8814ce96e310901b78e2f398bd6a5951e01c7524f32a0c010283d9e252066aba",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukf_chr.txt",
+                      "size":  215,
+                      "sha256":  "7dc6f2bcfba7ce197a45299879da70c3d23909ec751fceb28f2b99544fc30748",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukg_chr.txt",
+                      "size":  262,
+                      "sha256":  "d042e2510d56436c2b1cf27c3f6d03171020334604d66df2a1a0633ab0eb4997",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gukh_chr.txt",
+                      "size":  224,
+                      "sha256":  "8814ce96e310901b78e2f398bd6a5951e01c7524f32a0c010283d9e252066aba",
+                      "once":  false
+                  },
+                  {
+                      "path":  "guktop_chr.txt",
+                      "size":  12,
+                      "sha256":  "c8798a6c422e15a38fec3ac03af542d9384acf909f54c1d6297cd076ae767689",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gunthak_chr.txt",
+                      "size":  292,
+                      "sha256":  "aa2635f22f76ed47dc31f9ec641c4bc08206e1f7000ca1b8b7a3e74e61a837d4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gyrospireb_chr.txt",
+                      "size":  94,
+                      "sha256":  "85b39cea86970bfb4fdb2f62f9ff76bef3f079ebab109f7e04bd9312b2cc1a09",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gyrospirez_assets.txt",
+                      "size":  15,
+                      "sha256":  "54e8c9bd82721b6cb73686b2abaf2168b6ae51ae15f11313a29e23bc9ced27cb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "gyrospirez_chr.txt",
+                      "size":  57,
+                      "sha256":  "81d73cc3cd7afefcccb09c2cc162f8a086de51d0873d24fa250f75b9dcf78438",
+                      "once":  false
+                  },
+                  {
+                      "path":  "halas_assets.txt",
+                      "size":  8,
+                      "sha256":  "5943824c8789d4fe4ad69f3dbc9b155e66bed1c9535d6500f35b8f5e2c6694f0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "halas_chr.txt",
+                      "size":  21,
+                      "sha256":  "6f4ce6ae0775db9fb8956079dc5535ceda2dee07d50d5d71728175a1e1d2a5c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "harbingers_chr.txt",
+                      "size":  84,
+                      "sha256":  "f9d10109abb0463c94ecc8d28fa2a2733ab85718c6c73f05b8788c42502b8fde",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hateplane_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hateplaneb_chr.txt",
+                      "size":  225,
+                      "sha256":  "6b81b1b1f55fe792dd3839a31a012745ba12ae0d6611001146d58f1e680454ca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hatesfury_chr.txt",
+                      "size":  191,
+                      "sha256":  "42010549ae798f00f6950b782202c13e7e98374807a2e33901eeee5e0cb4dca8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "highkeep_chr.txt",
+                      "size":  12,
+                      "sha256":  "7bb237420c83f5cc042d98128b24d42280e61ed8b9ad372b914f5060dcd0a1f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "highpasshold_chr.txt",
+                      "size":  88,
+                      "sha256":  "28cf93f3c39d96ab8bbc4314e119a973261528a1d0a16749a8bb1129f5b59960",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hillsofshade_assets.txt",
+                      "size":  13,
+                      "sha256":  "f3ce5b0f85c3a0c56923afa9ce6ef6e52033837dc23590d1824917b8af14c8c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hillsofshade_chr.txt",
+                      "size":  296,
+                      "sha256":  "3028c32a4824e6ccd7f045020bafa992e11abf40369d04818405e7186075bda1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hohonora_chr.txt",
+                      "size":  10,
+                      "sha256":  "611b51509185bf43191a00d8c673d27e863554db4d84c49d3e5c58533ec47264",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hole_assets.txt",
+                      "size":  15,
+                      "sha256":  "8341ed39206805e699c606ecef8147f0f64d88ef488b72d1fdcb882977b4696c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hole_chr.txt",
+                      "size":  48,
+                      "sha256":  "f094b394f3e1bc06add4b6161eac119e0f3b2c139ea87e8e2c618ae9839a7ddf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "hollowshade_chr.txt",
+                      "size":  12,
+                      "sha256":  "4e3aaf80c111392a604a57d9285dc0462194b1da06894a94990fabb01616112a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "housegarden_chr.txt",
+                      "size":  231,
+                      "sha256":  "a6178b9056f259dce1bed5f990263c9bf409ddd35cca069fc56f92e07ac1507b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "iceclad_assets.txt",
+                      "size":  13,
+                      "sha256":  "e52ff28bc340feb25afee0573a907900ff4613bb8779a96d30662045c7a761fc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "iceclad_chr.txt",
+                      "size":  162,
+                      "sha256":  "19cf390eae7f5801eb02f2b9921b0d1834e35f53894bc986bff5a6b4f796b6b3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "icefall_assets.txt",
+                      "size":  27,
+                      "sha256":  "5fd80c5bfee0236123bdc02d3a48f3028496dd2604799c0dee4073bc93f73953",
+                      "once":  false
+                  },
+                  {
+                      "path":  "icefall_chr.txt",
+                      "size":  153,
+                      "sha256":  "d663738d1a400f37797ef4e24c9c7d3c48d963514d0c371130e5d7f51f201864",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ikkinz_chr.txt",
+                      "size":  251,
+                      "sha256":  "524be6ce86d205d2f1ae76b614d984a47a425adea92b9ee1d87fb7f3c80510d7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "illsalin_chr.txt",
+                      "size":  112,
+                      "sha256":  "28f448c0abf9a581b7214f84236731cd7b8634529926f8aec5d5a007be21a898",
+                      "once":  false
+                  },
+                  {
+                      "path":  "illsalina_chr.txt",
+                      "size":  30,
+                      "sha256":  "b780382de7e2fb3858e98e8cbf98711bf273a4e2b70dd2f5cf2820fb335a2fb9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "illsalinb_chr.txt",
+                      "size":  66,
+                      "sha256":  "98d7a8b67c6b43bb78363be947f7cf05fccf1e22b816ffc2d9e64d30cb061845",
+                      "once":  false
+                  },
+                  {
+                      "path":  "illsalinc_chr.txt",
+                      "size":  75,
+                      "sha256":  "33e7a4cd93e66ec50febe88c34a4ad3d4cb91c3eb85078f01040540276e2c481",
+                      "once":  false
+                  },
+                  {
+                      "path":  "inktuta_chr.txt",
+                      "size":  143,
+                      "sha256":  "abdee8e9276dff2e9055cea2177955a05f03e5924a81cb282e509856178c12b6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "innothule_chr.txt",
+                      "size":  64,
+                      "sha256":  "b1df04fa42328b947f45e77130dfd303b1b7dc8683747cf7f0cf9c076f34e0b7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "innothuleb_assets.txt",
+                      "size":  14,
+                      "sha256":  "0ac3e2c3e9f42f4f29e60eb4bae362a651ffb1088e883f9cabea6b2e48b931bb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "innothuleb_chr.txt",
+                      "size":  92,
+                      "sha256":  "c80e6183577fbb37604b2d10192a2c507684ee1a35d3344ca3d113e3fb11bfa9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "jaggedpine_assets.txt",
+                      "size":  16,
+                      "sha256":  "13387eb3d3b11ec7b9abbe5c28b17721623d5e55a2c43cccafb66791855b95f0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "jaggedpine_chr.txt",
+                      "size":  160,
+                      "sha256":  "81285dd9cf14abbac4bc25bf9c5223743d4d99f962df580f4f33d0eccc349b5c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "jardelshook_chr.txt",
+                      "size":  444,
+                      "sha256":  "521735f144b43c1a466d7207eda92c43e52d6434cc943593b179cb605c5a9969",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kael_chr.txt",
+                      "size":  21,
+                      "sha256":  "704ea59007a2d3c391d8d1c204163f3be261849872cf483e9f3fdcf913c0f395",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kaelshard_assets.txt",
+                      "size":  105,
+                      "sha256":  "9351ee94c4082a41c3a18b56a61f95d9abe94938c07e44f8a4f122efd6579719",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kaelshard_chr.txt",
+                      "size":  138,
+                      "sha256":  "36f49adc74a14a8458df23126601dfe6be6e2ef03c46ae26c758b6b6a812a8e8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kaesora_chr.txt",
+                      "size":  263,
+                      "sha256":  "85f652e8f72546b049ef03e4a3b80fab3ba278279cd82e70f7a8e4d22581fb9e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kaladima_chr.txt",
+                      "size":  21,
+                      "sha256":  "6f4ce6ae0775db9fb8956079dc5535ceda2dee07d50d5d71728175a1e1d2a5c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kaladimb_chr.txt",
+                      "size":  21,
+                      "sha256":  "01fa4c7ec37b8850fbf734698a3e11a1d450f7e7be58a868e421e075291cbdd9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "karnor_chr.txt",
+                      "size":  12,
+                      "sha256":  "fef7232e20c7e1eb836bcc0d303badbfd39307dfad3f1d25d399c7f378a007b0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "katta_assets.txt",
+                      "size":  232,
+                      "sha256":  "443556967cb587d0b714860fe3a8f2cbd592806153599984e88ca57306b4b159",
+                      "once":  false
+                  },
+                  {
+                      "path":  "katta_chr.txt",
+                      "size":  59,
+                      "sha256":  "12fa5a5a89b299ac058ac9ae6436d3364141f1ee8407bad3b6578aaabb773875",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kattacastrum_chr.txt",
+                      "size":  84,
+                      "sha256":  "9157cc526bc28a221a455170bc948e79ca41ad804282681a66cdb5127f838a72",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kedge_chr.txt",
+                      "size":  21,
+                      "sha256":  "85695bce69803dff73f6530168de0bff9d18a3e879f643c603e49812fd33c40b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kerraridge_chr.txt",
+                      "size":  21,
+                      "sha256":  "1ddc8a80cf7a2eb7c358850316658b9c6e816798e60c5a5b563d657183f0aed2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kithicor_chr.txt",
+                      "size":  299,
+                      "sha256":  "858e0771597e177479ddd6d622bcac2d9318944c172f6666bf7efbd5b9cf479c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "kodtaz_chr.txt",
+                      "size":  260,
+                      "sha256":  "6b8544c8b7d7c695c83fb2b9fe642466f6696bf136185f7e727e41ecf406d7a3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "korascian_assets.txt",
+                      "size":  15,
+                      "sha256":  "54e8c9bd82721b6cb73686b2abaf2168b6ae51ae15f11313a29e23bc9ced27cb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "korascian_chr.txt",
+                      "size":  259,
+                      "sha256":  "a61c8986ea825856cbd63b0227db1e991b4eec8565682719eab6f63f9e45f8af",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lakeofillomen_chr.txt",
+                      "size":  254,
+                      "sha256":  "9cffce81a9299a6449191670b13fa7bc91c92faa4953029d9de82233cdf46301",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lakerathe_chr.txt",
+                      "size":  34,
+                      "sha256":  "3a2e09c1a3257f104a05fef07529913853e97befdc1f046f7ccf18cfdfed3f8d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lavastorm_chr.txt",
+                      "size":  156,
+                      "sha256":  "a0dd44c1487985d265bceca0c5484e0dfda50410fd934b2e79bdf26f6adfe0f4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "letalis_chr.txt",
+                      "size":  77,
+                      "sha256":  "a093afe5c7f312303a33fb0c228bf4c133a3ca379a6de23e51151f816d1e46c0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lfaydark_chr.txt",
+                      "size":  43,
+                      "sha256":  "fe4ce19272c42b349b1194da7f79ade32644096ad33fbb8c76fa99c2b137fbf7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lichencreep_assets.txt",
+                      "size":  29,
+                      "sha256":  "1625e31c544e5c70eb81185d6c464deaafaf71cb245c0f023c38e5d93833b662",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lichencreep_chr.txt",
+                      "size":  121,
+                      "sha256":  "48a5c17833d9dbb61fc7193b8cfad5851b590db22eed4948c507ab51350ec627",
+                      "once":  false
+                  },
+                  {
+                      "path":  "lopingplains_chr.txt",
+                      "size":  238,
+                      "sha256":  "f1b4cc1f4f8a5b684abefa6a4d6df8ff6e48ffede9d028dfe025db9a002f1b94",
+                      "once":  false
+                  },
+                  {
+                      "path":  "maiden_chr.txt",
+                      "size":  25,
+                      "sha256":  "22cc9628142afb6c43370e908cb1e4b430e4d85a39b095848d85e9cd4ceb9dc6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "maidensgrave_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "maidensgrave_chr.txt",
+                      "size":  43,
+                      "sha256":  "13f4082e822bcf52164a4c4c69a1fb2b5b10e73895d0774a74548cc21ad31847",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mansion_assets.txt",
+                      "size":  55,
+                      "sha256":  "5f4441f088727d6bccd272b23b2a191f047b774b189ac25eaa1f52841de33bf9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mansion_chr.txt",
+                      "size":  170,
+                      "sha256":  "43fe6f8161b0bd73aa148e6bb2675a1fa3e215127c9edd2426f3c1dbf53fbf5a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mechanotus_assets.txt",
+                      "size":  44,
+                      "sha256":  "dee4f50fced6393db65900199fd633c9a214e51f124b69b9ec742fe8657f76f5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mechanotus_chr.txt",
+                      "size":  251,
+                      "sha256":  "724c4dbab61dffc1ddee70cea75991a821bcc62d9bcb6817268b327eaf84cb1d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mesa_assets.txt",
+                      "size":  84,
+                      "sha256":  "4161c41e58594a8a7d25ca5d83fa9ab8760d2c4748bcff5c785981dbf2d00a2b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mesa_chr.txt",
+                      "size":  305,
+                      "sha256":  "f494426201888bc4bb68d55c393d7e82339a4b2bcba066e3f30a9efd2d874db7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mira_chr.txt",
+                      "size":  270,
+                      "sha256":  "7502c9184ffa3c312d52d3c549a0eebaf7984ef839d6f6b4b523b43c1f30b387",
+                      "once":  false
+                  },
+                  {
+                      "path":  "miragulmare_chr.txt",
+                      "size":  190,
+                      "sha256":  "33aded5ec321197a34f111f4c25a28a2c503a8241bffa91444202cad2d75b8ea",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirb_chr.txt",
+                      "size":  275,
+                      "sha256":  "7f1cb1fe7114ffbe8328cf880a387fcaaa45bbc56bea262aa2f5f7039e73ed6c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirc_chr.txt",
+                      "size":  270,
+                      "sha256":  "7502c9184ffa3c312d52d3c549a0eebaf7984ef839d6f6b4b523b43c1f30b387",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mird_chr.txt",
+                      "size":  270,
+                      "sha256":  "7502c9184ffa3c312d52d3c549a0eebaf7984ef839d6f6b4b523b43c1f30b387",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mire_chr.txt",
+                      "size":  270,
+                      "sha256":  "7502c9184ffa3c312d52d3c549a0eebaf7984ef839d6f6b4b523b43c1f30b387",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirf_chr.txt",
+                      "size":  270,
+                      "sha256":  "7502c9184ffa3c312d52d3c549a0eebaf7984ef839d6f6b4b523b43c1f30b387",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirg_chr.txt",
+                      "size":  279,
+                      "sha256":  "2cc09a93705cf6c4d27504a49472e74338cfb0022c1c78a1853a8dce86da4437",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirh_chr.txt",
+                      "size":  279,
+                      "sha256":  "2cc09a93705cf6c4d27504a49472e74338cfb0022c1c78a1853a8dce86da4437",
+                      "once":  false
+                  },
+                  {
+                      "path":  "miri_chr.txt",
+                      "size":  279,
+                      "sha256":  "2cc09a93705cf6c4d27504a49472e74338cfb0022c1c78a1853a8dce86da4437",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mirj_chr.txt",
+                      "size":  279,
+                      "sha256":  "2cc09a93705cf6c4d27504a49472e74338cfb0022c1c78a1853a8dce86da4437",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mischiefplane_chr.txt",
+                      "size":  140,
+                      "sha256":  "e23dbeb76c5c00feed9ea0184428ddfa3a86d91d52e87d5a85672dbce9c93ca1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mistmoore_chr.txt",
+                      "size":  174,
+                      "sha256":  "2deae253c4ce2fe8d906da3a4eb8187bd6498dc486e726bd6647e425f7419185",
+                      "once":  false
+                  },
+                  {
+                      "path":  "misty_chr.txt",
+                      "size":  57,
+                      "sha256":  "d303d041ebb829200561b8935c1e3860e21d7e9b3c04c6dce2f44377c4656a79",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mistythicket_assets.txt",
+                      "size":  12,
+                      "sha256":  "39bd9cf9618b38a0401c30b4c235fe6c6fb60bae91e803f84683043614f894c7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mistythicket_chr.txt",
+                      "size":  136,
+                      "sha256":  "aeb3f477b104a060d45ab3de94c4e44d1e289780817e436d40132162e7c64753",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmca_chr.txt",
+                      "size":  218,
+                      "sha256":  "99a4f61cf0330c3cd45b351a1f6c2c86f3a13d151a0b26d1f500e52e98711479",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcb_chr.txt",
+                      "size":  218,
+                      "sha256":  "99a4f61cf0330c3cd45b351a1f6c2c86f3a13d151a0b26d1f500e52e98711479",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcc_chr.txt",
+                      "size":  200,
+                      "sha256":  "3145e49b80f55bd25958108702167277e83abf489c201ebb41f228d0fbfea80f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcd_chr.txt",
+                      "size":  209,
+                      "sha256":  "06934f2f6e8bff87f92d42337e1ea918c1ed4e98fb863675f1fb94215d88c7e0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmce_chr.txt",
+                      "size":  200,
+                      "sha256":  "3145e49b80f55bd25958108702167277e83abf489c201ebb41f228d0fbfea80f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcf_chr.txt",
+                      "size":  200,
+                      "sha256":  "3145e49b80f55bd25958108702167277e83abf489c201ebb41f228d0fbfea80f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcg_chr.txt",
+                      "size":  196,
+                      "sha256":  "9f26ca76a451e7a69d4cc06e1af1224b8363f28de31ac998676c5e8500b3801a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmch_chr.txt",
+                      "size":  196,
+                      "sha256":  "9f26ca76a451e7a69d4cc06e1af1224b8363f28de31ac998676c5e8500b3801a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmci_chr.txt",
+                      "size":  200,
+                      "sha256":  "f1a58b74435f7a72d37b43aa7dba7b9507fe1796a9e8e834ece691ae5320088f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mmcj_chr.txt",
+                      "size":  187,
+                      "sha256":  "96cf86fcd519e83e4d99e55aaa30efd51f1fec6512125fea2632a4806d31cc98",
+                      "once":  false
+                  },
+                  {
+                      "path":  "monkeyrock_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "monkeyrock_chr.txt",
+                      "size":  43,
+                      "sha256":  "b405d149447dd8285d9b86c29bc5c1d018586f5c266779991e66a3c01f186bdf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "moors_assets.txt",
+                      "size":  72,
+                      "sha256":  "5c74158920c1a509322d5a5f13c028be65f0f77b69f6e08922a2362dbe101551",
+                      "once":  false
+                  },
+                  {
+                      "path":  "moors_chr.txt",
+                      "size":  302,
+                      "sha256":  "34278f365f4b88ad9eef9b30f8f19803c256fe396476e0d9785c62d257284526",
+                      "once":  false
+                  },
+                  {
+                      "path":  "morellcastle_chr.txt",
+                      "size":  249,
+                      "sha256":  "3b59d8452e6db92517df725176f38409d744073e6e86f170b291a7efcd82131d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "mseru_chr.txt",
+                      "size":  68,
+                      "sha256":  "4e472b4b5ca320c60c94766e47c0743f1cb490df0d8ed4a667f3c43ccaa3ca5c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nadox_chr.txt",
+                      "size":  392,
+                      "sha256":  "b58889a2fff748100422c65080caf4cfb8a7e578dbd89158d4b45358d13532b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "najena_chr.txt",
+                      "size":  12,
+                      "sha256":  "c8798a6c422e15a38fec3ac03af542d9384acf909f54c1d6297cd076ae767689",
+                      "once":  false
+                  },
+                  {
+                      "path":  "natimbi_chr.txt",
+                      "size":  269,
+                      "sha256":  "c0086e1a98a6a04c6dbd1ef44ab585f75470a52dd8b62823ae1a00acc2eed6a8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "necropolis_assets.txt",
+                      "size":  27,
+                      "sha256":  "115b2a96aef76ea9ef9afe4610dc37f1a627695fb8d8b28ce83407918c8cc500",
+                      "once":  false
+                  },
+                  {
+                      "path":  "necropolis_chr.txt",
+                      "size":  74,
+                      "sha256":  "5a2ca290d960de767b03b54d180ae2f6b33de02d710fd189fd6c5ed375057b35",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nedaria_chr.txt",
+                      "size":  129,
+                      "sha256":  "b2b7c29c1ede91d7a70f80939f375811e65bf39a0407048cf85d0beeb11b574c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "neighborhood_assets.txt",
+                      "size":  202,
+                      "sha256":  "e184d50ea86b20015fcbed9f949493763e4caa9c82b9be1a424e1cabd7fa96e2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "neighborhood_chr.txt",
+                      "size":  21,
+                      "sha256":  "a50dfea714cad34cb5a1543a1c22b7082945578da441a3a1bb6dc326bebeb2d6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nektulos_assets.txt",
+                      "size":  43,
+                      "sha256":  "e9f4b5164e0eeda72d49450b3bad88bdc8c9a025a83f43d74cf60129d42585a2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nektulos_chr.txt",
+                      "size":  410,
+                      "sha256":  "aaf229203dcb9e00f1545caa063e380d8ebbd72abbea9fd075e4ae552e0686f0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nektulosa_chr.txt",
+                      "size":  177,
+                      "sha256":  "4cf4bcfe8daa4cb1a401e6c208a4bd173a879c0262cb980d3c798453ad1bfa1b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "neriaka_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "neriakb_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "neriakc_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "northkarana_chr.txt",
+                      "size":  47,
+                      "sha256":  "23f9a156151e3d957a636d2c3e252dc79dae7da2285acf1beffab2f1e4066e27",
+                      "once":  false
+                  },
+                  {
+                      "path":  "northro_assets.txt",
+                      "size":  33,
+                      "sha256":  "c2530a98ae5a534f9ff6a3beb896e84a15fd3c0441b5e8bc038ca05af9bd6e33",
+                      "once":  false
+                  },
+                  {
+                      "path":  "northro_chr.txt",
+                      "size":  312,
+                      "sha256":  "1d1339a30d94fa31d67211c5f5a8e53e43205494fa0715fb7ae24cd33153f45b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nro_assets.txt",
+                      "size":  13,
+                      "sha256":  "c986e64f23db302aa09864f0e88dd515ec6e1318ec42c0752ca59b288765bb83",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nro_chr.txt",
+                      "size":  90,
+                      "sha256":  "4cd1de5e19a501a5df61ee1a0070782add33724c1ab89df8d114049f27893516",
+                      "once":  false
+                  },
+                  {
+                      "path":  "nurga_chr.txt",
+                      "size":  35,
+                      "sha256":  "b966aaf3315643202098f13736bb25ab2ed4e581fef15e19b243daabcc442b58",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oceangreenhills_assets.txt",
+                      "size":  59,
+                      "sha256":  "8db614fc4e1f79b8874663c746e12e7fdbbab42c560e2c7e194828b93ceb2c1d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oceangreenhills_chr.txt",
+                      "size":  247,
+                      "sha256":  "9c8087b10603a7d426fb478445ec3b29912f5f6adfc33983c79193c17e177a0a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oceangreenvillage_assets.txt",
+                      "size":  59,
+                      "sha256":  "493c6fc30780766be7036e9a00b7def10236c0a96f022f79dc6a9a0469d56d83",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oceangreenvillage_chr.txt",
+                      "size":  233,
+                      "sha256":  "6211d4bc293c36256f897ec757e284b8a179b6b0f91e7d4d9dce84679ce24b38",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oceanoftears_chr.txt",
+                      "size":  196,
+                      "sha256":  "0413fded592403ab5fbca56e97ee58bba651830c1ac28dd115b6d804590f105c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oggok_chr.txt",
+                      "size":  12,
+                      "sha256":  "40096844c958ff5055419961bfc44b71d723aa9e38c19e3af494e4b7892ea008",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldblackburrow_chr.txt",
+                      "size":  65,
+                      "sha256":  "1b03765d78cbba189161b3b3ff972a83af4e8154ead6545bdc4c81955058f613",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldbloodfield_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldbloodfield_chr.txt",
+                      "size":  145,
+                      "sha256":  "3a4e3b51798cd12a3b9fc938e70e659f219f4fb7539cce2d3217606c34ebabb0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldcommons_chr.txt",
+                      "size":  362,
+                      "sha256":  "8769a44abe0be26f456f1bfbbfa1a4eb7180d822dcfe52f34a8f3eb92f5d8274",
+                      "once":  false
+                  },
+                  {
+                      "path":  "olddranik_assets.txt",
+                      "size":  0,
+                      "sha256":  "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+                      "once":  false
+                  },
+                  {
+                      "path":  "olddranik_chr.txt",
+                      "size":  118,
+                      "sha256":  "663fb6c80d8167ff3f5c7ff9e05ee05f7a1116618be1520cc07f67a308f19631",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldfieldofbone_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldfieldofbone_chr.txt",
+                      "size":  174,
+                      "sha256":  "8693c064f39624ef5e873b620dc9d71e7b774334e32f61e989c283fbf7215674",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldfieldofboneb_assets.txt",
+                      "size":  28,
+                      "sha256":  "98a23d3163e2836b62a7ca8899a54dae7a7a03a4753e0b82eca7d3afb8576cce",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldfieldofboneb_chr.txt",
+                      "size":  165,
+                      "sha256":  "699746e22d7cef7c319717527c1a624e5f46f1dae904a644f9869d0e851cec65",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldkaesoraa_chr.txt",
+                      "size":  65,
+                      "sha256":  "ab494e0b041e0e8d88eba2edb61b15578cb33e79a7f2c194df60133dd4b6a145",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldkaesorab_chr.txt",
+                      "size":  65,
+                      "sha256":  "ca1f64db2f0472e1d22279580e3fce1ace55970a0792b7b78367d67e7eb0f09d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldkithicor_assets.txt",
+                      "size":  40,
+                      "sha256":  "7e9c4f34b4c1d875911149302c0335dd3705fcca75b78c6dcc6c9c8c532f41c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldkithicor_chr.txt",
+                      "size":  429,
+                      "sha256":  "cec09f7f792047ee8da7af1be76dfd6cafab560add6b98d7a18d8a12caf4aeab",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oldkurn_chr.txt",
+                      "size":  119,
+                      "sha256":  "5504d59f420ce84dc1086098db85ff766a3cdb6d05015cd06581662c46c31652",
+                      "once":  false
+                  },
+                  {
+                      "path":  "oot_chr.txt",
+                      "size":  37,
+                      "sha256":  "dd80cff5d2f71e7386f5fd2651b8bd764c5fce868996967c1fdb699065d6ec56",
+                      "once":  false
+                  },
+                  {
+                      "path":  "overthere_chr.txt",
+                      "size":  184,
+                      "sha256":  "0f9bcad620f669d1292d260734f5e44b6ad0aa6bdcfcf06dc601e04b7170361f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "paineel_chr.txt",
+                      "size":  88,
+                      "sha256":  "d2d10e40ff291764bd9f707ef1d0bffcb726a03fdfb2114d8f86dd154fda7e8f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "paludal_chr.txt",
+                      "size":  12,
+                      "sha256":  "d2b79f16ed3dc4e44e6bc2e82290de97c8486c5088239b42ddac1fb0e6423c96",
+                      "once":  false
+                  },
+                  {
+                      "path":  "paw_chr.txt",
+                      "size":  86,
+                      "sha256":  "6ebd3d842d10e82a2fe04d3bd23036eab7c8df51546da9a76ad334c96e7d7e1e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pellucid_assets.txt",
+                      "size":  76,
+                      "sha256":  "fa1a3d57306c4ea73fb8c7fc4d4a7ba66a327242fae72ddff08e68c7fdfd29ea",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pellucid_chr.txt",
+                      "size":  130,
+                      "sha256":  "85d6485f6e02f26334e767977a26f60672716727aaadac5ebb61d6ea986f663e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "permafrost_assets.txt",
+                      "size":  14,
+                      "sha256":  "1570d297a3ef86d867430862b50b0ad4f04d3229d09ebab4eb4885c40836466b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "permafrost_chr.txt",
+                      "size":  168,
+                      "sha256":  "10f560819bb6131f1c1d6f9bb0b0be4e85b8be685290d3c772cf5cbafd0bbea8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior1a1_assets.txt",
+                      "size":  13,
+                      "sha256":  "e4b756e5c55af28f0906f15ebf13e6f4d9df30c1c512064ef562279dc6fa991e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior1a1_chr.txt",
+                      "size":  10,
+                      "sha256":  "b80cb39811afce72de0e1bbcb7e1d08cb7b2ccb357be66b95954685de53f38d4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior1a2_assets.txt",
+                      "size":  32,
+                      "sha256":  "6df92aefd148c194768f9918c98eb892e883b3a4db7df56eda28e368cad89312",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior1a3_assets.txt",
+                      "size":  32,
+                      "sha256":  "6df92aefd148c194768f9918c98eb892e883b3a4db7df56eda28e368cad89312",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior3a1_assets.txt",
+                      "size":  13,
+                      "sha256":  "e4b756e5c55af28f0906f15ebf13e6f4d9df30c1c512064ef562279dc6fa991e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior3a2_assets.txt",
+                      "size":  32,
+                      "sha256":  "6df92aefd148c194768f9918c98eb892e883b3a4db7df56eda28e368cad89312",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phinterior3a3_assets.txt",
+                      "size":  32,
+                      "sha256":  "6df92aefd148c194768f9918c98eb892e883b3a4db7df56eda28e368cad89312",
+                      "once":  false
+                  },
+                  {
+                      "path":  "phylactery_chr.txt",
+                      "size":  93,
+                      "sha256":  "254965bf177785e644120504a3dce32b82620856142c3fffb6d14e03193267d7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pillarsalra_assets.txt",
+                      "size":  20,
+                      "sha256":  "d806e12f61f2a98b1e964c5a74e436f8048567d03632ab42dd3cc6d3a71bde7d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pillarsalra_chr.txt",
+                      "size":  218,
+                      "sha256":  "1c56d9e9281070cb27155b1181cb8a85f1b13868c0365d066148c12a520675b2",
+                      "once":  false
+                  },
+                  {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
                       "sha256":  "8f54e4ff30eb36eca4663f3ec6399729194733a2157f2d3213b9808e17167f80",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poair_chr.txt",
+                      "size":  12,
+                      "sha256":  "fef7232e20c7e1eb836bcc0d303badbfd39307dfad3f1d25d399c7f378a007b0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "podisease_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poearthb_chr.txt",
+                      "size":  12,
+                      "sha256":  "fef7232e20c7e1eb836bcc0d303badbfd39307dfad3f1d25d399c7f378a007b0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pofire_chr.txt",
+                      "size":  12,
+                      "sha256":  "fef7232e20c7e1eb836bcc0d303badbfd39307dfad3f1d25d399c7f378a007b0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poinnovation_chr.txt",
+                      "size":  39,
+                      "sha256":  "86e332bce5b6639e78af6508bbac60dd893069509f3453c2f30911793d40858a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "pojustice_chr.txt",
+                      "size":  66,
+                      "sha256":  "54f4678d2bebdc3f4d42237fd110a9a2aa24f5f45d55e5dec9a82bbea54d470e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poknowledge_assets.txt",
+                      "size":  87,
+                      "sha256":  "57e92572c42e297bb57bfee7337643bead9124c9b07e28f03db5ad677f8a8e0a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poknowledge_chr.txt",
+                      "size":  201,
+                      "sha256":  "0ecec73c575b6d959f2d23655364430ba8f3b15530ba9d52661f92d80e0e7101",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ponightmare_chr.txt",
+                      "size":  21,
+                      "sha256":  "0f869f58d9940a06872b166f5833420f25af199faa30abd1e3d07323b4e068e9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poshadow_assets.txt",
+                      "size":  45,
+                      "sha256":  "8a4d667ea277ca5dfe4310de0022085096b4445a44d6b21e37248104137b44cf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "poshadow_chr.txt",
+                      "size":  263,
+                      "sha256":  "677ba683d51ff06456b0f92744aab7e825c9ba1564f0f5471580818c342eddb4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "postorms_chr.txt",
+                      "size":  30,
+                      "sha256":  "deb3679b90c156788f5ff038c22bc9199be15e3e896b2e643574fcf7bd4843eb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potactics_chr.txt",
+                      "size":  38,
+                      "sha256":  "77d8c2c70ec3e99593f7e0e94701b1bf48364940ec9d002ccbf0cc1df8090e71",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potimea_assets.txt",
+                      "size":  27,
+                      "sha256":  "96dd320a463813b212483df1067ae8228c8ad2a2c670e0d8dc15679e98edbf7e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potimea_chr.txt",
+                      "size":  427,
+                      "sha256":  "5b6ea317a9f39c869f3ded209515c30ba76acfe9289f7b1fce532b3198ced38a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potimeb_chr.txt",
+                      "size":  21,
+                      "sha256":  "e295fb4506776c2bc7c60826dd5fad6a2f0e818211ad1af0e7a98093b3d249c9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potorment_chr.txt",
+                      "size":  25,
+                      "sha256":  "cc7752f71701434a682d527b14d644d0c924fc65c007cfd37604c2e239f9a0f0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potranquility_assets.txt",
+                      "size":  44,
+                      "sha256":  "5204178fb59cf4e011a5c3cf518710440c7484c5fa1147c26d3eebf09f84e239",
+                      "once":  false
+                  },
+                  {
+                      "path":  "potranquility_chr.txt",
+                      "size":  12,
+                      "sha256":  "c74221cebb287cbbd79e90e421ea44a7cd8e4a091ea9ca877df14d948732ab12",
+                      "once":  false
+                  },
+                  {
+                      "path":  "povalor_chr.txt",
+                      "size":  10,
+                      "sha256":  "611b51509185bf43191a00d8c673d27e863554db4d84c49d3e5c58533ec47264",
+                      "once":  false
+                  },
+                  {
+                      "path":  "powater_chr.txt",
+                      "size":  12,
+                      "sha256":  "fef7232e20c7e1eb836bcc0d303badbfd39307dfad3f1d25d399c7f378a007b0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "precipiceofwar_chr.txt",
+                      "size":  180,
+                      "sha256":  "c09a179cf00b75ba71a9fd624bebb067f223c5bfa2063504e807ac425e66d5b5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "provinggrounds_chr.txt",
+                      "size":  154,
+                      "sha256":  "5433432116f099668349d4583f90976e80534ac7283abe7bb2739bff3a66523d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qcat_chr.txt",
+                      "size":  39,
+                      "sha256":  "7d95a2f392cbb8ed904a002253326d967bc91dd5399412344caf4d3da9c9c9df",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qey2hh1_chr.txt",
+                      "size":  52,
+                      "sha256":  "feeb80a945ed31664ad07748a39508ef029cabf9651ba001907777ec517e19ee",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qeynos_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qeynos_chr.txt",
+                      "size":  30,
+                      "sha256":  "0c2b259d494682380a301c5f1e8cb7d19b0eda27f47a3904823c72a8f0a251e5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qeynos2_chr.txt",
+                      "size":  61,
+                      "sha256":  "8bc18a2df5dc7ed377d48c63f2987750d2b0952c57d7d1e2897307c38c67869d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qeytoqrg_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qeytoqrg_chr.txt",
+                      "size":  83,
+                      "sha256":  "3d5bec202c5c4090f06d6f3cd45ad1c50f130c4d684e778188795649872c49ae",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qinimi_chr.txt",
+                      "size":  210,
+                      "sha256":  "65c4f0fc0a611447f2ce71f3aa5cc2bb4456c3b9af0dc4da5598bfbcd2d3c328",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qrg_assets.txt",
+                      "size":  24,
+                      "sha256":  "4884a37ab02ba077b9b69a36fa6992b14e01729c8edbbdfc1504c4c4a09638c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qrg_chr.txt",
+                      "size":  12,
+                      "sha256":  "8b1fc024722fec43d0129585844189db6352f35cdf8eef7dd89d90d5f7e6dd3c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "qvic_chr.txt",
+                      "size":  212,
+                      "sha256":  "0cb30df7cb969d40d6e3c9d171bb4d5119982431d5a22b5fc4e201f2dfe28235",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rage_assets.txt",
+                      "size":  185,
+                      "sha256":  "75745b826714341b80798865417e6165fb3a6f4d5835fcd40ef88e8914dc0143",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rage_chr.txt",
+                      "size":  88,
+                      "sha256":  "614a08ac34d8eece1c064197ea1e1d534d5ce251099d68f6a67816e94603b468",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ragea_chr.txt",
+                      "size":  83,
+                      "sha256":  "859fa16487e280411133efb303eda7ca14e377b5b7b8d7eb89b57c4daf040eae",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rathechamber_assets.txt",
+                      "size":  58,
+                      "sha256":  "0dd5bab3730f264069d2f4c015fd0089bc736e2cd0babfeb2965dd938945ef53",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rathechamber_chr.txt",
+                      "size":  186,
+                      "sha256":  "5884e5beddc24f86d5f46e46dd67379dfc9d1ca1c6c0018852b38cf9e42ffdc9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rathemtn_assets.txt",
+                      "size":  31,
+                      "sha256":  "2f8ce511fbd9e7a80ba97f5872d045ec92624d962ea7f499eca336cf49503f43",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rathemtn_chr.txt",
+                      "size":  248,
+                      "sha256":  "6813c55e03a3f065f8a85a000b4d279fbc0cc96b92fb9fe15965c5c8b305b1cc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "redfeather_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "redfeather_chr.txt",
+                      "size":  34,
+                      "sha256":  "bfc974a301485c6ea27825cc3108381c1c7da4833361e5de004251da056536af",
+                      "once":  false
+                  },
+                  {
+                      "path":  "relic_chr.txt",
+                      "size":  151,
+                      "sha256":  "c9dabe743c8f06a7d0ce21342ab1a47601d8e064b7e88484a3e1b6fbba00a9e1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "Resources/GlobalLoad.txt",
+                      "size":  2142,
+                      "sha256":  "cfbf7eeb00c69abf2c22efb3da7f9cd3bee5bcdd1f457bf9876375c994fd8c48",
+                      "once":  false
+                  },
+                  {
+                      "path":  "Resources/GlobalLoad_chr.txt",
+                      "size":  173,
+                      "sha256":  "0b0ca125859b4737b04f0d7ad4b5a885fea315fbc2b7fee6bb18da79bf4d3a69",
+                      "once":  false
+                  },
+                  {
+                      "path":  "Resources/moddat.ini",
+                      "size":  4818,
+                      "sha256":  "aa9c7b337de23630f2ee78d442c619453efe6b500b01616d9a561474c6561ec8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "Resources/npct.ini",
+                      "size":  1343,
+                      "sha256":  "bf743a6f7068f42a2637ce6b82dd69ec9ea62be78fc4a2fbb4b8ed22bc388034",
+                      "once":  false
+                  },
+                  {
+                      "path":  "resplendent_assets.txt",
+                      "size":  27,
+                      "sha256":  "99dd68360fbe8358c86dacc40b4e783270a6f7dce2828717301da792405c7412",
+                      "once":  false
+                  },
+                  {
+                      "path":  "resplendent_chr.txt",
+                      "size":  92,
+                      "sha256":  "c6df7a07716507cba91d65bb1ef5a0d5df89e104c685a28b96b944d188e12d8f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "riftseekers_chr.txt",
+                      "size":  138,
+                      "sha256":  "8072850e7f49a6a1c7c4f8851e752c4d2c76a0f0250025be5d464a0451969d10",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rivervale_chr.txt",
+                      "size":  50,
+                      "sha256":  "3fab9a5cd7207da7f1569082c387be437ff1a6add15f0f723dfd0057bb0dfac1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "riwwi_chr.txt",
+                      "size":  186,
+                      "sha256":  "ec5cad8ba75d95c0d038580974112f81569ccfcc9f065cecd541c715cce68608",
+                      "once":  false
+                  },
+                  {
+                      "path":  "roost_assets.txt",
+                      "size":  48,
+                      "sha256":  "ff87ef8519e64365d118425fbed4cee38f0f14a08d960c29d9cc66bfe212a275",
+                      "once":  false
+                  },
+                  {
+                      "path":  "roost_chr.txt",
+                      "size":  145,
+                      "sha256":  "a1f963c00342577243809db3cdcdc93eea013fd00ca32fc94c2b3e6ae9953e3c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rubak_chr.txt",
+                      "size":  110,
+                      "sha256":  "c60496ce2e7d5566f2665b9dd7561d14389ed7f7a610302318f1b8cd7317e511",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ruja_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujb_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujc_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujd_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ruje_chr.txt",
+                      "size":  201,
+                      "sha256":  "90f7c62267abb2936b4c19dde04d5f1404577a20a16a5a563f24a912edfa52f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujf_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujg_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujh_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ruji_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "rujj_chr.txt",
+                      "size":  150,
+                      "sha256":  "8cdc17c25f5e32b5a65ff49a53fd80a5ab8bfb58436f39044aa9d3eac7091f8a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "runnyeye_chr.txt",
+                      "size":  75,
+                      "sha256":  "bece5853be3074d43a3319effbf625a9fdafe68d7dec193f5d44b902eea8c6b4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sarithcity_chr.txt",
+                      "size":  307,
+                      "sha256":  "9f5ec0cbb351a92ae75fdb542a88d633f0e81a805ec92f9043aa4dcf01222153",
+                      "once":  false
+                  },
+                  {
+                      "path":  "scarlet_chr.txt",
+                      "size":  12,
+                      "sha256":  "7bb237420c83f5cc042d98128b24d42280e61ed8b9ad372b914f5060dcd0a1f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sebilis_chr.txt",
+                      "size":  75,
+                      "sha256":  "a7f76c4dc0b37c40717810b374056ed0d6a810b5893becd74d2c5f4ee5dac917",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sepulcher_assets.txt",
+                      "size":  63,
+                      "sha256":  "b88dd728c5dd127a174bdbd3cbbbcff54cde31c16eb0e3b97505e2b30fad39ca",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sepulcher_chr.txt",
+                      "size":  443,
+                      "sha256":  "b799de946bf569ea5d0c41756d08e5746917e564c01dc6dd8eba408388c0a956",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shadeweaver_chr.txt",
+                      "size":  33,
+                      "sha256":  "ec883d6e6f1cdafb8dcbb921d1b1700fce268b4e47fbe3225da24c1bb4b6e5ee",
+                      "once":  false
+                  },
+                  {
+                      "path":  "Shadowrest_chr.txt",
+                      "size":  29,
+                      "sha256":  "6ccc9825921678bd497d07a2bbfe03d24625ca78929f8622de07b54a626c6916",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shadowspine_chr.txt",
+                      "size":  55,
+                      "sha256":  "f31557138d8cd222745fe9253d2aeee572d82088b7d6e8c11b2b7225761a1b94",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shardslanding_assets.txt",
+                      "size":  15,
+                      "sha256":  "cc37dca071e1f8e30d592881d586fd66d4d685a4cc6ea6983accb6c91d1e5958",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shardslanding_chr.txt",
+                      "size":  433,
+                      "sha256":  "24da0f5b87b1db6bca6836c63223d22ad495a780b03efb42f15c8dd5a9b1c91c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sharvahl_chr.txt",
+                      "size":  21,
+                      "sha256":  "583d894ee120ba05e7206a146d762def52d6ede0ccb8092e229838452f98a25e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shiningcity_assets.txt",
+                      "size":  53,
+                      "sha256":  "2ef33ad3c9c50bcc586163beb205373765398c2af1e1d64102c92d324c2c6528",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shiningcity_chr.txt",
+                      "size":  157,
+                      "sha256":  "a8c9938041b237ce77d37348c742c9887f792b30d6446c40bc881c9fab5842b8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipmvm_chr.txt",
+                      "size":  12,
+                      "sha256":  "2f3a7873c8d9421d300242c68d0d039966749736b0a8225a1dbd9244b313725d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipmvp_chr.txt",
+                      "size":  39,
+                      "sha256":  "5d9971986eba4f75e8095a7ef27130f68aa113b9a88c4819e734c394be862190",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipmvu_assets.txt",
+                      "size":  44,
+                      "sha256":  "0f1ef9fb1c09606b14a9e63441877193f48380df33f8674b84fea810d30e4f63",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipmvu_chr.txt",
+                      "size":  21,
+                      "sha256":  "121c0778abc7b73a92692e741943086a1ec28c45f8ff855675ee3c9f7248a884",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shippvu_chr.txt",
+                      "size":  39,
+                      "sha256":  "2e9dcdeba0d9c6cbdec705494d08263cc6d7851bd66b2812cbe01fd8e37b4238",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipuvu_chr.txt",
+                      "size":  21,
+                      "sha256":  "81cb35ff75daf6f6d99a46ed63b054bf6f63b19ce95a5acebe8e169e94eece57",
+                      "once":  false
+                  },
+                  {
+                      "path":  "shipworkshop_chr.txt",
+                      "size":  180,
+                      "sha256":  "bac3b9f5dc60270bd8485d7e23e535def81af4f8f918bcfbf1234c1e64ee25d1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "silyssar_assets.txt",
+                      "size":  42,
+                      "sha256":  "a36ef2fbe2250e3ccbec8dc0f4857d85a2bdb075508902cc06cb3d923bbb8f29",
+                      "once":  false
+                  },
+                  {
+                      "path":  "silyssar_chr.txt",
+                      "size":  92,
+                      "sha256":  "0dd75ba62927a234b4d91d83418176be419318dec200d31ab4a43ff2cda67943",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sirens_chr.txt",
+                      "size":  10,
+                      "sha256":  "611b51509185bf43191a00d8c673d27e863554db4d84c49d3e5c58533ec47264",
+                      "once":  false
+                  },
+                  {
+                      "path":  "skyfire_chr.txt",
+                      "size":  312,
+                      "sha256":  "d624d07e69e6ecfe73e927949e3bed7b0b2f628df89eff948f4ffbd757a6e28f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "skylance_chr.txt",
+                      "size":  119,
+                      "sha256":  "4af927b2aea3b96905eae618667ab75b1de576485bc67a540932e78209a793aa",
+                      "once":  false
+                  },
+                  {
+                      "path":  "skyshrine_chr.txt",
+                      "size":  52,
+                      "sha256":  "c9ff829a72852c5e91d50776bf5992ae6f4a01762d7ff255282b2224704deb45",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sleeper_chr.txt",
+                      "size":  52,
+                      "sha256":  "8adef2fb106174517726dabb337ca6dc7e0ba8d2a875cb188dfbcede5ad2ee26",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sncrematory_chr.txt",
+                      "size":  193,
+                      "sha256":  "a17cdee518c0f41de51cc25668add03ca1c357e72f59eb0662922a2d94be66d8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "snlair_chr.txt",
+                      "size":  174,
+                      "sha256":  "a87700184900c74933bcf716b8c704e9e1e661e8da47c40b418b458ccd102532",
+                      "once":  false
+                  },
+                  {
+                      "path":  "snplant_chr.txt",
+                      "size":  200,
+                      "sha256":  "37b86af64c16ac19c7342cf6e3551b42a06e7d00706edbd8355df41da57e4bd5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "snpool_chr.txt",
+                      "size":  174,
+                      "sha256":  "a87700184900c74933bcf716b8c704e9e1e661e8da47c40b418b458ccd102532",
+                      "once":  false
+                  },
+                  {
+                      "path":  "soldunga_chr.txt",
+                      "size":  39,
+                      "sha256":  "a423a27bcd21b121f7ae57342a0273c0b287af93ad7db07f5bfec97207c26a67",
+                      "once":  false
+                  },
+                  {
+                      "path":  "soldungb_chr.txt",
+                      "size":  66,
+                      "sha256":  "61b933c3e100fc4549c5ca2d276b77c2f48671b76b273c904b10e9a40126f8a0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "soldungc_chr.txt",
+                      "size":  129,
+                      "sha256":  "5f331cc47f0a089e0d3d7d457cbcd59983248bf910786fadfda931d236c8f539",
+                      "once":  false
+                  },
+                  {
+                      "path":  "solrotower_chr.txt",
+                      "size":  12,
+                      "sha256":  "cc0ea41f90572e53cc2dd0d241eb7e8cce9ce0631b16bc5e1131bc79a4c51284",
+                      "once":  false
+                  },
+                  {
+                      "path":  "solteris_assets.txt",
+                      "size":  48,
+                      "sha256":  "06a594ac50be1e80b93f36bbeaf7a36b63374b8d2b7285c255a6225ea06762c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "solteris_chr.txt",
+                      "size":  133,
+                      "sha256":  "72a9893f49649c192a455d5e7d9e889bfb9330356818901b14947e419d964c0d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "somnium_chr.txt",
+                      "size":  335,
+                      "sha256":  "e2003f137abf19876b2ab1c371bb1c327c613adc1cfa060f7d2834a529f4d579",
+                      "once":  false
+                  },
+                  {
+                      "path":  "southkarana_assets.txt",
+                      "size":  14,
+                      "sha256":  "a3b701d2e3aed1728ea5638fd12f0bd1c31dff76952f71b7789d75b462e2a365",
+                      "once":  false
+                  },
+                  {
+                      "path":  "southkarana_chr.txt",
+                      "size":  43,
+                      "sha256":  "9e5d3dec5cac2aa20dd52aceb5ea9b512743a02265d2d8b2c875a2c79e8b772e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "southro_assets.txt",
+                      "size":  9,
+                      "sha256":  "4883be5f444a62e67958c2f5073c9ae4f16c9f0a9efe38585ec069bd40f9c060",
+                      "once":  false
+                  },
+                  {
+                      "path":  "southro_chr.txt",
+                      "size":  283,
+                      "sha256":  "c5466c5b9c1057d144677e586a2d165e57283d3eb21bdfbe199ade7e0f5b1a11",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sseru_chr.txt",
+                      "size":  30,
+                      "sha256":  "9fa625ea8778560017da1daab6653526ec8a2ea57eb3527724dc097cd02a37e6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "ssratemple_chr.txt",
+                      "size":  30,
+                      "sha256":  "f13437442d0f2aafea8dd398e498e580b4fab6c61094cb5db3d2772de78c478f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steamfactory_assets.txt",
+                      "size":  44,
+                      "sha256":  "dee4f50fced6393db65900199fd633c9a214e51f124b69b9ec742fe8657f76f5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steamfactory_chr.txt",
+                      "size":  278,
+                      "sha256":  "26bdc10bf7a3fcd4464b7b6ce2da5db82097817951162abe3b46ed820e679cd4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steamfont_chr.txt",
+                      "size":  145,
+                      "sha256":  "9a293a079d70b07c570c49fde8e6f2331fb7cd6b832f43f46d2221b123117eb2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steamfontmts_assets.txt",
+                      "size":  47,
+                      "sha256":  "0819b9c7d69defe82a62256156fb7ce34a191d24f8b4a9d6f7743b0b3eb46162",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steamfontmts_chr.txt",
+                      "size":  313,
+                      "sha256":  "027b7cb8eaa4baa80d27040df208e75fd46e1826049a29dbab3aee025d42e01d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steppes_assets.txt",
+                      "size":  27,
+                      "sha256":  "78727c45d4c362e620d55c6d9dd5866c2260756c42715d9916a9897b05786189",
+                      "once":  false
+                  },
+                  {
+                      "path":  "steppes_chr.txt",
+                      "size":  187,
+                      "sha256":  "69ee5987dd73bd09f1762bcada07cacf924104668da9796474e0272d089e8881",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stillmoona_chr.txt",
+                      "size":  66,
+                      "sha256":  "e4428cc304600a71fce5e367bf072dd43dc0be69890c21c61d549caebbc8816b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stillmoonb_chr.txt",
+                      "size":  150,
+                      "sha256":  "9c5ede22eb5a6298435315f02df55f7e4e59a9f7903bcd9ab5f73b851da1b7f9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stonebrunt_chr.txt",
+                      "size":  55,
+                      "sha256":  "a83a65b97b97481cf91a0b6f94be53ac04fd620a467c2ce68213d7f430232e0e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stonehive_chr.txt",
+                      "size":  194,
+                      "sha256":  "8062ac4afebaea1633d6ee6921c68606238724c8ed826ab951eb8243eea81cda",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stonesnake_assets.txt",
+                      "size":  53,
+                      "sha256":  "7b23cb10cc4dc78e1a2b2b38f4935b4cf2c4b92e4468cb41c9120f439215fb95",
+                      "once":  false
+                  },
+                  {
+                      "path":  "stonesnake_chr.txt",
+                      "size":  137,
+                      "sha256":  "936cfe71d1b16bef026c1d27c6dc4962071ea1f219620d13bf6248f7f317560e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "suncrest_assets.txt",
+                      "size":  18,
+                      "sha256":  "f00972f0e0372119e3d0c12fcdeef727cd46d6c540fe320a18956ebef443809d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "suncrest_chr.txt",
+                      "size":  66,
+                      "sha256":  "0a8743061a64860e1384e6f5243d3bd5b1d7fb0602f7d34c398324d47b1518a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sunderock_assets.txt",
+                      "size":  32,
+                      "sha256":  "f0d22f6b2ee41edc346bd719f3c7b73ef0d15391a5b27ee3abdd7f5391686043",
+                      "once":  false
+                  },
+                  {
+                      "path":  "sunderock_chr.txt",
+                      "size":  283,
+                      "sha256":  "89fc5f10d4153ec0a7b62fecc016d37f4f9d85a94ab9bd9ca4abf75466a2d3c7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "swampofnohope_chr.txt",
+                      "size":  45,
+                      "sha256":  "a7ad56473730605bac9b01d3d362bc8cc87875e72ed2c8cd28871061328092ff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "tacvi_chr.txt",
+                      "size":  251,
+                      "sha256":  "5d316619cfd56029b231b8824c254df59d5a4092be8cd2c26da710a56e887f3d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "taka_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takb_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takc_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takd_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "take_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takf_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takg_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takh_chr.txt",
+                      "size":  265,
+                      "sha256":  "4ceb0c76ac25721d5b76c70ded753982c288cc6b1d99bd7c36c6740a3750143a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "taki_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takishruins_chr.txt",
+                      "size":  107,
+                      "sha256":  "d76416da041ef70e03613fe6a809429401c63ba0d1a7669bde3902271048c64c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takishruinsa_assets.txt",
+                      "size":  23,
+                      "sha256":  "eb35ca91f56f2857df03207e95fab27bfebaa0321e7bce5b3fac770d368415cc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takishruinsa_chr.txt",
+                      "size":  119,
+                      "sha256":  "c1247ced6b9816a56d8e550f7f00b388b11fc2bac4c2350bbf98cd1e5c4ef8de",
+                      "once":  false
+                  },
+                  {
+                      "path":  "takj_chr.txt",
+                      "size":  202,
+                      "sha256":  "6bc2408bd715ace764d691a0154a69eb71a6b244d14286f261941ea47522b4b1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "templeveeshan_chr.txt",
+                      "size":  157,
+                      "sha256":  "dc1f4cbe7afca7ff3b749cc3d1439568ca44c01263993d7a2acccc86d5a815b7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "tenebrous_chr.txt",
+                      "size":  34,
+                      "sha256":  "6c84e0b3df5e990989c52bd41436180fce4ce82550064206232590297dc7abe0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thalassius_assets.txt",
+                      "size":  15,
+                      "sha256":  "54e8c9bd82721b6cb73686b2abaf2168b6ae51ae15f11313a29e23bc9ced27cb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thalassius_chr.txt",
+                      "size":  145,
+                      "sha256":  "66b427955f238d30e52603e2876821b592e62c92db0daf121acae68813c9d229",
+                      "once":  false
+                  },
+                  {
+                      "path":  "theater_chr.txt",
+                      "size":  141,
+                      "sha256":  "da6616057c5f097ffe103d2bc4ec0f3351aab3ebf3df7e305f1ccfdafe750b78",
+                      "once":  false
+                  },
+                  {
+                      "path":  "theatera_assets.txt",
+                      "size":  24,
+                      "sha256":  "2e1f6a1cb8d8db8ace95e5400362963930548fa434dfd7d86e668cd3335a0012",
+                      "once":  false
+                  },
+                  {
+                      "path":  "theatera_chr.txt",
+                      "size":  75,
+                      "sha256":  "2c2b02f1559e967a407e14f72097c133b840d7d4c62d15cb3880fa732e1ba4c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thegrey_assets.txt",
+                      "size":  27,
+                      "sha256":  "115b2a96aef76ea9ef9afe4610dc37f1a627695fb8d8b28ce83407918c8cc500",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thenest_chr.txt",
+                      "size":  118,
+                      "sha256":  "a0c467e02957bb80f67ac01e82cd0a7e433636b4d029fafd6f7ed1ba21708ef6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoida_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoida_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidb_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidb_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidc_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidc_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidd_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidd_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoide_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoide_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidf_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidf_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidg_assets.txt",
+                      "size":  29,
+                      "sha256":  "3570c2c8f8631dfe4416e220dd958c5579430c69eaecfc8d5bbf9740b88bc865",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thevoidg_chr.txt",
+                      "size":  10,
+                      "sha256":  "a6979598c615eae7adc50cf9c875a077886f63c6bd76585d2fa49a1d0848efa7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thuledream_chr.txt",
+                      "size":  249,
+                      "sha256":  "dd26f5b233f38f5663b2d2d8c863cd8f280936e289dc785894260ec3347ccfa6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thulehouse1_assets.txt",
+                      "size":  31,
+                      "sha256":  "c61766c41a9c8f71d32d458b315a47ef565340a95b1dc77fd597e28275ba3d43",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thulehouse1_chr.txt",
+                      "size":  251,
+                      "sha256":  "1cd0eabb4b301f7198296cd00a32922d4580ea9c61f1c36001d692a915c1f7c1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thulehouse2_chr.txt",
+                      "size":  377,
+                      "sha256":  "42b6a2cfcb4ad9a5e83f5dc8be936903ce5c9d3fd789c7fe9156708236368d0c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thulelibrary_chr.txt",
+                      "size":  139,
+                      "sha256":  "5db4f705281c5bf93c89d11fadacbcdb736ca035ecca0dd268009c7b693e1218",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thundercrest_chr.txt",
+                      "size":  150,
+                      "sha256":  "81b70a9a2a4d442e4c6873f04242e7ab8aa4ea81919079018f91a58e8bf7074e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thurgadina_chr.txt",
+                      "size":  30,
+                      "sha256":  "ed92ae7fc94fc3a9ca495d1f910c38bdb7e569e5846673cac437c878bbd66aff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "thurgadinb_chr.txt",
+                      "size":  48,
+                      "sha256":  "853263f065e998f768f0a6c6b2352854d34e378c24922779530d80c572b132e1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "timorous_chr.txt",
+                      "size":  69,
+                      "sha256":  "060479efdcbde6ae47e83036a80d7a918744a138e7dae6f16171c7650d6b05de",
+                      "once":  false
+                  },
+                  {
+                      "path":  "tipt_chr.txt",
+                      "size":  257,
+                      "sha256":  "997e5969676d8aab7c69047a009bfd42fd97cbb13ab98c44012ab372b51dc69b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "torgiran_chr.txt",
+                      "size":  161,
+                      "sha256":  "ee0dc2453351da7111b5a85b360eb5209461859cc28d2cb6edca992d3f0c012c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "toskirakk_assets.txt",
+                      "size":  69,
+                      "sha256":  "c3466bc0e0624e001f215f03645cabae0e635bddc9fb651eb692dba6faca10d0",
+                      "once":  false
+                  },
+                  {
+                      "path":  "toskirakk_chr.txt",
+                      "size":  84,
+                      "sha256":  "fd673941a1f31c90dd143f17257811453035b844e9da1aeb9fb35fb688d8b455",
+                      "once":  false
+                  },
+                  {
+                      "path":  "toxxulia_assets.txt",
+                      "size":  12,
+                      "sha256":  "39bd9cf9618b38a0401c30b4c235fe6c6fb60bae91e803f84683043614f894c7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "toxxulia_chr.txt",
+                      "size":  208,
+                      "sha256":  "174c2d29566d2779f32f78c3d745c8c210f87fff93aba744e82fb3c2b6cb244c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "TutorialA_chr.txt",
+                      "size":  12,
+                      "sha256":  "7bb237420c83f5cc042d98128b24d42280e61ed8b9ad372b914f5060dcd0a1f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "tutorialb_assets.txt",
+                      "size":  40,
+                      "sha256":  "71c5c9c77db1e5e0c89b3e8734d560a5a4c16cbae2e7803a728a003b72580482",
+                      "once":  false
+                  },
+                  {
+                      "path":  "TutorialB_chr.txt",
+                      "size":  135,
+                      "sha256":  "4c1125beaa7f7049d1ffef7a9b7f7d9bd6d5b844a203d19a6901bbb7f1aeec3f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "twilight_chr.txt",
+                      "size":  12,
+                      "sha256":  "59e1d802797e0822b9dc531d06b7708037734249014e983def547904301361d8",
+                      "once":  false
+                  },
+                  {
+                      "path":  "txevu_chr.txt",
+                      "size":  238,
+                      "sha256":  "e528e4892bf5fc66b368a30861666eaee82a50a1799071efccdc9063fb66be76",
                       "once":  false
                   },
                   {
@@ -914,6 +4268,162 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/D3K_RiftArrow.png",
+                      "size":  2284,
+                      "sha256":  "c99a0c70aa792171c2f007ae1e08acf2d7cea982b4957dbf7f9e01855a92e208",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftBox.png",
+                      "size":  17415,
+                      "sha256":  "d79bc72f361416a592b28ce23917974df08eaa855dc065f20e240d953901b72e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftButton.png",
+                      "size":  40507,
+                      "sha256":  "34909e1bd003d6500541b9230b8dd0469249f7168e8882ba3ee8bb96a23f24c4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftChest.png",
+                      "size":  5106,
+                      "sha256":  "d3463d80855cb8c602810a35c2749cb936c18f8df8cc7cbd0e68a30187d10edf",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftClose.png",
+                      "size":  3279,
+                      "sha256":  "ab4ea5565a50c09cd02e54294bfaa74271b0f548c0a98764f46ee6e461ef7367",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftDown.png",
+                      "size":  1476,
+                      "sha256":  "cc4c6b39f5ba7b9f1c064ce6a37311378c4464907590fc16f5c7186d10313b21",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftFrame.png",
+                      "size":  1433402,
+                      "sha256":  "83e1997534e7cb3cefea46a87c11272bcc66cc88269c2fb66fd9d9e8bc3c3109",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftGem.png",
+                      "size":  5916,
+                      "sha256":  "c731e161048efbabdfeb27aed356eb35724715598ee259a5980ab43bf4556619",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftGreater0.png",
+                      "size":  310267,
+                      "sha256":  "d87b65a2299bca677bf4f215646e72bd4e0eb6ee217952ce6c1a8d231b657c2a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftGreater1.png",
+                      "size":  327543,
+                      "sha256":  "4387e0a4dae31963ee1bf64b4b258e89a98e22951248093aa1b58e1a447cd740",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftKey.png",
+                      "size":  9452,
+                      "sha256":  "8ffb824bc9744670619978c91f215cf0a4683db39cb4bb0ddcf79e63f812bd42",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftList.png",
+                      "size":  73707,
+                      "sha256":  "5c5181d1ecb75ccb76ff57773f5582c86aed304d5698dc01953e89ed3213fbd3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftPylonChanneling.png",
+                      "size":  14702,
+                      "sha256":  "f6fb67fa4870f89a359d5e4a82181c39cdc79eaa8596b958ddfd08e1ec35b02a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftPylonConduit.png",
+                      "size":  15015,
+                      "sha256":  "3f702181070e2b7f502377468927e6133b1de7ad7e74fcb8dec9e908f5ccd6fe",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftPylonPower.png",
+                      "size":  13887,
+                      "sha256":  "2d168ee290fa1d8309b6e230725056075647198310c997428d6e61adfe3d8d6e",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftRow.png",
+                      "size":  9241,
+                      "sha256":  "e5b21acd2eb0f3b2654506e49f0de7a4fc5062d388f6dabfa2e9c9fef49e9efb",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftShard.png",
+                      "size":  8307,
+                      "sha256":  "b13a1b00d10224f4a8ee5217df5bccabdc2a2317cb32e2545fcd9ffe087822c5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftStandard0.png",
+                      "size":  301220,
+                      "sha256":  "e51659cc11a23e7ba03b4c2659ef690dd58474557856b4118f70503cfd7500af",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftStandard1.png",
+                      "size":  318874,
+                      "sha256":  "e2103a2f05aec4d7587526fa5252008c1202ec6893c442250b0781ef29d83dd5",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftTextEnter.png",
+                      "size":  18797,
+                      "sha256":  "2e9e8b69024dc5a8a4b8ef334db25bd44aba48a2c83160d655f0a676715e1a25",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftTextGreater.png",
+                      "size":  17055,
+                      "sha256":  "85bbd41012e13c46c028f01dbafe28e31e6799fd799d2be42433bbcf12a1ad5c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftTextSelect.png",
+                      "size":  20678,
+                      "sha256":  "df67974c86d10992beff24ccebf8bd9cf7575e9db14f856313c0d2e65767fc03",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftTextStandard.png",
+                      "size":  18809,
+                      "sha256":  "79a9c39bd45f88b933f516a77192e6bad55e6a961c6aee8b5aade2b93be4c1ed",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftThumb.png",
+                      "size":  1925,
+                      "sha256":  "1946b037c5acea26ebcd474b41b5323edeb3729ae1b9eacec232edf3fd8b8626",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftUp.png",
+                      "size":  1516,
+                      "sha256":  "03a7c263d9361733bfb4634a64efa519b858527dd2aca64e10fe81064395b6a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3K_RiftVortex.png",
+                      "size":  35139,
+                      "sha256":  "0bad142ac94a3fdc769fe5cf2be20b539edfd460bbf4ea78b901da4a2a455740",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/D3K_Skills.png",
                       "size":  639874,
                       "sha256":  "4a73d1b156d41facb719d2daaf2531a9e37f8a09423146613b0ec74ec454e21f",
@@ -939,8 +4449,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3W_Assets.txt",
-                      "size":  16,
-                      "sha256":  "03193c3ceda29d057473a0a2757cde7832224c2902e7aa8e725e3f12c95e3da6",
+                      "size":  28,
+                      "sha256":  "e72d2f012c21e8caea1ec47d048320bb949236968281671d27be654d03f220d7",
                       "once":  false
                   },
                   {
@@ -1899,8 +5409,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/EQUI.xml",
-                      "size":  9566,
-                      "sha256":  "bc41ed8eba78e7d7e7a7653a3592dacadb2037f370650cc2c0bc8afa9e734d6e",
+                      "size":  9607,
+                      "sha256":  "536322b9a3c62f0318486fde690da7abe4338e7b1039da619b7899697cec330f",
                       "once":  false
                   },
                   {
@@ -1958,6 +5468,12 @@
                       "once":  false
                   },
                   {
+                      "path":  "uifiles/D3Adventure/EQUI_D3RiftWnd.xml",
+                      "size":  692,
+                      "sha256":  "e27502a072e1bc8832c64b5d13b309fa52509ca25f94d6e6617e04e78edf55b1",
+                      "once":  false
+                  },
+                  {
                       "path":  "uifiles/D3Adventure/EQUI_D3SkillsWnd.xml",
                       "size":  695,
                       "sha256":  "051fc152609f7825ad5f395d86e5dfbf03aa7917a37987887ba23b700e11bac5",
@@ -2012,9 +5528,237 @@
                       "once":  false
                   },
                   {
+                      "path":  "umbral_chr.txt",
+                      "size":  86,
+                      "sha256":  "4436eb714205bb2601ac388bcee7ccde48406720f87257ebcb1cff7742371fcc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "underquarry_assets.txt",
+                      "size":  13,
+                      "sha256":  "f3ce5b0f85c3a0c56923afa9ce6ef6e52033837dc23590d1824917b8af14c8c6",
+                      "once":  false
+                  },
+                  {
+                      "path":  "underquarry_chr.txt",
+                      "size":  121,
+                      "sha256":  "cd2932e4bf7e9bb43a6843919c7e922ba5766f2902c33cc6a9b2ecaff07f9fd3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "unrest_chr.txt",
+                      "size":  12,
+                      "sha256":  "7bb237420c83f5cc042d98128b24d42280e61ed8b9ad372b914f5060dcd0a1f3",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uqua_chr.txt",
+                      "size":  160,
+                      "sha256":  "9f2eb18acdcd4c231f1c66476d3d9f21ff776a120ae87a77483ad8aaeffbc967",
+                      "once":  false
+                  },
+                  {
+                      "path":  "valdeholm_assets.txt",
+                      "size":  28,
+                      "sha256":  "f194b839300341a731ed22b68cc56c78533050b7db13710e89b8c91e891a6f9d",
+                      "once":  false
+                  },
+                  {
+                      "path":  "valdeholm_chr.txt",
+                      "size":  116,
+                      "sha256":  "995e00a9ddced796d349dfd8f57f7deb01b9d2b1b95f03cced5582794d57fc02",
+                      "once":  false
+                  },
+                  {
+                      "path":  "veeshan_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "veeshan_chr.txt",
+                      "size":  274,
+                      "sha256":  "abefacffd95514cf6224cdbbb6c64d87b6cedfe2bc5d05ad5e49548096e29e9f",
+                      "once":  false
+                  },
+                  {
+                      "path":  "veksar_chr.txt",
+                      "size":  244,
+                      "sha256":  "250a4fc45358fff6614fcc22f0daffaa96f47a503a6512bda8060e3cf46bde31",
+                      "once":  false
+                  },
+                  {
+                      "path":  "velketor_chr.txt",
+                      "size":  21,
+                      "sha256":  "084dd2ba8de90f6149c85e4ef4e56aa5301b2824ffb85a7b1802ab25c49e23a4",
+                      "once":  false
+                  },
+                  {
+                      "path":  "vergalid_assets.txt",
+                      "size":  73,
+                      "sha256":  "6227645663cce41af706ca85c571ddd0b806aeb91721f2980e8161dc21459d0a",
+                      "once":  false
+                  },
+                  {
+                      "path":  "vergalid_chr.txt",
+                      "size":  200,
+                      "sha256":  "be9a8f9808b71ff5b1ae6eafd9b9bf0b4c7d542736f9b52b0e118c8d47574af1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "vexthal_assets.txt",
+                      "size":  27,
+                      "sha256":  "115b2a96aef76ea9ef9afe4610dc37f1a627695fb8d8b28ce83407918c8cc500",
+                      "once":  false
+                  },
+                  {
+                      "path":  "vexthal_chr.txt",
+                      "size":  21,
+                      "sha256":  "704ea59007a2d3c391d8d1c204163f3be261849872cf483e9f3fdcf913c0f395",
+                      "once":  false
+                  },
+                  {
+                      "path":  "vxed_chr.txt",
+                      "size":  284,
+                      "sha256":  "0333de87d484263e9342ac3086926283d0b183155e609488ba1b922b947dc1f1",
+                      "once":  false
+                  },
+                  {
+                      "path":  "wakening_chr.txt",
+                      "size":  21,
+                      "sha256":  "66c41cb11e3b3867a8718db655bf5c1f60e853554d28fdc2ec46d8728cdea244",
+                      "once":  false
+                  },
+                  {
+                      "path":  "wallofslaughter_chr.txt",
+                      "size":  223,
+                      "sha256":  "00f3ba1ba753fdede9e39edab2e7df1d13b3aab9b43d92ed020aebce181e6769",
+                      "once":  false
+                  },
+                  {
+                      "path":  "warrens_chr.txt",
+                      "size":  21,
+                      "sha256":  "d9665c8ac426137ac5340562d8649b4a6dd576aad345c131d22034746ed4eab7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "warslikswood_assets.txt",
+                      "size":  16,
+                      "sha256":  "36228bbe1793d7e15dabe7428c91664bfb74212b9904fa643c283583f9f20fff",
+                      "once":  false
+                  },
+                  {
+                      "path":  "weddingchapel_chr.txt",
+                      "size":  30,
+                      "sha256":  "2ac59bd1616fdc39e9297ba5f7bbd079b3dce322a8f6cfd0ff0cf5efac5e8389",
+                      "once":  false
+                  },
+                  {
+                      "path":  "weddingchapeldark_chr.txt",
+                      "size":  30,
+                      "sha256":  "2ac59bd1616fdc39e9297ba5f7bbd079b3dce322a8f6cfd0ff0cf5efac5e8389",
+                      "once":  false
+                  },
+                  {
+                      "path":  "well_chr.txt",
+                      "size":  194,
+                      "sha256":  "a534871cd8cb7c0262070b2a79b3bff1e5ac89a2c8326366d28a8695029e89fa",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westkorlach_assets.txt",
+                      "size":  48,
+                      "sha256":  "6befae1e0c39b936fdd12ca4f25d1ba470491ac7e58eb99b5f2205b5cf0d351c",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westkorlach_chr.txt",
+                      "size":  180,
+                      "sha256":  "1c898de0d10645a76d9691eabc44716a4354b2d7a1caa860d024db5cd9990b89",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westkorlacha_chr.txt",
+                      "size":  37,
+                      "sha256":  "98423356201415c26c18115ed7cadc6206a48e7ea1e4a47232c77e6b79f96d60",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westkorlachb_chr.txt",
+                      "size":  30,
+                      "sha256":  "292a022eb6a2f84d65fa9ed11dc8bc0a5ff0b40cd20a6f423f7cfdda5c4cb5c9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westkorlachc_chr.txt",
+                      "size":  55,
+                      "sha256":  "9f85893ddf103074c343c24ad6471a92722548ff0965164cb302707a5368d601",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westsepulcher_assets.txt",
+                      "size":  15,
+                      "sha256":  "ab5b98e909f15792f2b89c89a551438512ddae7e0ec34b92e104b852662b9eac",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westsepulcher_chr.txt",
+                      "size":  416,
+                      "sha256":  "ec745e37131aae2686b6dea3158e5f4a5a15cb0c55b460618f86f05585a2184b",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westwastes_assets.txt",
+                      "size":  35,
+                      "sha256":  "4ace8d5d5da5c8544b56d9ea33b725ac0cd98e8146ca9041ee312f32c9b243b9",
+                      "once":  false
+                  },
+                  {
+                      "path":  "westwastes_chr.txt",
+                      "size":  114,
+                      "sha256":  "e9ddd3b2464ae89effb61fdb0fda75a41c2501d4393244a646d00111e1f6f7a7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "windsong_chr.txt",
+                      "size":  121,
+                      "sha256":  "6a0575a0388460233b7e5ed090d578ac65781c1dffc521174bfd6fffef7c25b2",
+                      "once":  false
+                  },
+                  {
+                      "path":  "xorbb_assets.txt",
+                      "size":  110,
+                      "sha256":  "b9a0aedce41202e1c7fa8fc62eb8e536ded7dbe9314b9f60f770991ca5061c08",
+                      "once":  false
+                  },
+                  {
+                      "path":  "xorbb_chr.txt",
+                      "size":  208,
+                      "sha256":  "64c823d59ebaaf2a64ac14b788278cf3ac7176859376436168bba1eb649d0ce7",
+                      "once":  false
+                  },
+                  {
+                      "path":  "yxtta_chr.txt",
+                      "size":  251,
+                      "sha256":  "5229678d019d27b15d4c19696e90536ae6275136482021a554afb338049b35cc",
+                      "once":  false
+                  },
+                  {
+                      "path":  "zhisza_assets.txt",
+                      "size":  12,
+                      "sha256":  "f84fc71b0ae45b9fa4dcec44552450aa925536e94c7ed64addf0096b1fbda4ef",
+                      "once":  false
+                  },
+                  {
+                      "path":  "zhisza_chr.txt",
+                      "size":  79,
+                      "sha256":  "3801ab65bc2ecbec64298d0d57dd8306712561af41e89e8384d773a7cc6eee32",
+                      "once":  false
+                  },
+                  {
                       "path":  "D3Adventure.ini",
-                      "size":  2611,
-                      "sha256":  "222be325a5b779ddb0f5c264da359a7001dbe4f8ec0ab51097f93e374193e5d0",
+                      "size":  2783,
+                      "sha256":  "14af367340bfea67bc65b8a760501f0487579fa2fcd04f5fc2ace6c810100468",
                       "once":  true
                   }
               ],

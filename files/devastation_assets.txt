@@ -1,0 +1,10 @@
+dest_ballista.eqg
+dest_catapult.eqg
+dest_dev_fortcolumn.eqg
+dest_dev_fortdoor.eqg
+dest_dev_fortwall.eqg
+dest_dev_tent1.eqg
+dest_dev_tent2.eqg
+dest_dev_tent3.eqg
+dest_sphere_shield.eqg
+bnr.eqg

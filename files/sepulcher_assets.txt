@@ -1,0 +1,4 @@
+solrotower_chr2
+solrotower_chr
+potactics_chr
+fgt_anims.eqg

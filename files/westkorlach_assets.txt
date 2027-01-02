@@ -1,0 +1,3 @@
+Caveswitches.eqg
+Doors.eqg
+dreadspire_obj1.eqg

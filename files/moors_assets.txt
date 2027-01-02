@@ -1,0 +1,5 @@
+pok_book.eqg
+gus_anims.eqg
+fgt_anims.eqg
+dest_cgw.eqg
+dest_tnt_g.eqg

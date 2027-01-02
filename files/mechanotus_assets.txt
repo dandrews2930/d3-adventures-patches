@@ -1,0 +1,3 @@
+gus_anims.eqg
+fgt_anims.eqg
+DEST_TST.eqg

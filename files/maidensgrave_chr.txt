@@ -1,0 +1,5 @@
+4
+stu,stu_chr
+shi,shi
+sin,sin
+hnm,hnm

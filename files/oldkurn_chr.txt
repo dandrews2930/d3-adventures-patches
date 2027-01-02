@@ -1,0 +1,11 @@
+10
+ikg,sebilis_chr
+dml,charasis_chr
+dre,dre
+dke,dke
+box,box_chr
+brl,brl_chr
+ski,ski
+dvl,dvl
+cst,cst
+sok,sok

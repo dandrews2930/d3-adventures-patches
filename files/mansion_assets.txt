@@ -1,0 +1,3 @@
+gus_anims.eqg
+mansionequip.eqg
+mansion\dest_tst.eqg

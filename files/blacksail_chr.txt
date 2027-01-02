@@ -1,0 +1,13 @@
+12
+gpm,gpm_chr
+gpf,gpf_chr
+dpm,dpm_chr
+dpf,dpf_chr
+opm,opm_chr
+opf,opf_chr
+epm,epm_chr
+epf,epf_chr
+cst,cst
+tac,tac_chr
+hnm,hnm
+hnf,hnf

@@ -1,0 +1,17 @@
+16
+glb,glb
+wrf,wrf_chr
+hnm,hnm
+hnf,hnf
+gul,gul
+gus,gus
+xhm,xhm
+lep,podisease_chr
+vac,thegrey_chr
+skt,skt
+glm,glm
+cst,cst
+ihu,ihu
+ggy,ggy
+tse,tse
+mud,mud

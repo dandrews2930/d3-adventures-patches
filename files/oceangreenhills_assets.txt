@@ -1,0 +1,3 @@
+dest_catapult.eqg
+voidportal.eqg
+Tradeskill_objects.eqg

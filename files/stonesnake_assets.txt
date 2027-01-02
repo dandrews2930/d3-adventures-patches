@@ -1,0 +1,3 @@
+tradeskill_objects.eqg
+portalgun.eqg
+portaldisc.eqg

@@ -1,0 +1,5 @@
+4
+stu,stu_chr
+pma,pma
+snk,snk
+grl,grl

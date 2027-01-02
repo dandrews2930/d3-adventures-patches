@@ -1,0 +1,3 @@
+kedge_chr.s3d
+tradeskill_objects.eqg
+crescent_tradeskill_obj.eqg

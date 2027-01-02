@@ -1,0 +1,2 @@
+shipmvu\dest_tst.eqg
+shipmvu\dest_tst_r.eqg

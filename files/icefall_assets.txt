@@ -1,0 +1,2 @@
+fgt_anims.eqg
+DEST_CGW.eqg

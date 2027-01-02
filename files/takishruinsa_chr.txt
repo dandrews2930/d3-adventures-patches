@@ -1,0 +1,12 @@
+11
+cst,cst
+dke,dke
+dvs,dvs
+eem,eem
+eef,eef
+efe,efe_chr
+fmp,fmp_chr
+glm,glm_chr
+gtd,gtd_chr
+prt,prt
+tra,tra

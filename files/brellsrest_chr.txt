@@ -1,0 +1,14 @@
+13
+bur,bur
+mud,mud
+cst,cst
+mep,mep_chr
+gre,gre
+kor,kor
+sin,sin
+gyo,gyo
+swo,kedge_chr
+fis,kedge_chr
+clw,clw
+cam,cam
+brx,brx

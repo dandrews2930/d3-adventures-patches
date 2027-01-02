@@ -1,0 +1,14 @@
+13
+pbr,pbr_chr
+pma,pma
+tar,tar
+snk,snk
+grn,grn
+hrp,hrp
+sat,sat
+i08,i08
+mmy,mmy_chr
+lmf,lmf_chr
+lmm,lmm_chr
+mmf,mmf_chr
+mmm,mmm_chr

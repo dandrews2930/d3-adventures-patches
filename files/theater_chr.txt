@@ -1,0 +1,14 @@
+13
+bse,bse
+bsg,bsg
+btn,btn
+dvs,dvs
+fgh,fgh_chr
+gem,paineel_chr
+glb,glb
+mmy,mmy_chr
+sdc,sdc_chr
+smd,smd
+tra,tra
+vam,vam
+vaf,vaf

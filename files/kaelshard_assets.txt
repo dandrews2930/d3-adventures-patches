@@ -1,0 +1,6 @@
+dest_frst_w1.eqg
+dest_frst_w2.eqg
+dest_frst_w3.eqg
+thurgadinb_chr
+thurgadinb_2_chr
+thrugadinb2_chr

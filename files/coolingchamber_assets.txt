@@ -1,0 +1,3 @@
+Tradeskill_objects.eqg
+gus_anims.eqg
+greatdivide_chr

@@ -1,0 +1,13 @@
+12
+tar,tar
+dcm,dcm
+dcf,dcf
+CAM,CAM
+i14,i14
+cdf,cdf
+cdm,cdm
+drc,drc
+i11,i11
+t02,t02
+fud,fud_chr
+she,she

@@ -1,0 +1,11 @@
+10
+vrm,necropolis_chr
+drl,drl
+dke,dke
+shd,shd
+dre,dre
+dbp,dbp
+ldr,ldr
+drs,drs
+spi,necropolis_chr
+cht,cht
