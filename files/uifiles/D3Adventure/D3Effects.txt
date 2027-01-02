@@ -1,0 +1,195 @@
+; How abilities look. One line for each: when | what for | name=value ...   (fields are separated by tabs)
+;
+; when   cast: it begins   step2: the finishing blow of a combo   fly: the missile   hit: on whoever it strikes
+;        hold: again and again while it lasts   end: it is over
+; what   hero.ability/rune   hero.ability   shape.element   *.element   shape   melee, ranged or main   *
+;        Every value comes from the first of these that names it, so an ability without a line of its own
+;        still gets the look of its shape and element. Runes count from 0 as in D3Skills.txt, -1 is no rune.
+;        shapes: self single projectile ground nova centered cone line chain field moving
+;        elements: phy fir col lit psn arc hol
+; values bolt (a magic missile of light in the colour of its element, its size in tenths) flash (a burst of light where it hits, in tenths)
+;        anim (motion of the body) speed (10 is normal) effect (number of a spell effect of the game)
+;        time (ms) model (IT..., for what is shot from a bow: the hero draws one) arc tilt (its flight). 0 takes a value away.
+; The server decides when anything of this is seen. Nothing here changes what an ability does.
+cast	*	anim=44
+cast	melee	anim=5
+cast	ranged	anim=9
+cast	self	anim=42
+cast	nova	anim=43
+fly	*	bolt=12
+fly	ranged	model=IT10 bolt=0
+hit	*	flash=14
+hit	*.fir	flash=22
+hit	*.col	flash=22
+hit	*.lit	effect=214 time=900
+hit	*.psn	effect=199 time=900
+hit	*.arc	effect=97 time=800
+hit	*.hol	effect=231 time=900
+cast	barbarian.bash	anim=7
+cast	crusader.slash	anim=5
+cast	demonhunter.impale	anim=9
+cast	monk.cripplingwave	anim=8
+step2	monk.cripplingwave	anim=11
+cast	monk.lashingtailkick	anim=45
+cast	necromancer.deathnova	anim=43 effect=145 time=1200
+cast	witchdoctor.summonzombiedogs	anim=43 effect=199 time=700
+cast	wizard.magicmissile	anim=44
+cast	wizard.frostnova	anim=43 effect=203 time=1200
+cast	wizard.archon	anim=43 effect=308 time=1500
+hold	wizard.archon	effect=110 time=3000
+cast	wizard.extra.archon_arcanestrike	anim=44
+; The abilities of each hero. What has no line looks like its shape and element.
+cast	barbarian.frenzy	anim=6 speed=16
+cast	barbarian.weaponthrow	anim=5
+fly	barbarian.weaponthrow	bolt=16
+cast	barbarian.hammeroftheancients	anim=4
+cast	barbarian.rend	anim=3
+cast	barbarian.seismicslam	anim=4 effect=268 time=900
+cast	barbarian.whirlwind	anim=3 speed=18
+cast	barbarian.ancientspear	anim=5
+fly	barbarian.ancientspear	bolt=18
+cast	barbarian.groundstomp	anim=1 effect=268 time=900
+cast	barbarian.leap	anim=45
+cast	barbarian.overpower	anim=3
+cast	barbarian.revenge	anim=4
+cast	barbarian.furiouscharge	anim=7
+cast	barbarian.avalanche	anim=43 effect=268 time=1200
+cast	barbarian.earthquake	anim=4 effect=268 time=1500
+cast	barbarian.calloftheancients	anim=43 effect=268 time=1500
+cast	barbarian.wrathoftheberserker	anim=42 effect=308 time=1500
+hold	barbarian.wrathoftheberserker	effect=110 time=3000
+cast	barbarian.battlerage	anim=42
+cast	barbarian.warcry	anim=42
+cast	barbarian.threateningshout	anim=42
+cast	crusader.punish	anim=5
+cast	crusader.smite	anim=44
+cast	crusader.justice	anim=5
+fly	crusader.justice	bolt=15
+cast	crusader.shieldbash	anim=7
+cast	crusader.sweepattack	anim=3
+cast	crusader.blessedhammer	anim=44
+fly	crusader.blessedhammer	bolt=14
+cast	crusader.blessedshield	anim=7
+fly	crusader.blessedshield	bolt=17
+cast	crusader.fistoftheheavens	anim=44 effect=231 time=900
+cast	crusader.shieldglare	anim=42 effect=231 time=900
+cast	crusader.consecration	anim=43 effect=231 time=1200
+cast	crusader.condemn	anim=43 effect=231 time=1000
+cast	crusader.fallingsword	anim=4 effect=231 time=1200
+cast	crusader.akaratschampion	anim=42 effect=308 time=1500
+hold	crusader.akaratschampion	effect=231 time=3000
+cast	crusader.heavensfury	anim=44 effect=231 time=1000
+cast	crusader.bombardment	anim=42
+cast	demonhunter.grenade	anim=5
+fly	demonhunter.grenade	bolt=14
+cast	demonhunter.chakram	anim=5
+fly	demonhunter.chakram	bolt=16
+cast	demonhunter.bolas	anim=5
+fly	demonhunter.bolas	bolt=14
+cast	demonhunter.caltrops	anim=42
+cast	demonhunter.smokescreen	anim=42 effect=268 time=900
+cast	demonhunter.shadowpower	anim=42
+cast	demonhunter.vault	anim=45
+cast	demonhunter.preparation	anim=42
+cast	demonhunter.companion	anim=43
+cast	demonhunter.markedfordeath	anim=44
+cast	demonhunter.fanofknives	anim=6 speed=16
+cast	demonhunter.spiketrap	anim=42
+cast	demonhunter.sentry	anim=43
+cast	demonhunter.vengeance	anim=42 effect=308 time=1500
+hold	demonhunter.vengeance	effect=110 time=3000
+cast	demonhunter.rapidfire	anim=9 speed=18
+cast	demonhunter.strafe	anim=9 speed=18
+cast	demonhunter.multishot	anim=9
+cast	demonhunter.clusterarrow	anim=9
+cast	demonhunter.rainofvengeance	anim=9
+cast	monk.fistsofthunder	anim=46
+step2	monk.fistsofthunder	anim=47
+cast	monk.deadlyreach	anim=8
+step2	monk.deadlyreach	anim=47
+cast	monk.wayofthehundredfists	anim=46 speed=16
+step2	monk.wayofthehundredfists	anim=47
+cast	monk.tempestrush	anim=11 speed=16
+cast	monk.waveoflight	anim=44 effect=231 time=1000
+cast	monk.blindingflash	anim=42 effect=231 time=900
+cast	monk.breathofheaven	anim=42 effect=231 time=1200
+cast	monk.serenity	anim=42 effect=231 time=1200
+cast	monk.innersanctuary	anim=42 effect=231 time=1200
+cast	monk.dashingstrike	anim=45
+cast	monk.explodingpalm	anim=47
+cast	monk.sweepingwind	anim=11
+cast	monk.cyclonestrike	anim=11
+cast	monk.sevensidedstrike	anim=46 speed=18
+cast	monk.mystically	anim=43
+cast	monk.epiphany	anim=42 effect=308 time=1500
+hold	monk.epiphany	effect=231 time=3000
+cast	necromancer.bonespikes	anim=44
+cast	necromancer.grimscythe	anim=3
+cast	necromancer.siphonblood	anim=44 speed=12
+cast	necromancer.bonespear	anim=44
+fly	necromancer.bonespear	bolt=20
+cast	necromancer.skeletalmage	anim=43 effect=145 time=700
+cast	necromancer.corpseexplosion	anim=44 effect=145 time=800
+cast	necromancer.corpselance	anim=44
+fly	necromancer.corpselance	bolt=16
+cast	necromancer.devour	anim=42
+cast	necromancer.revive	anim=43 effect=145 time=700
+cast	necromancer.commandskeletons	anim=44
+cast	necromancer.commandgolem	anim=43
+cast	necromancer.armyofthedead	anim=43 effect=145 time=700
+cast	necromancer.landofthedead	anim=43 effect=145 time=1500
+cast	necromancer.decrepify	anim=44 effect=97 time=900
+cast	necromancer.leech	anim=44 effect=97 time=900
+cast	necromancer.frailty	anim=44 effect=97 time=900
+cast	necromancer.bonearmor	anim=42
+cast	necromancer.bonespirit	anim=44
+fly	necromancer.bonespirit	bolt=20
+cast	necromancer.bloodrush	anim=42
+cast	necromancer.simulacrum	anim=43 effect=145 time=1200
+cast	witchdoctor.poisondart	anim=44
+fly	witchdoctor.poisondart	bolt=8
+cast	witchdoctor.corpsespiders	anim=5
+fly	witchdoctor.corpsespiders	bolt=14
+cast	witchdoctor.plagueoftoads	anim=42
+cast	witchdoctor.firebomb	anim=5
+fly	witchdoctor.firebomb	bolt=17
+cast	witchdoctor.graspofthedead	anim=43
+cast	witchdoctor.firebats	anim=44 speed=14
+cast	witchdoctor.haunt	anim=44
+fly	witchdoctor.haunt	bolt=15
+cast	witchdoctor.locustswarm	anim=44
+cast	witchdoctor.horrify	anim=42 effect=97 time=900
+cast	witchdoctor.spiritwalk	anim=42 effect=97 time=1200
+cast	witchdoctor.hex	anim=43
+cast	witchdoctor.soulharvest	anim=3 effect=97 time=1000
+cast	witchdoctor.sacrifice	anim=44
+cast	witchdoctor.massconfusion	anim=42 effect=97 time=1000
+cast	witchdoctor.zombiecharger	anim=44
+fly	witchdoctor.zombiecharger	bolt=20
+cast	witchdoctor.spiritbarrage	anim=44
+fly	witchdoctor.spiritbarrage	bolt=16
+cast	witchdoctor.acidcloud	anim=44
+cast	witchdoctor.wallofdeath	anim=43
+cast	witchdoctor.piranhas	anim=43
+cast	witchdoctor.gargantuan	anim=43 effect=199 time=700
+cast	witchdoctor.bigbadvoodoo	anim=43
+cast	witchdoctor.fetisharmy	anim=43 effect=199 time=700
+cast	wizard.shockpulse	anim=44
+cast	wizard.spectralblade	anim=5
+cast	wizard.electrocute	anim=44 speed=14
+cast	wizard.rayoffrost	anim=44 speed=14
+cast	wizard.arcaneorb	anim=44
+fly	wizard.arcaneorb	bolt=24
+cast	wizard.arcanetorrent	anim=44 speed=14
+cast	wizard.disintegrate	anim=44 speed=14
+cast	wizard.diamondskin	anim=42 effect=97 time=1200
+cast	wizard.slowtime	anim=43 effect=97 time=1200
+cast	wizard.teleport	anim=42 effect=97 time=800
+cast	wizard.waveofforce	anim=43 effect=97 time=900
+cast	wizard.energytwister	anim=44
+cast	wizard.hydra	anim=43
+cast	wizard.meteor	anim=44
+cast	wizard.blizzard	anim=44
+cast	wizard.explosiveblast	anim=42 effect=97 time=900
+cast	wizard.mirrorimage	anim=42 effect=97 time=900
+cast	wizard.blackhole	anim=44

@@ -1,4 +1,4 @@
-16
+18
 glb,glb
 wrf,wrf_chr
 hnm,hnm
@@ -15,3 +15,5 @@ ihu,ihu
 ggy,ggy
 tse,tse
 mud,mud
+zom,commons_chr
+spc,frozenshadow_chr

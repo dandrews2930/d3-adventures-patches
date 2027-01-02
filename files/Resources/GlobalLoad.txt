@@ -44,5 +44,21 @@
 3,0,TFFFC,rpt.eqg,Loading Characters
 3,0,TFFFC,jkr_chr,Loading Characters
 3,0,TFFFC,mmy_chr,Loading Characters
+3,0,TFFFC,rdg.eqg,Loading Characters
+3,0,TFFFC,tzf_chr,Loading Characters
+3,0,TFFFC,gbn.eqg,Loading Characters
+3,0,TFFFC,gua.eqg,Loading Characters
+3,0,TFFFC,brv_chr,Loading Characters
+3,0,TFFFC,btn.eqg,Loading Characters
+3,0,TFFFC,tar.eqg,Loading Characters
+3,0,TFFFC,wbu_chr,Loading Characters
+3,0,TFFFC,rtn.eqg,Loading Characters
+3,0,TFFFC,wlf.eqg,Loading Characters
+3,0,TFFFC,orb.eqg,Loading Characters
+3,0,TFFFC,tmt_chr,Loading Characters
+3,0,TFFFC,bgb_chr,Loading Characters
+3,0,TFFFC,gho.eqg,Loading Characters
+3,0,TFFFC,fie.eqg,Loading Characters
+3,0,TFFFC,spt.eqg,Loading Characters
 4,0,TFFFC,Global2_chr,Loading Global Items and Equipment
 4,0,TFFFC,Global3_chr,Loading Global Items and Equipment

@@ -1,6 +1,6 @@
 {
-    "version":  "2027-01-02 00:26 UTC",
-    "news":  "Welcome to D3 Adventures.\n\nUpdate 0.22 (development test):\n- The Rift tower stands in Crescent Reach, by the waypoint stone. Click it to choose a Rift (testers)\n- New Rift windows: difficulty and tier, progress and time, rewards and gem upgrades\n- Portals between the floors, and seven pylons to click\n- New heroes start in Crescent Reach, which has its own waypoint stone\n- The patcher now also checks the lists of monster and armor models and repairs them\n\nUpdate 0.21 (development test):\n- Monsters drop your own loot on the ground. Click it, or walk over gold and globes\n- Random equipment from Normal to Primal, sockets and gems\n- 63 zones are open\n- Weapon skills are always at their maximum\n- Buff bars you can move and turn, and the missing item pictures\n- The game can now use 4 GB of memory. Start it with this patcher once so it can be set\n\nUI update 0.18:\n- Real Damage, Toughness and Recovery numbers, with a full stats page\n- The Skills and Paragon tabs open their windows (Skills is a preview)\n- Comparing items now shows what would really change\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
+    "version":  "2027-01-02 08:03 UTC",
+    "news":  "Welcome to D3 Adventures.\n\nUpdate 0.23 (development test):\n- All seven classes have their skills, runes and passives. Open the Skills window and choose your skills first\n- Skill bar with real resources, and effects for the skills\n- Rifts are crowded now: about 210 monsters on a floor, in packs, with champions, rares, uniques and guardians\n- Monster names have colours: white, blue for champions, yellow for rares, purple for uniques and guardians\n- If you die in a Rift you get up at the entrance of the floor and keep your gear\n- Your heroes see in the dark\n- Experience and Paragon count for your account\n- Equipment has the positions of Diablo. Gear from a position that is gone lies in your bags or your bank\n\nUpdate 0.22 (development test):\n- The Rift tower stands in Crescent Reach, by the waypoint stone. Click it to choose a Rift (testers)\n- New Rift windows: difficulty and tier, progress and time, rewards and gem upgrades\n- Portals between the floors, and seven pylons to click\n- New heroes start in Crescent Reach, which has its own waypoint stone\n- The patcher now also checks the lists of monster and armor models and repairs them\n\nUpdate 0.21 (development test):\n- Monsters drop your own loot on the ground. Click it, or walk over gold and globes\n- Random equipment from Normal to Primal, sockets and gems\n- 63 zones are open\n- Weapon skills are always at their maximum\n- Buff bars you can move and turn, and the missing item pictures\n- The game can now use 4 GB of memory. Start it with this patcher once so it can be set\n\nUI update 0.18:\n- Real Damage, Toughness and Recovery numbers, with a full stats page\n- The Skills and Paragon tabs open their windows (Skills is a preview)\n- Comparing items now shows what would really change\n\nUI update 0.17:\n- Waypoints: a waypoint stone now stands in the Plane of Knowledge. Click it and choose where to go. More will follow.\n\nUI update 0.16:\n- New item cards for tooltips and item windows\n- The D3 look is now on by default for every hero\n\nUI update 0.15:\n- Fix for blank login and character screens when using MacroQuest\n- New bank window\n\nUI update 0.13:\n- Robes now show on half elves\n- The Wizard shows a purple robe on the creation screen\n\nUI update 0.12:\n- New login, server select and zone loading screens\n- New character selection and creation screens\n- New Paragon window\n- Fixes for the group, target and buff windows\n- Windows stay where you put them\n\nThis is an early version, so please report problems. Close EverQuest before you patch.\n\nTo use the original EverQuest look, type in game:\n/loadskin old_default 1\n\nTo come back to the D3 look:\n/loadskin default 1\n\nSelect D3 Adventures under Standard Servers after you log in.\n",
     "patcher":  {
                     "version":  "1.2.0.0",
                     "size":  493056,
@@ -177,8 +177,8 @@
                   },
                   {
                       "path":  "bertoxtemple_chr.txt",
-                      "size":  170,
-                      "sha256":  "6e59d366fca1a1fb25a991e4d63f46443c642f385ba1ff433d6322d06e995986",
+                      "size":  209,
+                      "sha256":  "38c125659b8d55a9a5b6dd6b66d506826d99962e11ffa3b40d495e47e368c723",
                       "once":  false
                   },
                   {
@@ -537,8 +537,8 @@
                   },
                   {
                       "path":  "D3AdventureClient.dll",
-                      "size":  996352,
-                      "sha256":  "58fd40d2b46e406250e02c5a7eeff04622a7492ac7ddb9841ee65992876206ae",
+                      "size":  1131520,
+                      "sha256":  "22adc96a8568878ff6de1e866a54ccb51c4c1e759ff68aac41812d55aab3bf46",
                       "once":  false
                   },
                   {
@@ -1395,8 +1395,8 @@
                   },
                   {
                       "path":  "hillsofshade_chr.txt",
-                      "size":  296,
-                      "sha256":  "3028c32a4824e6ccd7f045020bafa992e11abf40369d04818405e7186075bda1",
+                      "size":  314,
+                      "sha256":  "f8782511454c4964b0dbcbc656add2f6f17fb8c58f89e6c26555da413827e7d4",
                       "once":  false
                   },
                   {
@@ -2278,7 +2278,7 @@
                   {
                       "path":  "plugins/D3Adventure.asi",
                       "size":  99840,
-                      "sha256":  "8f54e4ff30eb36eca4663f3ec6399729194733a2157f2d3213b9808e17167f80",
+                      "sha256":  "abf69f4b497d3f5d81d6f7479d2f55e14279f3115d1b50653464a1e4c810ede8",
                       "once":  false
                   },
                   {
@@ -2547,8 +2547,8 @@
                   },
                   {
                       "path":  "Resources/GlobalLoad.txt",
-                      "size":  2142,
-                      "sha256":  "cfbf7eeb00c69abf2c22efb3da7f9cd3bee5bcdd1f457bf9876375c994fd8c48",
+                      "size":  2750,
+                      "sha256":  "6f3f605187032b18b03007f7c85a054a7e9d59870b52dafd15c32e441a981bfd",
                       "once":  false
                   },
                   {
@@ -3449,6 +3449,12 @@
                       "path":  "uifiles/D3Adventure/D3A_Slate.tga",
                       "size":  65554,
                       "sha256":  "172869e7f22c26329bcffad01492ff9196feffdb5ded1cf760174f5009552557",
+                      "once":  false
+                  },
+                  {
+                      "path":  "uifiles/D3Adventure/D3Effects.txt",
+                      "size":  8567,
+                      "sha256":  "0198b0ad4c64380c31102f4b5cafe44d0948c4d156d7be11ac71e71ed57dc47c",
                       "once":  false
                   },
                   {
@@ -4437,8 +4443,8 @@
                   },
                   {
                       "path":  "uifiles/D3Adventure/D3Skills.txt",
-                      "size":  54300,
-                      "sha256":  "fcd3263ba317a5e2fdef7d02636831698b3441e92b80a9ba890c5e84ed41852f",
+                      "size":  322482,
+                      "sha256":  "89d42c23ed9b253b27e3a44fc73aa43b4dfd91c31f083665ed1a507ccb35ca1f",
                       "once":  false
                   },
                   {

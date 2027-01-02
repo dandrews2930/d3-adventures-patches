@@ -1,4 +1,4 @@
-version: 20270102-0026
+version: 20270102-0803
 deletes: []
 downloadprefix: https://raw.githubusercontent.com/dandrews2930/d3-adventures-patches/main/files/
 downloads:
@@ -115,9 +115,9 @@ downloads:
   date: "20270102"
   size: 17
 - name: bertoxtemple_chr.txt
-  md5: B85EDB970AA6380427A135E8093292E1
+  md5: BB940E7983C6A7C685CEEFAFA8AA6040
   date: "20270102"
-  size: 170
+  size: 209
 - name: blackburrow_chr.txt
   md5: D51705AF2ECE5BEECE1EE9083CA2986C
   date: "20270102"
@@ -355,9 +355,9 @@ downloads:
   date: "20270102"
   size: 116
 - name: D3AdventureClient.dll
-  md5: F10B507B5D29C4F2E79BF3614908145F
+  md5: 1066FBDAE61BDB2F53EC98297C380360
   date: "20270102"
-  size: 996352
+  size: 1131520
 - name: d3rift.eqg
   md5: E4C7C6FE67BE1F0F0E95821F05FD9D53
   date: "20270102"
@@ -927,9 +927,9 @@ downloads:
   date: "20270102"
   size: 13
 - name: hillsofshade_chr.txt
-  md5: 118A616887E55ED71EED329191491C78
+  md5: 2B854E2BF5200121291DC7C97FC29D34
   date: "20270102"
-  size: 296
+  size: 314
 - name: hohonora_chr.txt
   md5: A5233431211E4F2D8875689D5EC084BA
   date: "20270102"
@@ -1515,8 +1515,8 @@ downloads:
   date: "20270102"
   size: 218
 - name: plugins/D3Adventure.asi
-  md5: 86310AF697B6BF11C61FF78CEE939C59
-  date: "20270101"
+  md5: E06765CD142B3382F37149209ACF674C
+  date: "20270102"
   size: 99840
 - name: poair_chr.txt
   md5: D5B8387B36A573A3562B9CC09BFD6751
@@ -1695,9 +1695,9 @@ downloads:
   date: "20270102"
   size: 151
 - name: Resources/GlobalLoad.txt
-  md5: B0585263285FAFC683DEFCE922BDE67D
+  md5: 11B3FE853B30056AA5D23010DF037D35
   date: "20270102"
-  size: 2142
+  size: 2750
 - name: Resources/GlobalLoad_chr.txt
   md5: 2028AB5B7CE133BA4F0802B84038C26C
   date: "20270102"
@@ -2298,6 +2298,10 @@ downloads:
   md5: 9C7212E71707BD62262EB4AE00AF22A6
   date: "20270101"
   size: 65554
+- name: uifiles/D3Adventure/D3Effects.txt
+  md5: A174EACE46BC7BE21C7D4DD5081239F4
+  date: "20270102"
+  size: 8567
 - name: uifiles/D3Adventure/D3H_ab_arcaneorb.png
   md5: 9D41587BA9DA7AB87219D9F5660C07D7
   date: "20270101"
@@ -2955,9 +2959,9 @@ downloads:
   date: "20270101"
   size: 120283
 - name: uifiles/D3Adventure/D3Skills.txt
-  md5: D302F55404E0A67D06D87D4A204EC21E
-  date: "20270101"
-  size: 54300
+  md5: 12E137C2532EBDB717153DE817EA27D1
+  date: "20270102"
+  size: 322482
 - name: uifiles/D3Adventure/D3Tips.txt
   md5: 0A81649E9C907483F3F1D83980E9FBA0
   date: "20270101"

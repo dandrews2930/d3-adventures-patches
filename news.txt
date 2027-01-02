@@ -1,5 +1,15 @@
 Welcome to D3 Adventures.
 
+Update 0.23 (development test):
+- All seven classes have their skills, runes and passives. Open the Skills window and choose your skills first
+- Skill bar with real resources, and effects for the skills
+- Rifts are crowded now: about 210 monsters on a floor, in packs, with champions, rares, uniques and guardians
+- Monster names have colours: white, blue for champions, yellow for rares, purple for uniques and guardians
+- If you die in a Rift you get up at the entrance of the floor and keep your gear
+- Your heroes see in the dark
+- Experience and Paragon count for your account
+- Equipment has the positions of Diablo. Gear from a position that is gone lies in your bags or your bank
+
 Update 0.22 (development test):
 - The Rift tower stands in Crescent Reach, by the waypoint stone. Click it to choose a Rift (testers)
 - New Rift windows: difficulty and tier, progress and time, rewards and gem upgrades
